@@ -1,0 +1,1051 @@
+Order_ID,Order_Date,Customer_Name,Customer_Type,Gender,Age_Group,City,State,Product_Category,Product_Name,Brand,Units_Sold,Cost_Price,Selling_Price,Revenue,Profit,Payment_Method,Store_Location,Discount_Percentage
+ORD-1750,01-02-2023,Deepa Tiwari,Regular,Male,36-45,Pune,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,5,78,98,441.0,51.0,Debit Card,Pune - Hadapsar,10
+ORD-1910,01-02-2023,Nikhil Verma,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Parle-G Biscuits 200g,Parle,4,20,28,100.8,20.8,Cash,Bengaluru - Koramangala,10
+ORD-1091,01-02-2023,Vijay Tiwari,Regular,Female,26-35,Ahmedabad,Gujarat,Beverages,Sprite 600ml Bottle,Coca-Cola,1,30,42,33.6,3.6,Debit Card,Ahmedabad - Satellite,20
+ORD-1393,01-02-2023,Sneha Pillai,Regular,Female,46-55,Pune,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,6,30,42,239.4,59.4,UPI,Pune - Kothrud,5
+ORD-1020,01-02-2023,Sachin Kapoor,Premium,Male,18-25,Pune,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,10,12,18,162.0,42.0,Credit Card,Pune - Hadapsar,10
+ORD-1619,01-02-2023,Priya Verma,Wholesale,Female,18-25,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,13,155,210,2457.0,442.0,Debit Card,Bengaluru - Koramangala,10
+ORD-1153,01-02-2023,Aditya Tiwari,Wholesale,Male,36-45,Mumbai,Maharashtra,Household,Tissue Paper Pocket Pack,Various,28,18,26,655.2,151.2,Debit Card,Mumbai - Borivali,10
+ORD-1704,01-03-2023,Ajay Bhat,Wholesale,Male,46-55,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,28,58,68,1713.6,89.6,Debit Card,Pune - Kothrud,10
+ORD-1590,01-03-2023,Shweta Sharma,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Britannia Marie Gold 250g,Britannia,4,28,38,144.4,32.4,UPI,Hyderabad - Hitech City,5
+ORD-1442,01-03-2023,Harish Singh,Premium,Male,36-45,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,10,130,170,1700.0,400.0,UPI,Pune - Wakad,0
+ORD-1466,01-03-2023,Rekha Tiwari,Regular,Female,26-35,Hyderabad,Telangana,Beverages,Maaza Mango 1.2L,Coca-Cola,3,68,88,264.0,60.0,Debit Card,Hyderabad - Hitech City,0
+ORD-1489,01-04-2023,Meena Singh,Regular,Male,26-35,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,5,32,42,210.0,50.0,Credit Card,Delhi - Lajpat Nagar,0
+ORD-1367,01-04-2023,Sunil Kapoor,Regular,Male,55+,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,1,32,42,39.9,7.9,Cash,Delhi - Connaught Place,5
+ORD-1413,01-05-2023,Sunil Nair,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,3,250,310,744.0,-6.0,Credit Card,Bengaluru - Koramangala,20
+ORD-1361,01-05-2023,Rajesh Mehta,Regular,Female,26-35,Mumbai,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,2,38,48,86.4,10.4,Credit Card,Mumbai - Borivali,10
+ORD-1752,01-06-2023,Amit Pandey,Regular,Male,18-25,Bengaluru,Karnataka,Personal Care,Lux Soap 100g,Lux,2,38,52,93.6,17.6,UPI,Bengaluru - Whitefield,10
+ORD-1285,01-07-2023,Anita Rao,Premium,Female,26-35,Bengaluru,Karnataka,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,5,65,88,440.0,115.0,UPI,Bengaluru - Koramangala,0
+ORD-1999,01-07-2023,Sunita Sharma,Regular,Male,55+,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,4,130,170,612.0,92.0,Credit Card,Hyderabad - Banjara Hills,10
+ORD-2012,01-07-2023,Ajay Sharma,Regular,Female,18-25,Mumbai,Maharashtra,Personal Care,Lux Soap 100g,Lux,2,38,52,104.0,28.0,Cash,Mumbai - Andheri,0
+ORD-1309,01-08-2023,Kiran Mishra,Premium,Male,36-45,Ahmedabad,Gujarat,Food & Grocery,Aashirvaad Aata 10kg,ITC,3,380,490,1470.0,330.0,Credit Card,Ahmedabad - Navrangpura,0
+ORD-1458,01-08-2023,Usha Kapoor,Regular,Female,36-45,Bengaluru,Karnataka,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,499.8,31.8,Cash,Bengaluru - Whitefield,15
+ORD-1820,01-08-2023,Vivek Shah,Regular,Female,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,1,12,18,16.2,4.2,UPI,Delhi - Connaught Place,10
+ORD-1346,01-09-2023,Dinesh Kapoor,Premium,Male,46-55,Delhi,Delhi,Beverages,Coca-Cola 2L Bottle,Coca-Cola,4,78,98,333.2,21.2,Credit Card,Delhi - Rohini,15
+ORD-1859,01-09-2023,Lakshmi Kumar,Regular,Male,55+,Delhi,Delhi,Food & Grocery,Britannia Marie Gold 250g,Britannia,6,28,38,216.6,48.6,Credit Card,Delhi - Connaught Place,5
+ORD-1792,01-09-2023,Shweta Rao,Wholesale,Male,55+,Nashik,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,20,250,310,5580.0,580.0,Wallet,Nashik - Cidco,10
+ORD-1375,01-09-2023,Suresh Choudhary,Regular,Female,36-45,Nagpur,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,3,28,38,108.3,24.3,Cash,Nagpur - Dharampeth,5
+ORD-1289,01-10-2023,Nikhil Kapoor,Regular,Female,55+,Hyderabad,Telangana,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,1,48,65,65.0,17.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1376,01-10-2023,Sanjay Singh,Regular,Female,26-35,Hyderabad,Telangana,Beverages,Maaza Mango 250ml,Coca-Cola,7,18,25,166.25,40.25,Cash,Hyderabad - Banjara Hills,5
+ORD-1748,01-10-2023,Ravi Pandey,Wholesale,Male,18-25,Nagpur,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,14,600,760,9576.0,1176.0,Debit Card,Nagpur - Sitabuldi,10
+ORD-1021,01-11-2023,Pramod Mehta,Wholesale,Male,26-35,Nagpur,Maharashtra,Stationery & Misc,Classmate Notebook 200pg,ITC,9,55,75,607.5,112.5,Debit Card,Nagpur - Dharampeth,10
+ORD-1575,01-11-2023,Smita Pillai,Regular,Female,55+,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,3,48,65,175.5,31.5,Wallet,Pune - Kothrud,10
+ORD-1202,01-11-2023,Lakshmi Saxena,Premium,Male,18-25,Delhi,Delhi,Beverages,Maaza Mango 1.2L,Coca-Cola,13,68,88,1029.6,145.6,Credit Card,Delhi - Lajpat Nagar,10
+ORD-1964,01-12-2023,Shweta Kumar,Wholesale,Male,46-55,Bengaluru,Karnataka,Personal Care,Colgate MaxFresh 200g,Colgate,13,82,110,1287.0,221.0,Credit Card,Bengaluru - Whitefield,10
+ORD-1976,01-12-2023,Arun Mishra,Regular,Male,46-55,Hyderabad,Telangana,Beverages,Maaza Mango 1.2L,Coca-Cola,5,68,88,418.0,78.0,UPI,Hyderabad - Banjara Hills,5
+ORD-1906,02-01-2023,Nisha Choudhary,Premium,Female,36-45,Mumbai,Maharashtra,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,5,28,40,190.0,50.0,UPI,Mumbai - Andheri,5
+ORD-1220,02-02-2023,Shweta Desai,Premium,Female,26-35,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,7,600,760,4788.0,588.0,Debit Card,Delhi - Rohini,10
+ORD-1090,02-02-2023,Vijay Mishra,Regular,Female,36-45,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,1,32,42,39.9,7.9,Cash,Pune - Hadapsar,5
+ORD-1479,02-02-2023,Kiran Sharma,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,4,58,68,244.8,12.8,UPI,Pune - Kothrud,10
+ORD-1633,02-02-2023,Shweta Sharma,Regular,Male,18-25,Nashik,Maharashtra,Stationery & Misc,Classmate Notebook 100pg,ITC,3,32,45,121.5,25.5,Cash,Nashik - College Road,10
+ORD-1663,02-02-2023,Pramod Tiwari,Wholesale,Male,36-45,Nagpur,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,19,12,18,290.7,62.7,Cash,Nagpur - Sitabuldi,15
+ORD-1804,02-03-2023,Sunil Nair,Premium,Female,46-55,Nagpur,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,10,32,42,378.0,58.0,Credit Card,Nagpur - Sitabuldi,10
+ORD-1234,02-03-2023,Shweta Nair,Premium,Male,26-35,Nagpur,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,6,200,260,1404.0,204.0,Debit Card,Nagpur - Sitabuldi,10
+ORD-1564,02-03-2023,Sunita Reddy,Premium,Male,26-35,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,9,48,65,585.0,153.0,Credit Card,Pune - Wakad,0
+ORD-1749,02-03-2023,Jyoti Kapoor,Regular,Male,26-35,Delhi,Delhi,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,6,65,88,448.8,58.8,Debit Card,Delhi - Rohini,15
+ORD-1713,02-03-2023,Kavitha Agarwal,Regular,Female,36-45,Ahmedabad,Gujarat,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,1,48,65,52.0,4.0,Debit Card,Ahmedabad - Satellite,20
+ORD-1427,02-03-2023,Manoj Sharma,Regular,Male,18-25,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,2,600,760,1292.0,92.0,Cash,Pune - Hadapsar,15
+ORD-1956,02-04-2023,Pooja Rao,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,4,15,22,88.0,28.0,Debit Card,Mumbai - Thane,0
+ORD-1031,02-04-2023,Harish Verma,Regular,Female,18-25,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,3,12,18,48.6,12.6,UPI,Mumbai - Borivali,10
+ORD-1954,02-04-2023,Naveen Sharma,Regular,Female,26-35,Nagpur,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1192.5,217.5,Cash,Nagpur - Sitabuldi,10
+ORD-1678,02-05-2023,Anita Gupta,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,1,130,170,136.0,6.0,UPI,Mumbai - Thane,20
+ORD-1365,02-05-2023,Asha Verma,Regular,Female,26-35,Hyderabad,Telangana,Personal Care,Lux Soap 100g,Lux,3,38,52,156.0,42.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1871,02-05-2023,Dinesh Bhat,Regular,Male,26-35,Hyderabad,Telangana,Personal Care,Lux Soap 3x100g Pack,Lux,1,105,145,145.0,40.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1809,02-06-2023,Sunil Pillai,Premium,Male,36-45,Bengaluru,Karnataka,Household,Tissue Paper Pocket Pack,Various,4,18,26,104.0,32.0,Credit Card,Bengaluru - Whitefield,0
+ORD-1042,02-06-2023,Dinesh Pillai,Regular,Female,36-45,Hyderabad,Telangana,Household,Tissue Paper Roll (Pack 6),Various,3,95,130,351.0,66.0,Credit Card,Hyderabad - Hitech City,10
+ORD-1664,02-06-2023,Divya Pillai,Regular,Male,26-35,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,6,600,760,4332.0,732.0,Debit Card,Hyderabad - Hitech City,5
+ORD-1328,02-06-2023,Rahul Pandey,Wholesale,Female,55+,Nagpur,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,10,78,102,918.0,138.0,Credit Card,Nagpur - Dharampeth,10
+ORD-1557,02-06-2023,Sunil Iyer,Regular,Male,46-55,Delhi,Delhi,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,2,65,88,176.0,46.0,Credit Card,Delhi - Lajpat Nagar,0
+ORD-1457,02-08-2023,Rohit Agarwal,Premium,Male,18-25,Nagpur,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,7,95,125,875.0,210.0,UPI,Nagpur - Dharampeth,0
+ORD-1979,02-08-2023,Harish Agarwal,Wholesale,Male,36-45,Bengaluru,Karnataka,Household,Tissue Paper Pocket Pack,Various,7,18,26,145.6,19.6,Wallet,Bengaluru - Whitefield,20
+ORD-1237,02-08-2023,Rohit Bhat,Regular,Female,26-35,Delhi,Delhi,Household,Tissue Paper Roll (Pack 6),Various,2,95,130,221.0,31.0,UPI,Delhi - Rohini,15
+ORD-1293,02-08-2023,Sachin Choudhary,Regular,Male,36-45,Hyderabad,Telangana,Beverages,Pepsi 2L Bottle,PepsiCo,1,75,95,90.25,15.25,UPI,Hyderabad - Hitech City,5
+ORD-1771,02-09-2023,Geeta Gupta,Premium,Male,18-25,Bengaluru,Karnataka,Personal Care,Dove Shampoo 180ml,Dove,3,115,155,395.25,50.25,UPI,Bengaluru - Whitefield,15
+ORD-1255,02-09-2023,Anita Choudhary,Regular,Male,46-55,Nagpur,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,340.0,50.0,UPI,Nagpur - Dharampeth,0
+ORD-1115,02-11-2023,Bhavna Joshi,Premium,Male,26-35,Delhi,Delhi,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1258.75,283.75,Credit Card,Delhi - Connaught Place,5
+ORD-1418,02-11-2023,Sachin Gupta,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,6,58,68,408.0,60.0,Debit Card,Mumbai - Andheri,0
+ORD-1446,02-11-2023,Rekha Iyer,Regular,Female,36-45,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,7,130,170,1011.5,101.5,Credit Card,Pune - Hadapsar,15
+ORD-1740,02-11-2023,Arjun Tiwari,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,10,28,38,342.0,62.0,UPI,Pune - Wakad,10
+ORD-1009,02-11-2023,Usha Kapoor,Premium,Female,36-45,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 5kg,ITC,10,200,260,2600.0,600.0,UPI,Bengaluru - Koramangala,0
+ORD-2026,02-12-2023,Divya Nair,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,3,600,760,2052.0,252.0,UPI,Mumbai - Borivali,10
+ORD-1528,03-01-2023,Naveen Choudhary,Regular,Male,55+,Bengaluru,Karnataka,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,168.0,18.0,Cash,Bengaluru - Koramangala,20
+ORD-1671,03-01-2023,Lakshmi Rao,Regular,Female,36-45,Hyderabad,Telangana,Personal Care,Lux Soap 100g,Lux,5,38,52,260.0,70.0,Credit Card,Hyderabad - Hitech City,0
+ORD-1319,03-01-2023,Nikhil Pillai,Regular,Male,18-25,Pune,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,3,78,98,279.3,45.3,UPI,Pune - Hadapsar,5
+ORD-1977,03-02-2023,Usha Mehta,Regular,Male,36-45,Delhi,Delhi,Personal Care,Colgate Strong Teeth 300g,Colgate,3,95,125,318.75,33.75,Debit Card,Delhi - Connaught Place,15
+ORD-1014,03-03-2023,Sushma Pandey,Wholesale,Male,26-35,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,19,15,22,376.2,91.2,Cash,Mumbai - Borivali,10
+ORD-1715,03-03-2023,Aditya Kapoor,Regular,Male,26-35,Nashik,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,1,28,38,38.0,10.0,UPI,Nashik - Cidco,0
+ORD-1987,03-03-2023,Pramod Agarwal,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,5,380,490,2205.0,305.0,Credit Card,Pune - Kothrud,10
+ORD-1233,03-03-2023,Arun Tiwari,Premium,Male,36-45,Hyderabad,Telangana,Food & Grocery,Britannia Good Day 200g,Britannia,4,32,42,168.0,40.0,Wallet,Hyderabad - Hitech City,0
+ORD-1716,03-04-2023,Suresh Kumar,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Britannia Good Day 200g,Britannia,5,32,42,199.5,39.5,UPI,Hyderabad - Banjara Hills,5
+ORD-1343,03-04-2023,Pramod Agarwal,Regular,Female,36-45,Pune,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,3,82,110,313.5,67.5,UPI,Pune - Wakad,5
+ORD-1893,03-04-2023,Ravi Nair,Premium,Male,18-25,Pune,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,5,82,110,467.5,57.5,Credit Card,Pune - Hadapsar,15
+ORD-1665,03-05-2023,Sunil Pandey,Regular,Male,26-35,Nashik,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,1,30,42,35.7,5.7,UPI,Nashik - College Road,15
+ORD-1782,03-05-2023,Pramod Agarwal,Premium,Male,55+,Hyderabad,Telangana,Food & Grocery,Britannia Good Day 200g,Britannia,9,32,42,378.0,90.0,Wallet,Hyderabad - Banjara Hills,0
+ORD-1496,03-05-2023,Aditya Reddy,Regular,Male,18-25,Pune,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,3,95,125,337.5,52.5,UPI,Pune - Wakad,10
+ORD-1291,03-07-2023,Deepa Sharma,Regular,Male,55+,Nashik,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,4,82,110,396.0,68.0,UPI,Nashik - Cidco,10
+ORD-1251,03-07-2023,Pramod Kapoor,Premium,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,8,20,28,212.8,52.8,UPI,Mumbai - Borivali,5
+ORD-1002,03-08-2023,Rahul Joshi,Premium,Female,46-55,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,10,380,490,4900.0,1100.0,Credit Card,Mumbai - Borivali,0
+ORD-1510,03-09-2023,Meena Reddy,Regular,Male,36-45,Ahmedabad,Gujarat,Household,Tissue Paper Pocket Pack,Various,1,18,26,22.1,4.1,UPI,Ahmedabad - Satellite,15
+ORD-1495,03-09-2023,Lakshmi Singh,Regular,Male,26-35,Pune,Maharashtra,Household,Surf Excel 1kg,HUL,4,180,240,816.0,96.0,Cash,Pune - Hadapsar,15
+ORD-1449,03-09-2023,Vivek Pillai,Regular,Male,26-35,Delhi,Delhi,Personal Care,Dove Shampoo 180ml,Dove,3,115,155,441.75,96.75,Cash,Delhi - Lajpat Nagar,5
+ORD-1755,03-10-2023,Ajay Agarwal,Regular,Male,36-45,Delhi,Delhi,Household,Vim Dishwash Liquid 500ml,HUL,1,78,102,91.8,13.8,UPI,Delhi - Connaught Place,10
+ORD-1901,03-10-2023,Priya Rao,Wholesale,Male,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,28,12,18,453.6,117.6,Cash,Delhi - Connaught Place,10
+ORD-1971,03-10-2023,Nisha Desai,Wholesale,Male,18-25,Bengaluru,Karnataka,Beverages,Frooti 250ml,Parle,22,15,22,435.6,105.6,Wallet,Bengaluru - Whitefield,10
+ORD-2035,03-11-2023,Meena Pandey,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,7,110,145,964.25,194.25,Debit Card,Mumbai - Borivali,5
+ORD-1960,03-11-2023,Varsha Reddy,Regular,Female,26-35,Nashik,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,1,600,760,684.0,84.0,Debit Card,Nashik - College Road,10
+ORD-1101,03-11-2023,Nisha Gupta,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,210.0,60.0,Debit Card,Mumbai - Borivali,0
+ORD-1392,03-12-2023,Sanjay Pillai,Premium,Female,18-25,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,8,12,18,136.8,40.8,Credit Card,Mumbai - Thane,5
+ORD-1284,03-12-2023,Sachin Gupta,Regular,Male,26-35,Bengaluru,Karnataka,Household,Vim Dishwash Liquid 1L,HUL,2,138,180,306.0,30.0,Debit Card,Bengaluru - Whitefield,15
+ORD-1066,03-12-2023,Rajesh Kapoor,Wholesale,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,5,130,170,722.5,72.5,Cash,Mumbai - Thane,15
+ORD-1515,04-01-2023,Madhuri Mishra,Premium,Female,26-35,Nagpur,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,3,58,68,193.8,19.8,Credit Card,Nagpur - Sitabuldi,5
+ORD-1695,04-01-2023,Sachin Iyer,Regular,Female,55+,Bengaluru,Karnataka,Beverages,Pepsi 2L Bottle,PepsiCo,5,75,95,451.25,76.25,Cash,Bengaluru - Koramangala,5
+ORD-1185,04-01-2023,Jyoti Nair,Premium,Female,18-25,Nashik,Maharashtra,Beverages,Frooti 250ml,Parle,2,15,22,41.8,11.8,Debit Card,Nashik - College Road,5
+ORD-1163,04-01-2023,Sunita Iyer,Regular,Male,26-35,Hyderabad,Telangana,Stationery & Misc,Cello Pens (5 pcs),Cello,2,38,52,104.0,28.0,UPI,Hyderabad - Hitech City,0
+ORD-1848,04-01-2023,Pooja Patel,Regular,Female,46-55,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,969.0,189.0,UPI,Hyderabad - Banjara Hills,5
+ORD-1545,04-02-2023,Vivek Singh,Premium,Female,26-35,Hyderabad,Telangana,Beverages,Pepsi 600ml Bottle,PepsiCo,6,30,42,226.8,46.8,Credit Card,Hyderabad - Hitech City,10
+ORD-1143,04-03-2023,Sneha Reddy,Regular,Male,18-25,Pune,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,4,115,155,620.0,160.0,Wallet,Pune - Hadapsar,0
+ORD-1816,04-03-2023,Nisha Mishra,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,3,250,310,930.0,180.0,Cash,Mumbai - Andheri,0
+ORD-1718,04-03-2023,Pooja Pandey,Premium,Male,36-45,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,7,75,95,665.0,140.0,UPI,Mumbai - Borivali,0
+ORD-1941,04-04-2023,Sunil Sharma,Regular,Male,26-35,Nashik,Maharashtra,Beverages,Frooti 250ml,Parle,1,15,22,19.8,4.8,Debit Card,Nashik - College Road,10
+ORD-1229,04-05-2023,Rahul Rao,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,1,380,490,465.5,85.5,Wallet,Mumbai - Borivali,5
+ORD-1700,04-06-2023,Kiran Kumar,Regular,Female,18-25,Pune,Maharashtra,Household,Surf Excel 1kg,HUL,1,180,240,204.0,24.0,Cash,Pune - Wakad,15
+ORD-1398,04-06-2023,Nikhil Sharma,Regular,Male,26-35,Pune,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,2,280,380,760.0,200.0,Debit Card,Pune - Kothrud,0
+ORD-1951,04-06-2023,Nisha Verma,Regular,Male,26-35,Nashik,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,2,82,110,209.0,45.0,UPI,Nashik - College Road,5
+ORD-1585,04-07-2023,Pooja Gupta,Regular,Female,46-55,Nagpur,Maharashtra,Household,Tissue Paper Pocket Pack,Various,5,18,26,117.0,27.0,UPI,Nagpur - Sitabuldi,10
+ORD-1321,04-07-2023,Smita Sharma,Premium,Female,55+,Nagpur,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,7,380,490,3430.0,770.0,UPI,Nagpur - Dharampeth,0
+ORD-1559,04-08-2023,Priya Patel,Regular,Female,26-35,Delhi,Delhi,Household,Vim Dishwash Liquid 500ml,HUL,3,78,102,275.4,41.4,Debit Card,Delhi - Connaught Place,10
+ORD-2015,04-08-2023,Rekha Singh,Regular,Male,26-35,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,4,48,65,247.0,55.0,Cash,Mumbai - Thane,5
+ORD-1768,04-08-2023,Lakshmi Rao,Regular,Male,36-45,Nagpur,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,5,38,48,228.0,38.0,UPI,Nagpur - Sitabuldi,5
+ORD-1611,04-09-2023,Ajay Tiwari,Wholesale,Female,46-55,Nagpur,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,18,30,42,680.4,140.4,Credit Card,Nagpur - Dharampeth,10
+ORD-1344,04-09-2023,Sushma Joshi,Regular,Female,36-45,Bengaluru,Karnataka,Stationery & Misc,Classmate Notebook 100pg,ITC,4,32,45,180.0,52.0,Cash,Bengaluru - Whitefield,0
+ORD-1586,04-09-2023,Sunil Pandey,Wholesale,Male,26-35,Mumbai,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,11,38,48,475.2,57.2,UPI,Mumbai - Andheri,10
+ORD-1264,04-10-2023,Vijay Patel,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,6,380,490,2940.0,660.0,Cash,Pune - Kothrud,0
+ORD-1500,04-10-2023,Sushma Choudhary,Wholesale,Female,36-45,Pune,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,15,120,160,2160.0,360.0,Cash,Pune - Wakad,10
+ORD-1993,04-11-2023,Sachin Kapoor,Regular,Male,26-35,Delhi,Delhi,Household,Surf Excel 1kg,HUL,5,180,240,1200.0,300.0,UPI,Delhi - Rohini,0
+ORD-1396,04-11-2023,Madhuri Iyer,Premium,Female,46-55,Pune,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,13,68,88,1086.8,202.8,Credit Card,Pune - Kothrud,5
+ORD-1699,04-12-2023,Arjun Pillai,Regular,Male,36-45,Hyderabad,Telangana,Household,Surf Excel 500g,HUL,4,105,138,469.2,49.2,UPI,Hyderabad - Banjara Hills,15
+ORD-1428,04-12-2023,Harish Pillai,Regular,Female,26-35,Delhi,Delhi,Household,Tissue Paper Pocket Pack,Various,5,18,26,123.5,33.5,UPI,Delhi - Rohini,5
+ORD-2023,04-12-2023,Jyoti Kapoor,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,6,380,490,2793.0,513.0,Cash,Mumbai - Borivali,5
+ORD-1464,04-12-2023,Lakshmi Tiwari,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,4,65,90,342.0,82.0,UPI,Mumbai - Thane,5
+ORD-1778,05-01-2023,Naveen Desai,Regular,Female,55+,Hyderabad,Telangana,Food & Grocery,Tata Tea Gold 500g,Tata,3,250,310,744.0,-6.0,UPI,Hyderabad - Banjara Hills,20
+ORD-1226,05-01-2023,Nisha Agarwal,Regular,Male,26-35,Bengaluru,Karnataka,Beverages,Coca-Cola 2L Bottle,Coca-Cola,5,78,98,441.0,51.0,Debit Card,Bengaluru - Koramangala,10
+ORD-1657,05-01-2023,Ravi Verma,Regular,Female,26-35,Nashik,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,6,82,110,627.0,135.0,Debit Card,Nashik - College Road,5
+ORD-1024,05-01-2023,Vijay Gupta,Premium,Female,55+,Mumbai,Maharashtra,Personal Care,Lux Soap 100g,Lux,10,38,52,468.0,88.0,UPI,Mumbai - Andheri,10
+ORD-1476,05-02-2023,Sachin Kumar,Regular,Male,26-35,Bengaluru,Karnataka,Beverages,Frooti 250ml,Parle,4,15,22,83.6,23.6,Cash,Bengaluru - Whitefield,5
+ORD-1238,05-02-2023,Rekha Iyer,Wholesale,Female,36-45,Nagpur,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,17,20,28,404.6,64.6,UPI,Nagpur - Dharampeth,15
+ORD-1604,05-03-2023,Pramod Sharma,Premium,Male,26-35,Pune,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,7,78,102,714.0,168.0,Debit Card,Pune - Kothrud,0
+ORD-1138,05-03-2023,Nikhil Choudhary,Regular,Female,18-25,Bengaluru,Karnataka,Household,Harpic Power Plus 500ml,Reckitt,1,120,160,152.0,32.0,UPI,Bengaluru - Koramangala,5
+ORD-1526,05-03-2023,Rajesh Joshi,Premium,Male,36-45,Nashik,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,3,110,145,348.0,18.0,Credit Card,Nashik - Cidco,20
+ORD-1707,05-03-2023,Nisha Tiwari,Regular,Female,36-45,Delhi,Delhi,Food & Grocery,Tata Tea Gold 500g,Tata,6,250,310,1860.0,360.0,UPI,Delhi - Rohini,0
+ORD-1292,05-03-2023,Sunil Nair,Premium,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Maggi Noodles 70g,Nestle,4,12,18,68.4,20.4,Credit Card,Bengaluru - Koramangala,5
+ORD-1677,05-03-2023,Bhavna Singh,Regular,Female,36-45,Nashik,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1258.75,283.75,UPI,Nashik - College Road,5
+ORD-1497,05-04-2023,Sunil Sharma,Premium,Female,36-45,Nashik,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,9,38,52,421.2,79.2,Credit Card,Nashik - College Road,10
+ORD-1176,05-04-2023,Sanjay Reddy,Regular,Female,26-35,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,4,18,25,90.0,18.0,Credit Card,Bengaluru - Whitefield,10
+ORD-1833,05-04-2023,Lakshmi Joshi,Premium,Female,36-45,Bengaluru,Karnataka,Beverages,Sprite 600ml Bottle,Coca-Cola,3,30,42,119.7,29.7,UPI,Bengaluru - Whitefield,5
+ORD-1761,05-05-2023,Meena Sharma,Regular,Female,36-45,Bengaluru,Karnataka,Household,Vim Dishwash Liquid 500ml,HUL,2,78,102,204.0,48.0,Credit Card,Bengaluru - Whitefield,0
+ORD-1890,05-05-2023,Nikhil Kumar,Premium,Female,26-35,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 10kg,ITC,6,380,490,2793.0,513.0,Credit Card,Hyderabad - Banjara Hills,5
+ORD-1157,05-05-2023,Sneha Kumar,Premium,Male,36-45,Nagpur,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,340.0,50.0,Cash,Nagpur - Sitabuldi,0
+ORD-1948,05-05-2023,Sachin Saxena,Premium,Female,36-45,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,10,155,210,2100.0,550.0,Cash,Pune - Wakad,0
+ORD-1857,05-06-2023,Smita Tiwari,Regular,Male,46-55,Hyderabad,Telangana,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,470.4,2.4,UPI,Hyderabad - Banjara Hills,20
+ORD-1836,05-06-2023,Vivek Pandey,Premium,Female,26-35,Delhi,Delhi,Personal Care,Colgate MaxFresh 200g,Colgate,3,82,110,280.5,34.5,UPI,Delhi - Rohini,15
+ORD-1682,05-06-2023,Rajesh Nair,Regular,Female,55+,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,340.0,80.0,Credit Card,Mumbai - Borivali,0
+ORD-1197,05-06-2023,Bhavna Shah,Regular,Female,26-35,Bengaluru,Karnataka,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,2,38,48,96.0,20.0,Debit Card,Bengaluru - Whitefield,0
+ORD-1596,05-07-2023,Naveen Tiwari,Premium,Female,36-45,Ahmedabad,Gujarat,Personal Care,Colgate MaxFresh 200g,Colgate,5,82,110,550.0,140.0,Credit Card,Ahmedabad - Satellite,0
+ORD-1746,05-07-2023,Sunita Desai,Regular,Female,26-35,Pune,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,529.2,61.2,Cash,Pune - Kothrud,10
+ORD-1104,05-07-2023,Sushma Shah,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,6,58,68,408.0,60.0,Cash,Pune - Hadapsar,0
+ORD-1628,05-07-2023,Harish Desai,Regular,Female,46-55,Pune,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,4,38,48,192.0,40.0,UPI,Pune - Wakad,0
+ORD-1372,05-07-2023,Divya Sharma,Regular,Female,26-35,Hyderabad,Telangana,Beverages,Maaza Mango 250ml,Coca-Cola,4,18,25,90.0,18.0,UPI,Hyderabad - Banjara Hills,10
+ORD-1135,05-07-2023,Suresh Mehta,Premium,Male,55+,Bengaluru,Karnataka,Household,Harpic Power Plus 500ml,Reckitt,4,120,160,608.0,128.0,Credit Card,Bengaluru - Whitefield,5
+ORD-1881,05-07-2023,Harish Sharma,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,3,130,170,510.0,120.0,UPI,Bengaluru - Whitefield,0
+ORD-1891,05-07-2023,Ravi Mehta,Premium,Male,26-35,Nashik,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,3,105,145,391.5,76.5,Debit Card,Nashik - Cidco,10
+ORD-1556,05-07-2023,Lakshmi Mishra,Regular,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,867.0,87.0,Cash,Bengaluru - Koramangala,15
+ORD-1280,05-08-2023,Nisha Mishra,Premium,Female,26-35,Delhi,Delhi,Food & Grocery,Tata Tea Premium 250g,Tata,6,110,145,739.5,79.5,UPI,Delhi - Connaught Place,15
+ORD-1774,05-08-2023,Jyoti Shah,Regular,Female,55+,Nashik,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,2,280,380,608.0,48.0,Wallet,Nashik - Cidco,20
+ORD-2025,05-09-2023,Pramod Shah,Regular,Male,36-45,Delhi,Delhi,Food & Grocery,Tata Tea Gold 500g,Tata,4,250,310,1054.0,54.0,Cash,Delhi - Connaught Place,15
+ORD-1358,05-09-2023,Usha Saxena,Wholesale,Female,55+,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,23,600,760,15732.0,1932.0,Cash,Delhi - Rohini,10
+ORD-1078,05-09-2023,Pramod Reddy,Regular,Female,36-45,Nashik,Maharashtra,Personal Care,Lux Soap 100g,Lux,4,38,52,208.0,56.0,Wallet,Nashik - Cidco,0
+ORD-1301,05-09-2023,Kiran Patel,Premium,Male,46-55,Bengaluru,Karnataka,Beverages,Maaza Mango 1.2L,Coca-Cola,4,68,88,281.6,9.6,UPI,Bengaluru - Koramangala,20
+ORD-1263,05-09-2023,Arun Pillai,Regular,Female,55+,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,5,65,90,405.0,80.0,Credit Card,Mumbai - Borivali,10
+ORD-1409,05-09-2023,Aditya Sharma,Premium,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Parle-G Biscuits 200g,Parle,10,20,28,252.0,52.0,Cash,Bengaluru - Koramangala,10
+ORD-1760,05-10-2023,Pooja Desai,Wholesale,Female,46-55,Hyderabad,Telangana,Household,Surf Excel 1kg,HUL,10,180,240,2160.0,360.0,UPI,Hyderabad - Hitech City,10
+ORD-1614,05-10-2023,Jyoti Desai,Regular,Male,55+,Bengaluru,Karnataka,Beverages,Pepsi 600ml Bottle,PepsiCo,6,30,42,226.8,46.8,Debit Card,Bengaluru - Koramangala,10
+ORD-1767,05-11-2023,Smita Mehta,Premium,Female,18-25,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,10,48,65,585.0,105.0,Cash,Mumbai - Thane,10
+ORD-1106,05-11-2023,Sunil Tiwari,Regular,Male,18-25,Ahmedabad,Gujarat,Food & Grocery,Aashirvaad Aata 5kg,ITC,2,200,260,520.0,120.0,Cash,Ahmedabad - Satellite,0
+ORD-1660,05-11-2023,Ajay Reddy,Regular,Male,26-35,Pune,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,7,78,98,651.7,105.7,UPI,Pune - Kothrud,5
+ORD-1453,05-12-2023,Sushma Agarwal,Regular,Male,46-55,Ahmedabad,Gujarat,Beverages,Maaza Mango 250ml,Coca-Cola,6,18,25,150.0,42.0,Debit Card,Ahmedabad - Satellite,0
+ORD-1129,05-12-2023,Shweta Joshi,Regular,Female,36-45,Ahmedabad,Gujarat,Beverages,Maaza Mango 1.2L,Coca-Cola,3,68,88,264.0,60.0,Debit Card,Ahmedabad - Satellite,0
+ORD-1354,06-01-2023,Harish Kapoor,Premium,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,9,200,260,2340.0,540.0,Debit Card,Mumbai - Borivali,0
+ORD-1864,06-02-2023,Rekha Kumar,Regular,Male,46-55,Hyderabad,Telangana,Household,Tissue Paper Pocket Pack,Various,4,18,26,93.6,21.6,UPI,Hyderabad - Hitech City,10
+ORD-1450,06-02-2023,Ravi Mehta,Regular,Female,26-35,Nagpur,Maharashtra,Household,Surf Excel 500g,HUL,6,105,138,745.2,115.2,Cash,Nagpur - Sitabuldi,10
+ORD-2028,06-03-2023,Madhuri Singh,Premium,Female,26-35,Mumbai,Maharashtra,Household,Surf Excel 500g,HUL,6,105,138,703.8,73.8,Wallet,Mumbai - Thane,15
+ORD-1194,06-04-2023,Pooja Rao,Regular,Female,18-25,Pune,Maharashtra,Personal Care,Lux Soap 100g,Lux,1,38,52,49.4,11.4,Cash,Pune - Hadapsar,5
+ORD-1735,06-04-2023,Asha Desai,Regular,Male,18-25,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,3,250,310,883.5,133.5,UPI,Pune - Hadapsar,5
+ORD-1692,06-04-2023,Naveen Kumar,Regular,Male,26-35,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,3,18,25,67.5,13.5,Cash,Bengaluru - Whitefield,10
+ORD-1806,06-04-2023,Dinesh Mehta,Premium,Male,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,8,600,760,6080.0,1280.0,Credit Card,Pune - Wakad,0
+ORD-1598,06-05-2023,Suresh Verma,Regular,Female,46-55,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,6,155,210,1260.0,330.0,Cash,Pune - Hadapsar,0
+ORD-1838,06-05-2023,Pooja Desai,Regular,Female,26-35,Pune,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,1,120,160,144.0,24.0,Credit Card,Pune - Hadapsar,10
+ORD-1236,06-05-2023,Kavitha Joshi,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Parle-G Biscuits 200g,Parle,1,20,28,28.0,8.0,Wallet,Bengaluru - Koramangala,0
+ORD-1621,06-05-2023,Madhuri Mishra,Regular,Female,55+,Hyderabad,Telangana,Household,Harpic Power Plus 500ml,Reckitt,2,120,160,304.0,64.0,UPI,Hyderabad - Hitech City,5
+ORD-1842,06-06-2023,Rahul Patel,Regular,Female,36-45,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,4,58,68,272.0,40.0,UPI,Pune - Kothrud,0
+ORD-1705,06-07-2023,Harish Bhat,Wholesale,Male,36-45,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,15,18,25,337.5,67.5,Cash,Mumbai - Borivali,10
+ORD-1730,06-08-2023,Naveen Saxena,Premium,Male,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,2,600,760,1368.0,168.0,Wallet,Pune - Wakad,10
+ORD-1731,06-08-2023,Aditya Kapoor,Premium,Female,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,2,12,18,32.4,8.4,Credit Card,Delhi - Rohini,10
+ORD-1931,06-08-2023,Meena Mehta,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,4,12,18,64.8,16.8,Cash,Pune - Kothrud,10
+ORD-1572,06-09-2023,Kavitha Kumar,Wholesale,Male,46-55,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,22,250,310,6138.0,638.0,Cash,Pune - Hadapsar,10
+ORD-1505,06-09-2023,Pramod Gupta,Premium,Female,26-35,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,7,18,25,157.5,31.5,Credit Card,Mumbai - Borivali,10
+ORD-1535,06-11-2023,Bhavna Kumar,Wholesale,Male,26-35,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,22,195,265,5247.0,957.0,Credit Card,Bengaluru - Koramangala,10
+ORD-1415,06-11-2023,Suresh Bhat,Regular,Male,26-35,Hyderabad,Telangana,Personal Care,Colgate MaxFresh 200g,Colgate,3,82,110,313.5,67.5,Cash,Hyderabad - Hitech City,5
+ORD-1773,06-11-2023,Shweta Saxena,Wholesale,Male,18-25,Bengaluru,Karnataka,Food & Grocery,Maggi Noodles 70g,Nestle,7,12,18,113.4,29.4,Wallet,Bengaluru - Whitefield,10
+ORD-2014,06-11-2023,Nisha Singh,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 10kg,ITC,5,380,490,2327.5,427.5,Debit Card,Bengaluru - Koramangala,5
+ORD-1978,06-11-2023,Rohit Sharma,Regular,Male,26-35,Nashik,Maharashtra,Household,Tissue Paper Pocket Pack,Various,1,18,26,22.1,4.1,Debit Card,Nashik - College Road,15
+ORD-1867,06-12-2023,Rohit Bhat,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,7,20,28,166.6,26.6,Credit Card,Mumbai - Andheri,15
+ORD-1950,06-12-2023,Rekha Gupta,Premium,Male,55+,Ahmedabad,Gujarat,Stationery & Misc,Milton Water Bottle 1L,Milton,4,280,380,1444.0,324.0,Credit Card,Ahmedabad - Satellite,5
+ORD-1935,07-01-2023,Smita Tiwari,Wholesale,Male,36-45,Hyderabad,Telangana,Food & Grocery,Tata Tea Gold 500g,Tata,21,250,310,5859.0,609.0,Cash,Hyderabad - Banjara Hills,10
+ORD-1296,07-01-2023,Aditya Tiwari,Regular,Male,46-55,Nagpur,Maharashtra,Beverages,Frooti 250ml,Parle,1,15,22,19.8,4.8,UPI,Nagpur - Dharampeth,10
+ORD-1317,07-01-2023,Kiran Mehta,Wholesale,Male,36-45,Ahmedabad,Gujarat,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,783.0,153.0,Wallet,Ahmedabad - Navrangpura,10
+ORD-1134,07-02-2023,Varsha Iyer,Regular,Female,55+,Ahmedabad,Gujarat,Beverages,Frooti 250ml,Parle,2,15,22,41.8,11.8,Debit Card,Ahmedabad - Navrangpura,5
+ORD-1023,07-02-2023,Vivek Singh,Wholesale,Female,18-25,Nashik,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,8,58,68,489.6,25.6,Credit Card,Nashik - College Road,10
+ORD-1201,07-02-2023,Dinesh Kapoor,Premium,Female,36-45,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 5kg,ITC,8,200,260,1976.0,376.0,Credit Card,Hyderabad - Hitech City,5
+ORD-2011,07-03-2023,Nikhil Mehta,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,1,12,18,17.1,5.1,Debit Card,Pune - Hadapsar,5
+ORD-1331,07-03-2023,Bhavna Singh,Wholesale,Male,18-25,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,16,15,22,316.8,76.8,Wallet,Mumbai - Andheri,10
+ORD-1923,07-03-2023,Meena Joshi,Premium,Male,36-45,Bengaluru,Karnataka,Stationery & Misc,Cello Pens (5 pcs),Cello,8,38,52,374.4,70.4,UPI,Bengaluru - Koramangala,10
+ORD-1803,07-03-2023,Divya Shah,Premium,Female,55+,Ahmedabad,Gujarat,Beverages,Maaza Mango 250ml,Coca-Cola,8,18,25,160.0,16.0,Credit Card,Ahmedabad - Satellite,20
+ORD-1984,07-03-2023,Manoj Agarwal,Regular,Female,46-55,Hyderabad,Telangana,Beverages,Sprite 600ml Bottle,Coca-Cola,6,30,42,252.0,72.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1943,07-04-2023,Arjun Nair,Regular,Male,18-25,Bengaluru,Karnataka,Food & Grocery,Amul Full Cream Milk 1L,Amul,2,58,68,136.0,20.0,Debit Card,Bengaluru - Koramangala,0
+ORD-1282,07-04-2023,Harish Shah,Premium,Male,46-55,Ahmedabad,Gujarat,Household,Vim Dishwash Liquid 500ml,HUL,6,78,102,612.0,144.0,Credit Card,Ahmedabad - Navrangpura,0
+ORD-1531,07-04-2023,Geeta Joshi,Regular,Female,55+,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,4,130,170,578.0,58.0,UPI,Bengaluru - Whitefield,15
+ORD-1826,07-04-2023,Sushma Kapoor,Regular,Female,26-35,Ahmedabad,Gujarat,Food & Grocery,Britannia Marie Gold 250g,Britannia,4,28,38,144.4,32.4,Cash,Ahmedabad - Satellite,5
+ORD-1757,07-04-2023,Priya Reddy,Regular,Male,36-45,Delhi,Delhi,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,2,48,65,117.0,21.0,UPI,Delhi - Connaught Place,10
+ORD-1641,07-04-2023,Anita Bhat,Premium,Female,36-45,Mumbai,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,8,38,48,345.6,41.6,Debit Card,Mumbai - Andheri,10
+ORD-1777,07-04-2023,Pooja Bhat,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,3,58,68,183.6,9.6,Cash,Pune - Kothrud,10
+ORD-1659,07-04-2023,Kiran Agarwal,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,4,130,170,646.0,126.0,Credit Card,Mumbai - Thane,5
+ORD-1989,07-05-2023,Smita Mehta,Regular,Male,36-45,Delhi,Delhi,Household,Surf Excel 1kg,HUL,5,180,240,1200.0,300.0,UPI,Delhi - Rohini,0
+ORD-1835,07-05-2023,Pramod Saxena,Premium,Male,46-55,Bengaluru,Karnataka,Beverages,Frooti 250ml,Parle,10,15,22,209.0,59.0,Wallet,Bengaluru - Koramangala,5
+ORD-1942,07-05-2023,Suresh Reddy,Regular,Male,36-45,Bengaluru,Karnataka,Beverages,Frooti 250ml,Parle,6,15,22,125.4,35.4,UPI,Bengaluru - Koramangala,5
+ORD-1405,07-05-2023,Nikhil Saxena,Wholesale,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,24,58,68,1468.8,76.8,Wallet,Mumbai - Borivali,10
+ORD-1435,07-06-2023,Meena Saxena,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,1,110,145,137.75,27.75,UPI,Mumbai - Borivali,5
+ORD-1439,07-06-2023,Sunita Verma,Wholesale,Female,36-45,Hyderabad,Telangana,Food & Grocery,Maggi Noodles 420g,Nestle,33,65,90,2673.0,528.0,UPI,Hyderabad - Banjara Hills,10
+ORD-1258,07-06-2023,Rahul Choudhary,Premium,Female,18-25,Bengaluru,Karnataka,Food & Grocery,Amul Full Cream Milk 1L,Amul,9,58,68,550.8,28.8,Wallet,Bengaluru - Whitefield,10
+ORD-1513,07-06-2023,Kiran Verma,Regular,Male,26-35,Delhi,Delhi,Personal Care,Dove Shampoo 340ml,Dove,3,195,265,636.0,51.0,Debit Card,Delhi - Lajpat Nagar,20
+ORD-1012,07-06-2023,Pooja Singh,Regular,Male,46-55,Ahmedabad,Gujarat,Beverages,Frooti 250ml,Parle,3,15,22,66.0,21.0,Debit Card,Ahmedabad - Satellite,0
+ORD-1758,07-08-2023,Jyoti Gupta,Regular,Female,18-25,Pune,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,1,38,48,48.0,10.0,Debit Card,Pune - Hadapsar,0
+ORD-1509,07-10-2023,Arjun Tiwari,Regular,Female,36-45,Nagpur,Maharashtra,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,7,65,88,492.8,37.8,Credit Card,Nagpur - Dharampeth,20
+ORD-1141,07-10-2023,Varsha Shah,Regular,Female,26-35,Mumbai,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,7,195,265,1855.0,490.0,UPI,Mumbai - Borivali,0
+ORD-1922,07-10-2023,Sachin Kapoor,Premium,Male,26-35,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 10kg,ITC,11,380,490,5120.5,940.5,Debit Card,Hyderabad - Hitech City,5
+ORD-1077,07-10-2023,Sushma Reddy,Wholesale,Female,55+,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,33,15,22,653.4,158.4,Debit Card,Mumbai - Thane,10
+ORD-1810,07-10-2023,Rajesh Pillai,Wholesale,Female,55+,Pune,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,31,38,52,1450.8,272.8,UPI,Pune - Hadapsar,10
+ORD-1079,07-11-2023,Sanjay Pillai,Premium,Female,36-45,Mumbai,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,2,195,265,477.0,87.0,Credit Card,Mumbai - Borivali,10
+ORD-1900,07-11-2023,Kavitha Kumar,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,3,200,260,702.0,102.0,UPI,Mumbai - Thane,10
+ORD-1669,07-11-2023,Deepa Joshi,Regular,Female,18-25,Nashik,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,1,120,160,160.0,40.0,UPI,Nashik - Cidco,0
+ORD-2010,07-12-2023,Pramod Gupta,Regular,Female,46-55,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,6,68,88,528.0,120.0,UPI,Mumbai - Andheri,0
+ORD-2039,07-12-2023,Pramod Shah,Regular,Female,36-45,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,4,600,760,3040.0,640.0,Cash,Pune - Hadapsar,0
+ORD-1696,07-12-2023,Anita Kumar,Premium,Male,55+,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,7,138,180,1197.0,231.0,UPI,Mumbai - Borivali,5
+ORD-1408,08-01-2023,Sachin Sharma,Premium,Male,26-35,Mumbai,Maharashtra,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,6,28,40,228.0,60.0,UPI,Mumbai - Borivali,5
+ORD-1472,08-02-2023,Aditya Iyer,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,6,30,42,226.8,46.8,UPI,Mumbai - Andheri,10
+ORD-1823,08-02-2023,Arun Gupta,Regular,Female,26-35,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 70g,Nestle,3,12,18,54.0,18.0,Cash,Ahmedabad - Satellite,0
+ORD-1247,08-03-2023,Sunil Agarwal,Premium,Female,26-35,Nashik,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,5,12,18,90.0,30.0,UPI,Nashik - College Road,0
+ORD-1136,08-03-2023,Deepa Choudhary,Premium,Male,18-25,Pune,Maharashtra,Beverages,Frooti 250ml,Parle,10,15,22,198.0,48.0,Credit Card,Pune - Wakad,10
+ORD-2022,08-03-2023,Pooja Kumar,Regular,Male,26-35,Nagpur,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,5,95,125,531.25,56.25,Debit Card,Nagpur - Dharampeth,15
+ORD-1827,08-03-2023,Kiran Pillai,Premium,Female,26-35,Mumbai,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,3,78,98,294.0,60.0,Debit Card,Mumbai - Thane,0
+ORD-1673,08-04-2023,Meena Mehta,Regular,Female,55+,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,783.0,153.0,UPI,Pune - Hadapsar,10
+ORD-1032,08-04-2023,Dinesh Saxena,Regular,Female,18-25,Bengaluru,Karnataka,Beverages,Pepsi 600ml Bottle,PepsiCo,5,30,42,210.0,60.0,Debit Card,Bengaluru - Whitefield,0
+ORD-1144,08-04-2023,Usha Tiwari,Premium,Female,55+,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 5kg,ITC,8,200,260,1872.0,272.0,Credit Card,Delhi - Lajpat Nagar,10
+ORD-1058,08-05-2023,Bhavna Mehta,Wholesale,Female,36-45,Hyderabad,Telangana,Food & Grocery,Amul Full Cream Milk 1L,Amul,8,58,68,489.6,25.6,Credit Card,Hyderabad - Hitech City,10
+ORD-1386,08-05-2023,Anita Agarwal,Regular,Male,36-45,Pune,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,1,82,110,110.0,28.0,UPI,Pune - Wakad,0
+ORD-1383,08-05-2023,Amit Desai,Regular,Female,26-35,Mumbai,Maharashtra,Household,Surf Excel 1kg,HUL,6,180,240,1368.0,288.0,Cash,Mumbai - Thane,5
+ORD-1914,08-05-2023,Jyoti Kumar,Regular,Male,46-55,Mumbai,Maharashtra,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,5,65,88,352.0,27.0,Cash,Mumbai - Andheri,20
+ORD-1441,08-06-2023,Vijay Kapoor,Premium,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,11,600,760,7524.0,924.0,Credit Card,Bengaluru - Koramangala,10
+ORD-1232,08-06-2023,Pooja Verma,Premium,Male,18-25,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,3,18,25,67.5,13.5,UPI,Mumbai - Andheri,10
+ORD-1662,08-06-2023,Pramod Reddy,Regular,Female,18-25,Nagpur,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,2,95,125,237.5,47.5,Cash,Nagpur - Dharampeth,5
+ORD-1080,08-06-2023,Suresh Singh,Premium,Male,36-45,Mumbai,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,2,78,98,176.4,20.4,Credit Card,Mumbai - Andheri,10
+ORD-1765,08-07-2023,Kavitha Agarwal,Wholesale,Male,46-55,Delhi,Delhi,Household,Vim Dishwash Liquid 500ml,HUL,26,78,102,2121.6,93.6,UPI,Delhi - Lajpat Nagar,20
+ORD-1579,08-07-2023,Pooja Patel,Regular,Female,36-45,Nashik,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,4,155,210,756.0,136.0,Cash,Nashik - Cidco,10
+ORD-1128,08-07-2023,Shweta Singh,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 5kg,ITC,4,200,260,832.0,32.0,Cash,Bengaluru - Whitefield,20
+ORD-1150,08-07-2023,Sushma Reddy,Regular,Male,55+,Nagpur,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,1,30,42,39.9,9.9,Debit Card,Nagpur - Sitabuldi,5
+ORD-1625,08-11-2023,Ravi Pandey,Regular,Male,36-45,Nashik,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,1,32,42,39.9,7.9,Credit Card,Nashik - Cidco,5
+ORD-1781,08-11-2023,Suresh Iyer,Regular,Female,26-35,Hyderabad,Telangana,Stationery & Misc,Milton Water Bottle 1L,Milton,7,280,380,2394.0,434.0,UPI,Hyderabad - Hitech City,10
+ORD-1834,08-12-2023,Manoj Singh,Regular,Female,18-25,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,1,600,760,722.0,122.0,UPI,Pune - Kothrud,5
+ORD-1738,08-12-2023,Sunita Kumar,Wholesale,Female,55+,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,10,105,145,1305.0,255.0,Cash,Pune - Hadapsar,10
+ORD-1480,08-12-2023,Sanjay Singh,Regular,Male,36-45,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,6,65,90,513.0,123.0,UPI,Pune - Wakad,5
+ORD-1164,08-12-2023,Varsha Kapoor,Premium,Female,18-25,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,2,250,310,620.0,120.0,Credit Card,Bengaluru - Koramangala,0
+ORD-1698,09-01-2023,Nikhil Saxena,Wholesale,Male,55+,Nagpur,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,15,75,95,1282.5,157.5,Cash,Nagpur - Sitabuldi,10
+ORD-1796,09-01-2023,Meena Choudhary,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,3,75,95,270.75,45.75,Cash,Mumbai - Borivali,5
+ORD-1523,09-01-2023,Suresh Mishra,Regular,Female,36-45,Ahmedabad,Gujarat,Personal Care,Dove Shampoo 180ml,Dove,2,115,155,294.5,64.5,Credit Card,Ahmedabad - Satellite,5
+ORD-1885,09-01-2023,Amit Pillai,Wholesale,Female,36-45,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,13,32,42,491.4,75.4,Cash,Pune - Wakad,10
+ORD-1230,09-01-2023,Amit Patel,Premium,Male,26-35,Pune,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,3,82,110,297.0,51.0,Wallet,Pune - Wakad,10
+ORD-1400,09-02-2023,Pramod Kumar,Premium,Female,18-25,Mumbai,Maharashtra,Household,Surf Excel 500g,HUL,5,105,138,621.0,96.0,Debit Card,Mumbai - Thane,10
+ORD-1873,09-02-2023,Vivek Mehta,Premium,Male,26-35,Ahmedabad,Gujarat,Beverages,Frooti 250ml,Parle,3,15,22,66.0,21.0,Cash,Ahmedabad - Satellite,0
+ORD-1105,09-02-2023,Rajesh Rao,Regular,Male,36-45,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,2,58,78,148.2,32.2,UPI,Mumbai - Thane,5
+ORD-1937,09-03-2023,Sunil Choudhary,Premium,Male,18-25,Delhi,Delhi,Personal Care,Colgate MaxFresh 200g,Colgate,4,82,110,440.0,112.0,UPI,Delhi - Connaught Place,0
+ORD-1880,09-03-2023,Sunita Singh,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,289.0,29.0,Wallet,Bengaluru - Whitefield,15
+ORD-1928,09-04-2023,Rekha Rao,Regular,Female,36-45,Pune,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,1,38,48,48.0,10.0,Cash,Pune - Hadapsar,0
+ORD-1030,09-04-2023,Sunita Rao,Regular,Female,46-55,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 10kg,ITC,6,380,490,2793.0,513.0,Debit Card,Delhi - Lajpat Nagar,5
+ORD-1546,09-05-2023,Madhuri Joshi,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,4,105,145,522.0,102.0,Credit Card,Mumbai - Thane,10
+ORD-1845,09-05-2023,Pooja Reddy,Premium,Male,26-35,Hyderabad,Telangana,Household,Harpic Power Plus 500ml,Reckitt,5,120,160,800.0,200.0,Debit Card,Hyderabad - Banjara Hills,0
+ORD-1865,09-05-2023,Arun Reddy,Regular,Female,18-25,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,3,75,95,270.75,45.75,UPI,Mumbai - Borivali,5
+ORD-1736,09-05-2023,Geeta Verma,Regular,Female,26-35,Nagpur,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,6,48,65,390.0,102.0,Credit Card,Nagpur - Dharampeth,0
+ORD-1813,09-06-2023,Asha Verma,Regular,Male,55+,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,5,130,170,850.0,200.0,Credit Card,Delhi - Rohini,0
+ORD-1096,09-06-2023,Sachin Mehta,Wholesale,Male,18-25,Ahmedabad,Gujarat,Household,Surf Excel 1kg,HUL,27,180,240,5832.0,972.0,Credit Card,Ahmedabad - Navrangpura,10
+ORD-1274,09-06-2023,Varsha Kumar,Regular,Female,46-55,Bengaluru,Karnataka,Household,Surf Excel 1kg,HUL,3,180,240,720.0,180.0,Wallet,Bengaluru - Whitefield,0
+ORD-1998,09-07-2023,Nikhil Mishra,Regular,Female,36-45,Nashik,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,3,110,145,435.0,105.0,UPI,Nashik - Cidco,0
+ORD-1085,09-07-2023,Kavitha Verma,Regular,Female,36-45,Nagpur,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,4,20,28,100.8,20.8,Debit Card,Nagpur - Dharampeth,10
+ORD-1474,09-08-2023,Manoj Kumar,Regular,Male,46-55,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3800.0,800.0,UPI,Mumbai - Thane,0
+ORD-1416,09-08-2023,Pramod Joshi,Wholesale,Male,36-45,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,9,32,42,302.4,14.4,Cash,Delhi - Connaught Place,20
+ORD-1027,09-08-2023,Amit Rao,Premium,Female,26-35,Bengaluru,Karnataka,Beverages,Maaza Mango 1.2L,Coca-Cola,4,68,88,352.0,80.0,UPI,Bengaluru - Koramangala,0
+ORD-1525,09-08-2023,Aditya Kapoor,Regular,Male,18-25,Ahmedabad,Gujarat,Beverages,Pepsi 600ml Bottle,PepsiCo,4,30,42,168.0,48.0,Cash,Ahmedabad - Navrangpura,0
+ORD-1241,09-09-2023,Pooja Patel,Wholesale,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Parle-G Biscuits 200g,Parle,18,20,28,403.2,43.2,Wallet,Bengaluru - Whitefield,20
+ORD-1558,09-09-2023,Anita Choudhary,Wholesale,Female,55+,Bengaluru,Karnataka,Household,Vim Dishwash Liquid 500ml,HUL,29,78,102,2662.2,400.2,Cash,Bengaluru - Whitefield,10
+ORD-1554,09-09-2023,Shweta Tiwari,Wholesale,Male,26-35,Mumbai,Maharashtra,Personal Care,Lux Soap 100g,Lux,6,38,52,280.8,52.8,Debit Card,Mumbai - Thane,10
+ORD-1536,09-09-2023,Dinesh Pandey,Regular,Female,46-55,Hyderabad,Telangana,Household,Harpic Power Plus 200ml,Reckitt,4,58,78,296.4,64.4,UPI,Hyderabad - Banjara Hills,5
+ORD-1431,09-10-2023,Sunita Iyer,Premium,Female,18-25,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,10,130,170,1700.0,400.0,Debit Card,Pune - Hadapsar,0
+ORD-1997,09-11-2023,Sachin Agarwal,Premium,Female,55+,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,5,130,170,765.0,115.0,Debit Card,Bengaluru - Whitefield,10
+ORD-1912,09-11-2023,Priya Shah,Wholesale,Male,55+,Pune,Maharashtra,Household,Surf Excel 500g,HUL,31,105,138,3850.2,595.2,UPI,Pune - Kothrud,10
+ORD-1468,09-11-2023,Sunita Kumar,Premium,Female,26-35,Ahmedabad,Gujarat,Food & Grocery,Parle-G Biscuits 200g,Parle,10,20,28,238.0,38.0,UPI,Ahmedabad - Satellite,15
+ORD-1939,09-12-2023,Naveen Gupta,Regular,Male,46-55,Mumbai,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,6,38,52,312.0,84.0,Debit Card,Mumbai - Andheri,0
+ORD-1022,09-12-2023,Suresh Saxena,Wholesale,Male,26-35,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,11,105,145,1435.5,280.5,Debit Card,Pune - Kothrud,10
+ORD-2018,09-12-2023,Priya Tiwari,Wholesale,Male,46-55,Hyderabad,Telangana,Personal Care,Colgate MaxFresh 200g,Colgate,9,82,110,891.0,153.0,Cash,Hyderabad - Hitech City,10
+ORD-1967,10-01-2023,Arjun Choudhary,Regular,Male,18-25,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,2,68,88,158.4,22.4,Cash,Mumbai - Thane,10
+ORD-1156,10-02-2023,Sachin Desai,Regular,Female,36-45,Delhi,Delhi,Household,Harpic Power Plus 500ml,Reckitt,3,120,160,456.0,96.0,UPI,Delhi - Lajpat Nagar,5
+ORD-1903,10-02-2023,Nikhil Joshi,Wholesale,Male,36-45,Delhi,Delhi,Household,Surf Excel 500g,HUL,30,105,138,3726.0,576.0,Debit Card,Delhi - Lajpat Nagar,10
+ORD-1125,10-03-2023,Divya Saxena,Premium,Female,46-55,Mumbai,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,7,30,42,294.0,84.0,Debit Card,Mumbai - Borivali,0
+ORD-1333,10-03-2023,Usha Mishra,Regular,Female,46-55,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,3,18,25,67.5,13.5,UPI,Mumbai - Andheri,10
+ORD-1754,10-03-2023,Sneha Agarwal,Wholesale,Female,26-35,Hyderabad,Telangana,Food & Grocery,Britannia Good Day 200g,Britannia,13,32,42,491.4,75.4,Credit Card,Hyderabad - Banjara Hills,10
+ORD-1146,10-03-2023,Geeta Patel,Premium,Female,36-45,Hyderabad,Telangana,Food & Grocery,Maggi Noodles 70g,Nestle,8,12,18,122.4,26.4,Cash,Hyderabad - Banjara Hills,15
+ORD-1953,10-03-2023,Varsha Verma,Regular,Female,46-55,Nashik,Maharashtra,Household,Surf Excel 500g,HUL,3,105,138,393.3,78.3,Cash,Nashik - College Road,5
+ORD-1512,10-04-2023,Geeta Shah,Wholesale,Male,46-55,Nagpur,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,19,30,42,718.2,148.2,UPI,Nagpur - Sitabuldi,10
+ORD-1921,10-05-2023,Amit Iyer,Regular,Female,46-55,Delhi,Delhi,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,4,38,48,182.4,30.4,Debit Card,Delhi - Rohini,5
+ORD-1057,10-05-2023,Rohit Shah,Regular,Female,18-25,Hyderabad,Telangana,Personal Care,Lux Soap 3x100g Pack,Lux,1,105,145,116.0,11.0,Cash,Hyderabad - Banjara Hills,20
+ORD-1583,10-06-2023,Kiran Pillai,Wholesale,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,16,130,170,2448.0,368.0,Credit Card,Mumbai - Thane,10
+ORD-1181,10-06-2023,Priya Nair,Wholesale,Male,36-45,Nashik,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,18,138,180,2916.0,432.0,Debit Card,Nashik - Cidco,10
+ORD-1729,10-06-2023,Lakshmi Singh,Wholesale,Male,18-25,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 420g,Nestle,20,65,90,1530.0,230.0,UPI,Ahmedabad - Satellite,15
+ORD-1551,10-06-2023,Ravi Rao,Wholesale,Male,46-55,Ahmedabad,Gujarat,Household,Surf Excel 1kg,HUL,8,180,240,1728.0,288.0,Debit Card,Ahmedabad - Navrangpura,10
+ORD-1244,10-06-2023,Nisha Mishra,Regular,Female,55+,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,4,65,90,342.0,82.0,UPI,Mumbai - Borivali,5
+ORD-1210,10-06-2023,Geeta Choudhary,Regular,Female,18-25,Hyderabad,Telangana,Stationery & Misc,Milton Water Bottle 1L,Milton,2,280,380,760.0,200.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1209,10-06-2023,Vivek Rao,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,6,600,760,4104.0,504.0,Credit Card,Mumbai - Andheri,10
+ORD-1132,10-07-2023,Jyoti Rao,Premium,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,7,200,260,1729.0,329.0,Cash,Mumbai - Borivali,5
+ORD-1963,10-07-2023,Pooja Iyer,Regular,Male,26-35,Delhi,Delhi,Household,Tissue Paper Pocket Pack,Various,3,18,26,78.0,24.0,Credit Card,Delhi - Rohini,0
+ORD-1299,10-07-2023,Deepa Mishra,Wholesale,Male,18-25,Mumbai,Maharashtra,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,7,65,88,523.6,68.6,Cash,Mumbai - Thane,15
+ORD-1456,10-08-2023,Ajay Shah,Wholesale,Female,36-45,Hyderabad,Telangana,Food & Grocery,Tata Tea Premium 250g,Tata,12,110,145,1566.0,246.0,Cash,Hyderabad - Banjara Hills,10
+ORD-1788,10-08-2023,Anita Pillai,Regular,Female,18-25,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,4,32,42,168.0,40.0,Cash,Delhi - Connaught Place,0
+ORD-1818,10-09-2023,Meena Mishra,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Tata Tea Gold 500g,Tata,1,250,310,294.5,44.5,UPI,Hyderabad - Banjara Hills,5
+ORD-1821,10-09-2023,Bhavna Kumar,Regular,Male,46-55,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,4,18,25,85.0,13.0,UPI,Bengaluru - Whitefield,15
+ORD-1308,10-09-2023,Bhavna Desai,Regular,Female,18-25,Mumbai,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,2,115,155,310.0,80.0,UPI,Mumbai - Borivali,0
+ORD-1883,10-10-2023,Manoj Nair,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,6,30,42,239.4,59.4,UPI,Mumbai - Andheri,5
+ORD-1721,10-10-2023,Bhavna Verma,Wholesale,Female,26-35,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,31,58,78,2176.2,378.2,UPI,Mumbai - Thane,10
+ORD-1589,10-11-2023,Sneha Kapoor,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,816.0,36.0,UPI,Hyderabad - Banjara Hills,20
+ORD-1445,10-11-2023,Priya Tiwari,Regular,Female,18-25,Pune,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,3,58,78,198.9,24.9,Credit Card,Pune - Wakad,15
+ORD-1570,10-11-2023,Shweta Joshi,Regular,Female,36-45,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,3,95,130,331.5,46.5,UPI,Pune - Hadapsar,15
+ORD-1860,10-11-2023,Rohit Mishra,Wholesale,Male,46-55,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,7,95,130,819.0,154.0,Credit Card,Pune - Hadapsar,10
+ORD-1840,10-11-2023,Vivek Reddy,Regular,Female,36-45,Ahmedabad,Gujarat,Food & Grocery,Amul Full Cream Milk 1L,Amul,3,58,68,204.0,30.0,UPI,Ahmedabad - Navrangpura,0
+ORD-1868,10-11-2023,Sunita Patel,Wholesale,Female,55+,Bengaluru,Karnataka,Food & Grocery,Maggi Noodles 420g,Nestle,31,65,90,2232.0,217.0,UPI,Bengaluru - Koramangala,20
+ORD-1869,11-01-2023,Rajesh Pandey,Regular,Male,36-45,Nagpur,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,2,18,25,40.0,4.0,Cash,Nagpur - Dharampeth,20
+ORD-1645,11-01-2023,Meena Iyer,Premium,Male,26-35,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 5kg,ITC,3,200,260,663.0,63.0,Wallet,Hyderabad - Hitech City,15
+ORD-1975,11-02-2023,Nikhil Pillai,Premium,Female,55+,Nashik,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,10,78,98,882.0,102.0,UPI,Nashik - College Road,10
+ORD-1606,11-02-2023,Sachin Desai,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Britannia Good Day 200g,Britannia,4,32,42,168.0,40.0,Cash,Bengaluru - Whitefield,0
+ORD-1582,11-02-2023,Aditya Mishra,Regular,Male,18-25,Nashik,Maharashtra,Personal Care,Lux Soap 100g,Lux,5,38,52,234.0,44.0,UPI,Nashik - College Road,10
+ORD-1112,11-02-2023,Rekha Agarwal,Wholesale,Male,46-55,Mumbai,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,15,280,380,5130.0,930.0,Debit Card,Mumbai - Borivali,10
+ORD-1044,11-03-2023,Ajay Iyer,Regular,Male,18-25,Delhi,Delhi,Beverages,Pepsi 2L Bottle,PepsiCo,4,75,95,323.0,23.0,UPI,Delhi - Rohini,15
+ORD-1492,11-03-2023,Arun Iyer,Premium,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,6,32,42,252.0,60.0,UPI,Mumbai - Thane,0
+ORD-1212,11-03-2023,Naveen Agarwal,Wholesale,Female,55+,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,20,68,88,1584.0,224.0,Cash,Mumbai - Thane,10
+ORD-1550,11-03-2023,Divya Agarwal,Regular,Female,36-45,Ahmedabad,Gujarat,Beverages,Pepsi 2L Bottle,PepsiCo,3,75,95,285.0,60.0,Credit Card,Ahmedabad - Navrangpura,0
+ORD-1800,11-04-2023,Usha Verma,Premium,Male,26-35,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,3,600,760,1938.0,138.0,Credit Card,Hyderabad - Banjara Hills,15
+ORD-1722,11-05-2023,Rohit Agarwal,Regular,Male,36-45,Mumbai,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,1,78,98,88.2,10.2,Debit Card,Mumbai - Thane,10
+ORD-1094,11-05-2023,Sachin Singh,Regular,Male,36-45,Nashik,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,6,68,88,501.6,93.6,UPI,Nashik - Cidco,5
+ORD-1007,11-06-2023,Smita Mishra,Wholesale,Female,26-35,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 10kg,ITC,26,380,490,11466.0,1586.0,UPI,Delhi - Lajpat Nagar,10
+ORD-1107,11-06-2023,Sunil Reddy,Wholesale,Male,26-35,Hyderabad,Telangana,Beverages,Maaza Mango 1.2L,Coca-Cola,28,68,88,2217.6,313.6,Credit Card,Hyderabad - Banjara Hills,10
+ORD-1723,11-06-2023,Harish Mehta,Regular,Female,26-35,Ahmedabad,Gujarat,Beverages,Coca-Cola 2L Bottle,Coca-Cola,2,78,98,156.8,0.8,UPI,Ahmedabad - Satellite,20
+ORD-1281,11-07-2023,Vijay Tiwari,Regular,Female,26-35,Nagpur,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,6,75,95,513.0,63.0,UPI,Nagpur - Sitabuldi,10
+ORD-1965,11-07-2023,Shweta Nair,Premium,Male,36-45,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,2,38,48,86.4,10.4,Credit Card,Hyderabad - Banjara Hills,10
+ORD-1933,11-08-2023,Geeta Mishra,Premium,Male,18-25,Delhi,Delhi,Personal Care,Lux Soap 100g,Lux,10,38,52,468.0,88.0,Credit Card,Delhi - Rohini,10
+ORD-1548,11-08-2023,Ravi Nair,Premium,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,6,32,42,239.4,47.4,Credit Card,Mumbai - Andheri,5
+ORD-1701,11-08-2023,Nikhil Shah,Premium,Male,18-25,Nagpur,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,3,28,38,91.2,7.2,Credit Card,Nagpur - Dharampeth,20
+ORD-1404,11-08-2023,Sachin Pandey,Regular,Male,36-45,Nagpur,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,189.0,39.0,UPI,Nagpur - Dharampeth,10
+ORD-1812,11-09-2023,Manoj Joshi,Premium,Female,55+,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,9,20,28,239.4,59.4,UPI,Mumbai - Andheri,5
+ORD-1642,11-09-2023,Sanjay Mishra,Regular,Male,36-45,Mumbai,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,1,82,110,110.0,28.0,Cash,Mumbai - Thane,0
+ORD-1037,11-09-2023,Rahul Kumar,Premium,Male,36-45,Pune,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,8,58,78,592.8,128.8,Credit Card,Pune - Hadapsar,5
+ORD-1192,11-10-2023,Sushma Saxena,Regular,Female,26-35,Bengaluru,Karnataka,Beverages,Frooti 250ml,Parle,3,15,22,52.8,7.8,Cash,Bengaluru - Koramangala,20
+ORD-1666,11-10-2023,Vijay Kapoor,Wholesale,Female,18-25,Delhi,Delhi,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,23,38,48,993.6,119.6,Credit Card,Delhi - Rohini,10
+ORD-1056,11-10-2023,Asha Kumar,Regular,Male,36-45,Pune,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,1,78,98,98.0,20.0,Credit Card,Pune - Kothrud,0
+ORD-1310,11-10-2023,Divya Choudhary,Regular,Female,55+,Ahmedabad,Gujarat,Stationery & Misc,Classmate Notebook 200pg,ITC,1,55,75,60.0,5.0,Cash,Ahmedabad - Satellite,20
+ORD-1684,11-10-2023,Rekha Mishra,Premium,Female,26-35,Nashik,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,5,78,102,459.0,69.0,UPI,Nashik - College Road,10
+ORD-1362,11-11-2023,Geeta Pillai,Premium,Male,46-55,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,11,65,90,990.0,275.0,UPI,Mumbai - Andheri,0
+ORD-1905,11-12-2023,Divya Tiwari,Regular,Female,18-25,Hyderabad,Telangana,Food & Grocery,Amul Full Cream Milk 1L,Amul,2,58,68,136.0,20.0,UPI,Hyderabad - Hitech City,0
+ORD-1083,11-12-2023,Geeta Kumar,Regular,Female,46-55,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,6,15,22,132.0,42.0,Debit Card,Mumbai - Thane,0
+ORD-1313,11-12-2023,Sunil Iyer,Premium,Male,36-45,Ahmedabad,Gujarat,Food & Grocery,Amul Full Cream Milk 1L,Amul,7,58,68,476.0,70.0,Credit Card,Ahmedabad - Satellite,0
+ORD-1995,11-12-2023,Varsha Pandey,Regular,Female,26-35,Delhi,Delhi,Personal Care,Colgate MaxFresh 200g,Colgate,4,82,110,418.0,90.0,Credit Card,Delhi - Rohini,5
+ORD-1584,11-12-2023,Meena Sharma,Premium,Male,18-25,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,6,65,90,540.0,150.0,UPI,Mumbai - Andheri,0
+ORD-1502,11-12-2023,Usha Singh,Regular,Male,26-35,Pune,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,3,30,42,100.8,10.8,UPI,Pune - Wakad,20
+ORD-1790,12-01-2023,Sunil Joshi,Regular,Female,26-35,Pune,Maharashtra,Household,Tissue Paper Pocket Pack,Various,2,18,26,41.6,5.6,UPI,Pune - Hadapsar,20
+ORD-1630,12-01-2023,Usha Sharma,Regular,Female,36-45,Ahmedabad,Gujarat,Household,Vim Dishwash Liquid 500ml,HUL,6,78,102,489.6,21.6,Wallet,Ahmedabad - Satellite,20
+ORD-1709,12-01-2023,Sachin Rao,Wholesale,Female,26-35,Bengaluru,Karnataka,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,10,145,200,1800.0,350.0,Credit Card,Bengaluru - Whitefield,10
+ORD-1231,12-02-2023,Rekha Singh,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,4,18,25,90.0,18.0,Cash,Mumbai - Thane,10
+ORD-1530,12-02-2023,Usha Pillai,Premium,Male,26-35,Nagpur,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,2,78,102,193.8,37.8,Credit Card,Nagpur - Sitabuldi,5
+ORD-1875,12-03-2023,Madhuri Desai,Regular,Male,26-35,Delhi,Delhi,Stationery & Misc,Cello Pens (5 pcs),Cello,2,38,52,88.4,12.4,UPI,Delhi - Rohini,15
+ORD-1654,12-03-2023,Rekha Reddy,Regular,Female,18-25,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,5,78,102,408.0,18.0,Credit Card,Mumbai - Thane,20
+ORD-1036,12-04-2023,Sachin Pillai,Premium,Male,26-35,Nagpur,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,5,380,490,2450.0,550.0,Credit Card,Nagpur - Sitabuldi,0
+ORD-1644,12-04-2023,Manoj Joshi,Regular,Male,26-35,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,1,105,145,145.0,40.0,UPI,Pune - Hadapsar,0
+ORD-1121,12-05-2023,Harish Kapoor,Wholesale,Male,36-45,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1192.5,217.5,Cash,Bengaluru - Whitefield,10
+ORD-1369,12-05-2023,Varsha Pillai,Regular,Female,18-25,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,5,250,310,1472.5,222.5,UPI,Pune - Wakad,5
+ORD-1320,12-06-2023,Naveen Joshi,Regular,Male,36-45,Ahmedabad,Gujarat,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,826.5,196.5,Cash,Ahmedabad - Navrangpura,5
+ORD-1726,12-06-2023,Varsha Pandey,Wholesale,Female,26-35,Bengaluru,Karnataka,Beverages,Pepsi 600ml Bottle,PepsiCo,11,30,42,369.6,39.6,Debit Card,Bengaluru - Whitefield,20
+ORD-1932,12-06-2023,Sunil Nair,Regular,Male,55+,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,5,68,88,418.0,78.0,Debit Card,Mumbai - Thane,5
+ORD-1155,12-06-2023,Pramod Saxena,Premium,Female,26-35,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,10,58,78,741.0,161.0,Debit Card,Mumbai - Thane,5
+ORD-1387,12-06-2023,Kiran Desai,Regular,Female,46-55,Mumbai,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,2,30,42,67.2,7.2,UPI,Mumbai - Andheri,20
+ORD-1537,12-07-2023,Madhuri Saxena,Regular,Male,18-25,Bengaluru,Karnataka,Household,Surf Excel 500g,HUL,3,105,138,393.3,78.3,Credit Card,Bengaluru - Whitefield,5
+ORD-1822,12-08-2023,Geeta Pandey,Wholesale,Male,26-35,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,28,250,310,7812.0,812.0,Wallet,Pune - Kothrud,10
+ORD-1257,12-08-2023,Divya Choudhary,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,2,250,310,558.0,58.0,Wallet,Mumbai - Andheri,10
+ORD-1305,12-09-2023,Ravi Patel,Regular,Male,18-25,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,1,600,760,684.0,84.0,Cash,Delhi - Lajpat Nagar,10
+ORD-1249,12-09-2023,Nisha Joshi,Premium,Female,18-25,Nashik,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,8,38,52,416.0,112.0,UPI,Nashik - College Road,0
+ORD-1863,12-09-2023,Sachin Kapoor,Premium,Male,36-45,Nashik,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,10,28,38,380.0,100.0,Cash,Nashik - College Road,0
+ORD-1095,12-10-2023,Ravi Rao,Regular,Female,36-45,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,2,32,42,84.0,20.0,Credit Card,Pune - Hadapsar,0
+ORD-1052,12-10-2023,Ravi Tiwari,Premium,Male,18-25,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,7,58,68,476.0,70.0,Debit Card,Mumbai - Thane,0
+ORD-1620,12-10-2023,Ravi Mishra,Premium,Male,26-35,Delhi,Delhi,Food & Grocery,Amul Full Cream Milk 1L,Amul,6,58,68,367.2,19.2,UPI,Delhi - Connaught Place,10
+ORD-1351,12-10-2023,Deepa Gupta,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,6,48,65,370.5,82.5,Credit Card,Mumbai - Andheri,5
+ORD-1434,12-11-2023,Vivek Pandey,Premium,Female,18-25,Mumbai,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,6,28,38,182.4,14.4,Credit Card,Mumbai - Andheri,20
+ORD-1482,12-11-2023,Varsha Shah,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,6,65,90,540.0,150.0,UPI,Pune - Wakad,0
+ORD-1892,12-12-2023,Arjun Iyer,Premium,Male,36-45,Delhi,Delhi,Stationery & Misc,Classmate Notebook 100pg,ITC,8,32,45,324.0,68.0,UPI,Delhi - Connaught Place,10
+ORD-1894,13-01-2023,Jyoti Shah,Wholesale,Male,18-25,Bengaluru,Karnataka,Household,Harpic Power Plus 500ml,Reckitt,18,120,160,2592.0,432.0,Wallet,Bengaluru - Whitefield,10
+ORD-1762,13-01-2023,Smita Reddy,Regular,Female,18-25,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,340.0,80.0,UPI,Pune - Hadapsar,0
+ORD-1679,13-01-2023,Nisha Pandey,Premium,Female,26-35,Hyderabad,Telangana,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,6,155,210,1260.0,330.0,UPI,Hyderabad - Hitech City,0
+ORD-1652,13-01-2023,Rohit Rao,Regular,Male,26-35,Nashik,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,4,48,65,260.0,68.0,Credit Card,Nashik - Cidco,0
+ORD-1242,13-02-2023,Deepa Singh,Regular,Male,36-45,Delhi,Delhi,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,783.0,153.0,Cash,Delhi - Rohini,10
+ORD-1602,13-02-2023,Suresh Kapoor,Premium,Female,26-35,Nagpur,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,6,18,25,150.0,42.0,Wallet,Nagpur - Sitabuldi,0
+ORD-1329,13-02-2023,Smita Kapoor,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,323.0,33.0,UPI,Pune - Kothrud,5
+ORD-1195,13-02-2023,Arun Saxena,Regular,Male,36-45,Hyderabad,Telangana,Household,Surf Excel 1kg,HUL,4,180,240,864.0,144.0,Cash,Hyderabad - Banjara Hills,10
+ORD-1514,13-03-2023,Rekha Tiwari,Premium,Male,18-25,Mumbai,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,8,38,52,353.6,49.6,Wallet,Mumbai - Borivali,15
+ORD-1149,13-03-2023,Bhavna Reddy,Premium,Female,18-25,Mumbai,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,10,82,110,1045.0,225.0,Debit Card,Mumbai - Thane,5
+ORD-1658,13-03-2023,Harish Pillai,Premium,Female,36-45,Nashik,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,2,12,18,36.0,12.0,Debit Card,Nashik - Cidco,0
+ORD-2017,13-03-2023,Nisha Saxena,Regular,Male,18-25,Pune,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,2,12,18,32.4,8.4,UPI,Pune - Kothrud,10
+ORD-1227,13-03-2023,Shweta Iyer,Regular,Female,26-35,Delhi,Delhi,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,1,38,48,43.2,5.2,Debit Card,Delhi - Rohini,10
+ORD-1334,13-03-2023,Sunil Singh,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,6,28,38,193.8,25.8,Credit Card,Mumbai - Borivali,15
+ORD-1927,13-04-2023,Sneha Pillai,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,2,12,18,32.4,8.4,Cash,Pune - Hadapsar,10
+ORD-1407,13-04-2023,Pooja Kumar,Regular,Male,36-45,Ahmedabad,Gujarat,Beverages,Frooti 250ml,Parle,2,15,22,39.6,9.6,Debit Card,Ahmedabad - Navrangpura,10
+ORD-1814,13-04-2023,Rohit Mishra,Premium,Female,46-55,Nashik,Maharashtra,Household,Surf Excel 500g,HUL,9,105,138,1117.8,172.8,UPI,Nashik - Cidco,10
+ORD-1473,13-05-2023,Rohit Tiwari,Regular,Female,18-25,Bengaluru,Karnataka,Household,Tissue Paper Roll (Pack 6),Various,1,95,130,104.0,9.0,Wallet,Bengaluru - Whitefield,20
+ORD-1784,13-05-2023,Kiran Agarwal,Premium,Female,36-45,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 5kg,ITC,10,200,260,2080.0,80.0,Credit Card,Hyderabad - Banjara Hills,20
+ORD-1693,13-05-2023,Bhavna Kumar,Regular,Female,26-35,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,2,32,42,67.2,3.2,Credit Card,Delhi - Connaught Place,20
+ORD-1448,13-05-2023,Aditya Iyer,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 10kg,ITC,5,380,490,2082.5,182.5,Debit Card,Bengaluru - Whitefield,15
+ORD-1996,13-06-2023,Rekha Pillai,Regular,Female,18-25,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,3,58,78,210.6,36.6,UPI,Mumbai - Andheri,10
+ORD-1605,13-07-2023,Jyoti Bhat,Premium,Male,18-25,Ahmedabad,Gujarat,Personal Care,Lux Soap 100g,Lux,4,38,52,197.6,45.6,UPI,Ahmedabad - Satellite,5
+ORD-1861,13-07-2023,Asha Mishra,Regular,Male,26-35,Hyderabad,Telangana,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,4,65,88,352.0,92.0,Debit Card,Hyderabad - Hitech City,0
+ORD-1062,13-08-2023,Sunita Kapoor,Premium,Female,36-45,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 5kg,ITC,6,200,260,1560.0,360.0,Debit Card,Delhi - Connaught Place,0
+ORD-1381,13-08-2023,Rahul Tiwari,Regular,Male,18-25,Nagpur,Maharashtra,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,6,65,88,475.2,85.2,UPI,Nagpur - Dharampeth,10
+ORD-1200,13-08-2023,Ravi Saxena,Wholesale,Male,46-55,Nagpur,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,11,38,52,514.8,96.8,Cash,Nagpur - Dharampeth,10
+ORD-1597,13-08-2023,Sachin Iyer,Regular,Male,26-35,Pune,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,2,82,110,176.0,12.0,UPI,Pune - Wakad,20
+ORD-1420,13-08-2023,Usha Mehta,Regular,Female,36-45,Mumbai,Maharashtra,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,2,28,40,68.0,12.0,Cash,Mumbai - Borivali,15
+ORD-1872,13-08-2023,Harish Agarwal,Regular,Male,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,2,12,18,36.0,12.0,Credit Card,Delhi - Rohini,0
+ORD-1250,13-09-2023,Sunita Shah,Premium,Female,18-25,Nashik,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,6,58,68,387.6,39.6,UPI,Nashik - College Road,5
+ORD-1533,13-09-2023,Smita Shah,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,4,18,25,100.0,28.0,UPI,Mumbai - Andheri,0
+ORD-1783,13-09-2023,Arjun Joshi,Regular,Female,18-25,Pune,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,1,110,145,145.0,35.0,UPI,Pune - Kothrud,0
+ORD-1607,13-09-2023,Asha Verma,Wholesale,Female,36-45,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,23,155,210,4347.0,782.0,Credit Card,Mumbai - Borivali,10
+ORD-1188,13-09-2023,Vijay Kapoor,Premium,Female,36-45,Mumbai,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,3,195,265,675.75,90.75,Credit Card,Mumbai - Borivali,15
+ORD-1177,13-10-2023,Nisha Iyer,Regular,Female,26-35,Pune,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,5,280,380,1805.0,405.0,Debit Card,Pune - Hadapsar,5
+ORD-1825,13-10-2023,Nisha Choudhary,Premium,Male,36-45,Nagpur,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,9,110,145,1109.25,119.25,UPI,Nagpur - Dharampeth,15
+ORD-1593,13-10-2023,Manoj Rao,Regular,Male,26-35,Pune,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,2,38,52,104.0,28.0,Debit Card,Pune - Hadapsar,0
+ORD-1968,13-10-2023,Kiran Gupta,Regular,Female,26-35,Nashik,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,5,68,88,440.0,100.0,Cash,Nashik - Cidco,0
+ORD-1422,13-10-2023,Kiran Shah,Wholesale,Male,26-35,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,7,155,210,1323.0,238.0,Credit Card,Pune - Kothrud,10
+ORD-1325,13-10-2023,Ravi Shah,Regular,Male,46-55,Nashik,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,3,65,90,270.0,75.0,Cash,Nashik - Cidco,0
+ORD-1594,13-11-2023,Anita Rao,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,1,65,90,90.0,25.0,Debit Card,Pune - Wakad,0
+ORD-1565,13-12-2023,Kavitha Sharma,Wholesale,Male,26-35,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,14,58,78,982.8,170.8,Cash,Mumbai - Thane,10
+ORD-1667,14-01-2023,Deepa Desai,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,4,380,490,1960.0,440.0,Cash,Mumbai - Thane,0
+ORD-1119,14-01-2023,Lakshmi Shah,Premium,Female,36-45,Nagpur,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,7,380,490,3258.5,598.5,Wallet,Nagpur - Sitabuldi,5
+ORD-1574,14-01-2023,Sushma Kumar,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,7,600,760,5320.0,1120.0,Credit Card,Mumbai - Andheri,0
+ORD-2019,14-01-2023,Kavitha Verma,Premium,Female,18-25,Nashik,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,2,78,102,193.8,37.8,UPI,Nashik - Cidco,5
+ORD-1862,14-02-2023,Suresh Sharma,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,5,20,28,126.0,26.0,Cash,Mumbai - Borivali,10
+ORD-1471,14-02-2023,Smita Bhat,Regular,Male,26-35,Ahmedabad,Gujarat,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,1,145,200,170.0,25.0,Debit Card,Ahmedabad - Satellite,15
+ORD-1432,14-02-2023,Nikhil Nair,Premium,Female,26-35,Nagpur,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,10,30,42,399.0,99.0,Debit Card,Nagpur - Dharampeth,5
+ORD-1222,14-04-2023,Rekha Joshi,Wholesale,Male,46-55,Ahmedabad,Gujarat,Personal Care,Dove Shampoo 340ml,Dove,20,195,265,4240.0,340.0,Credit Card,Ahmedabad - Satellite,20
+ORD-2045,14-04-2023,Kiran Rao,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,9,600,760,6840.0,1440.0,Credit Card,Pune - Hadapsar,0
+ORD-1852,14-05-2023,Bhavna Kumar,Premium,Female,46-55,Ahmedabad,Gujarat,Personal Care,Colgate MaxFresh 200g,Colgate,11,82,110,1028.5,126.5,Cash,Ahmedabad - Navrangpura,15
+ORD-1982,14-05-2023,Kiran Choudhary,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,2,32,42,79.8,15.8,UPI,Mumbai - Borivali,5
+ORD-2000,14-06-2023,Madhuri Desai,Premium,Female,26-35,Mumbai,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,2,30,42,79.8,19.8,Credit Card,Mumbai - Borivali,5
+ORD-1322,14-06-2023,Dinesh Reddy,Wholesale,Male,26-35,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,29,58,78,2035.8,353.8,UPI,Mumbai - Andheri,10
+ORD-1218,14-06-2023,Pramod Agarwal,Regular,Female,26-35,Delhi,Delhi,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,499.8,31.8,UPI,Delhi - Connaught Place,15
+ORD-1390,14-06-2023,Varsha Tiwari,Premium,Female,26-35,Nagpur,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,5,138,180,810.0,120.0,Credit Card,Nagpur - Dharampeth,10
+ORD-1743,14-07-2023,Sanjay Mehta,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,1,95,125,118.75,23.75,UPI,Mumbai - Andheri,5
+ORD-1180,14-07-2023,Geeta Kapoor,Regular,Female,26-35,Bengaluru,Karnataka,Stationery & Misc,Milton Water Bottle 1L,Milton,3,280,380,1083.0,243.0,Credit Card,Bengaluru - Whitefield,5
+ORD-1034,14-07-2023,Rekha Shah,Regular,Male,36-45,Nashik,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,529.2,61.2,Cash,Nashik - Cidco,10
+ORD-1102,14-07-2023,Aditya Rao,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,2,32,42,79.8,15.8,UPI,Mumbai - Andheri,5
+ORD-1193,14-07-2023,Nikhil Rao,Regular,Male,36-45,Bengaluru,Karnataka,Household,Surf Excel 500g,HUL,2,105,138,248.4,38.4,UPI,Bengaluru - Whitefield,10
+ORD-1529,14-07-2023,Nikhil Kumar,Regular,Male,26-35,Bengaluru,Karnataka,Personal Care,Dove Shampoo 180ml,Dove,3,115,155,441.75,96.75,Cash,Bengaluru - Koramangala,5
+ORD-2049,14-08-2023,Arjun Mehta,Regular,Male,18-25,Ahmedabad,Gujarat,Personal Care,Colgate Strong Teeth 300g,Colgate,2,95,125,225.0,35.0,Wallet,Ahmedabad - Satellite,10
+ORD-1882,14-08-2023,Sachin Agarwal,Regular,Male,55+,Hyderabad,Telangana,Household,Harpic Power Plus 500ml,Reckitt,1,120,160,160.0,40.0,Credit Card,Hyderabad - Banjara Hills,0
+ORD-1286,14-09-2023,Ravi Patel,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,2,115,155,310.0,80.0,Credit Card,Mumbai - Andheri,0
+ORD-1690,14-09-2023,Ravi Singh,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,3,130,170,408.0,18.0,UPI,Mumbai - Thane,20
+ORD-1775,14-10-2023,Usha Tiwari,Regular,Male,46-55,Pune,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,2,195,265,477.0,87.0,UPI,Pune - Kothrud,10
+ORD-1168,14-10-2023,Deepa Nair,Regular,Female,36-45,Nashik,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,1,155,210,199.5,44.5,Credit Card,Nashik - College Road,5
+ORD-1388,14-10-2023,Divya Pandey,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,5,12,18,90.0,30.0,UPI,Mumbai - Borivali,0
+ORD-1076,14-11-2023,Kavitha Mehta,Premium,Female,46-55,Nashik,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,10,65,90,810.0,160.0,Debit Card,Nashik - College Road,10
+ORD-1217,14-12-2023,Ravi Patel,Regular,Male,55+,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,289.0,-1.0,Wallet,Pune - Wakad,15
+ORD-1733,14-12-2023,Sachin Reddy,Wholesale,Male,26-35,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,15,105,145,1957.5,382.5,Cash,Pune - Hadapsar,10
+ORD-1640,14-12-2023,Madhuri Patel,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,6,12,18,108.0,36.0,Cash,Mumbai - Thane,0
+ORD-1966,14-12-2023,Priya Verma,Premium,Male,26-35,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,4,195,265,1060.0,280.0,Credit Card,Bengaluru - Whitefield,0
+ORD-1712,14-12-2023,Shweta Saxena,Wholesale,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,8,32,42,302.4,46.4,Credit Card,Mumbai - Borivali,10
+ORD-1131,14-12-2023,Lakshmi Agarwal,Regular,Male,18-25,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,5,12,18,81.0,21.0,UPI,Delhi - Rohini,10
+ORD-1043,14-12-2023,Suresh Pillai,Regular,Male,46-55,Nagpur,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,6,195,265,1431.0,261.0,Cash,Nagpur - Sitabuldi,10
+ORD-1347,14-12-2023,Amit Choudhary,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,1,58,68,61.2,3.2,Cash,Pune - Wakad,10
+ORD-1577,15-02-2023,Deepa Reddy,Regular,Male,18-25,Hyderabad,Telangana,Personal Care,Colgate MaxFresh 200g,Colgate,4,82,110,440.0,112.0,Debit Card,Hyderabad - Hitech City,0
+ORD-1724,15-02-2023,Kavitha Mehta,Regular,Female,36-45,Pune,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,6,18,25,142.5,34.5,UPI,Pune - Kothrud,5
+ORD-1847,15-02-2023,Sushma Kapoor,Wholesale,Female,46-55,Nashik,Maharashtra,Stationery & Misc,Classmate Notebook 200pg,ITC,18,55,75,1215.0,225.0,Cash,Nashik - College Road,10
+ORD-1617,15-02-2023,Sneha Pillai,Regular,Female,36-45,Pune,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,3,30,42,126.0,36.0,Wallet,Pune - Kothrud,0
+ORD-1623,15-02-2023,Madhuri Nair,Premium,Male,46-55,Nagpur,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,6,20,28,159.6,39.6,Credit Card,Nagpur - Dharampeth,5
+ORD-1569,15-02-2023,Meena Iyer,Wholesale,Female,18-25,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,9,105,145,1174.5,229.5,UPI,Mumbai - Borivali,10
+ORD-1287,15-03-2023,Asha Iyer,Wholesale,Male,36-45,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,19,58,68,1162.8,60.8,Debit Card,Pune - Kothrud,10
+ORD-1098,15-03-2023,Sunil Sharma,Regular,Female,18-25,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,2,138,180,324.0,48.0,UPI,Mumbai - Borivali,10
+ORD-1148,15-03-2023,Amit Patel,Premium,Female,36-45,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,7,105,145,1015.0,280.0,UPI,Pune - Kothrud,0
+ORD-1741,15-05-2023,Shweta Desai,Regular,Male,36-45,Nashik,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,1,78,98,78.4,0.4,Cash,Nashik - College Road,20
+ORD-2047,15-05-2023,Deepa Gupta,Premium,Female,36-45,Bengaluru,Karnataka,Food & Grocery,Britannia Good Day 200g,Britannia,9,32,42,378.0,90.0,Credit Card,Bengaluru - Koramangala,0
+ORD-1539,15-05-2023,Vivek Reddy,Regular,Female,36-45,Nagpur,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,4,82,110,418.0,90.0,UPI,Nagpur - Sitabuldi,5
+ORD-1295,15-05-2023,Ravi Reddy,Regular,Male,26-35,Pune,Maharashtra,Household,Tissue Paper Pocket Pack,Various,2,18,26,44.2,8.2,UPI,Pune - Kothrud,15
+ORD-1267,15-05-2023,Kavitha Choudhary,Regular,Female,36-45,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,4,12,18,72.0,24.0,Debit Card,Delhi - Lajpat Nagar,0
+ORD-2048,15-06-2023,Lakshmi Pandey,Premium,Female,46-55,Pune,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,3,78,102,244.8,10.8,UPI,Pune - Wakad,20
+ORD-1917,15-06-2023,Usha Desai,Premium,Male,26-35,Pune,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,6,58,78,444.6,96.6,UPI,Pune - Wakad,5
+ORD-1877,15-07-2023,Ajay Joshi,Regular,Male,26-35,Ahmedabad,Gujarat,Food & Grocery,Amul Full Cream Milk 1L,Amul,1,58,68,64.6,6.6,Debit Card,Ahmedabad - Satellite,5
+ORD-1117,15-07-2023,Rajesh Pillai,Regular,Female,55+,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,3,48,65,185.25,41.25,UPI,Bengaluru - Koramangala,5
+ORD-2036,15-07-2023,Usha Verma,Wholesale,Female,18-25,Nashik,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,6,138,180,918.0,90.0,Debit Card,Nashik - College Road,15
+ORD-1703,15-07-2023,Sanjay Nair,Wholesale,Female,46-55,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,28,18,25,630.0,126.0,UPI,Bengaluru - Koramangala,10
+ORD-1934,15-07-2023,Geeta Kapoor,Wholesale,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,11,20,28,277.2,57.2,UPI,Mumbai - Thane,10
+ORD-1846,15-08-2023,Shweta Mishra,Regular,Female,26-35,Hyderabad,Telangana,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,5,155,210,945.0,170.0,Cash,Hyderabad - Hitech City,10
+ORD-1167,15-08-2023,Asha Singh,Regular,Male,36-45,Nagpur,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,5,78,98,490.0,100.0,Credit Card,Nagpur - Dharampeth,0
+ORD-1100,15-08-2023,Meena Rao,Regular,Male,36-45,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,5,28,38,180.5,40.5,Cash,Pune - Kothrud,5
+ORD-1711,15-08-2023,Nisha Desai,Regular,Female,46-55,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,2,28,38,68.4,12.4,Debit Card,Pune - Wakad,10
+ORD-1958,15-09-2023,Dinesh Rao,Premium,Female,36-45,Bengaluru,Karnataka,Personal Care,Dove Shampoo 180ml,Dove,9,115,155,1325.25,290.25,UPI,Bengaluru - Whitefield,5
+ORD-1097,15-10-2023,Aditya Choudhary,Premium,Male,36-45,Mumbai,Maharashtra,Personal Care,Lux Soap 100g,Lux,10,38,52,416.0,36.0,UPI,Mumbai - Borivali,20
+ORD-1918,15-10-2023,Dinesh Kapoor,Regular,Female,46-55,Ahmedabad,Gujarat,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,5,155,210,1050.0,275.0,UPI,Ahmedabad - Navrangpura,0
+ORD-1994,15-10-2023,Divya Tiwari,Regular,Female,18-25,Hyderabad,Telangana,Household,Harpic Power Plus 200ml,Reckitt,7,58,78,518.7,112.7,UPI,Hyderabad - Banjara Hills,5
+ORD-1920,15-10-2023,Pooja Gupta,Wholesale,Female,36-45,Hyderabad,Telangana,Food & Grocery,Britannia Marie Gold 250g,Britannia,10,28,38,342.0,62.0,Cash,Hyderabad - Banjara Hills,10
+ORD-1122,15-11-2023,Asha Pillai,Regular,Male,46-55,Bengaluru,Karnataka,Food & Grocery,Maggi Noodles 70g,Nestle,7,12,18,119.7,35.7,Cash,Bengaluru - Koramangala,5
+ORD-1046,15-11-2023,Meena Bhat,Regular,Male,26-35,Bengaluru,Karnataka,Household,Harpic Power Plus 200ml,Reckitt,1,58,78,78.0,20.0,Wallet,Bengaluru - Koramangala,0
+ORD-1444,15-11-2023,Vivek Pandey,Regular,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 5kg,ITC,1,200,260,234.0,34.0,UPI,Bengaluru - Koramangala,10
+ORD-1672,15-12-2023,Vijay Saxena,Regular,Male,55+,Mumbai,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,2,195,265,477.0,87.0,UPI,Mumbai - Andheri,10
+ORD-1154,15-12-2023,Rajesh Mehta,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,783.0,153.0,UPI,Mumbai - Andheri,10
+ORD-1785,15-12-2023,Bhavna Iyer,Regular,Female,36-45,Ahmedabad,Gujarat,Food & Grocery,Tata Tea Premium 250g,Tata,5,110,145,725.0,175.0,UPI,Ahmedabad - Navrangpura,0
+ORD-1599,16-01-2023,Jyoti Singh,Premium,Male,36-45,Nashik,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,7,280,380,2527.0,567.0,UPI,Nashik - Cidco,5
+ORD-1694,16-01-2023,Vijay Sharma,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,3,65,90,243.0,48.0,UPI,Pune - Hadapsar,10
+ORD-1970,16-01-2023,Pramod Verma,Regular,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,4,250,310,1240.0,240.0,Cash,Bengaluru - Whitefield,0
+ORD-1990,16-02-2023,Suresh Kapoor,Regular,Male,46-55,Bengaluru,Karnataka,Food & Grocery,Amul Full Cream Milk 1L,Amul,3,58,68,183.6,9.6,UPI,Bengaluru - Koramangala,10
+ORD-1425,16-02-2023,Pooja Kapoor,Premium,Female,36-45,Mumbai,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,3,120,160,480.0,120.0,Credit Card,Mumbai - Borivali,0
+ORD-1063,16-02-2023,Varsha Nair,Premium,Male,55+,Nashik,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,2,138,180,360.0,84.0,Debit Card,Nashik - College Road,0
+ORD-1403,16-02-2023,Kavitha Gupta,Premium,Female,46-55,Bengaluru,Karnataka,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,10,28,40,400.0,120.0,UPI,Bengaluru - Whitefield,0
+ORD-1120,16-03-2023,Sachin Choudhary,Premium,Female,46-55,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,7,65,90,630.0,175.0,Credit Card,Mumbai - Andheri,0
+ORD-2013,16-04-2023,Divya Kapoor,Regular,Male,18-25,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,2,48,65,117.0,21.0,Credit Card,Bengaluru - Koramangala,10
+ORD-1216,16-04-2023,Dinesh Nair,Regular,Male,36-45,Bengaluru,Karnataka,Household,Tissue Paper Roll (Pack 6),Various,2,95,130,221.0,31.0,Cash,Bengaluru - Whitefield,15
+ORD-1643,16-04-2023,Rohit Rao,Premium,Male,26-35,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,9,138,180,1539.0,297.0,UPI,Mumbai - Borivali,5
+ORD-1306,16-04-2023,Geeta Patel,Wholesale,Female,55+,Pune,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,25,78,102,2295.0,345.0,Credit Card,Pune - Kothrud,10
+ORD-1338,16-04-2023,Usha Patel,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,6,250,310,1767.0,267.0,UPI,Bengaluru - Koramangala,5
+ORD-1019,16-05-2023,Madhuri Saxena,Regular,Female,26-35,Nagpur,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,4,120,160,512.0,32.0,Debit Card,Nagpur - Sitabuldi,20
+ORD-1099,16-06-2023,Kavitha Joshi,Regular,Male,46-55,Nagpur,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,3,105,145,391.5,76.5,Debit Card,Nagpur - Sitabuldi,10
+ORD-2001,16-06-2023,Amit Saxena,Regular,Female,55+,Hyderabad,Telangana,Household,Surf Excel 500g,HUL,2,105,138,248.4,38.4,Cash,Hyderabad - Banjara Hills,10
+ORD-1075,16-06-2023,Shweta Gupta,Wholesale,Female,26-35,Bengaluru,Karnataka,Personal Care,Lux Soap 100g,Lux,6,38,52,280.8,52.8,Cash,Bengaluru - Koramangala,10
+ORD-1385,16-06-2023,Deepa Mehta,Regular,Female,36-45,Delhi,Delhi,Food & Grocery,Maggi Noodles 420g,Nestle,4,65,90,360.0,100.0,UPI,Delhi - Rohini,0
+ORD-1490,16-06-2023,Rajesh Shah,Regular,Male,36-45,Bengaluru,Karnataka,Personal Care,Lux Soap 3x100g Pack,Lux,1,105,145,145.0,40.0,Credit Card,Bengaluru - Whitefield,0
+ORD-1961,16-06-2023,Vivek Patel,Regular,Male,36-45,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,4,250,310,1240.0,240.0,Cash,Pune - Hadapsar,0
+ORD-1290,16-07-2023,Amit Reddy,Regular,Female,18-25,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,1,250,310,294.5,44.5,Wallet,Bengaluru - Koramangala,5
+ORD-1069,16-07-2023,Sunita Verma,Regular,Male,46-55,Nashik,Maharashtra,Stationery & Misc,Classmate Notebook 100pg,ITC,2,32,45,90.0,26.0,UPI,Nashik - Cidco,0
+ORD-1499,16-07-2023,Divya Agarwal,Wholesale,Male,26-35,Bengaluru,Karnataka,Personal Care,Lux Soap 3x100g Pack,Lux,8,105,145,1044.0,204.0,Debit Card,Bengaluru - Koramangala,10
+ORD-1248,16-08-2023,Anita Kumar,Regular,Male,46-55,Hyderabad,Telangana,Food & Grocery,Maggi Noodles 420g,Nestle,6,65,90,459.0,69.0,UPI,Hyderabad - Hitech City,15
+ORD-1626,16-08-2023,Ajay Pillai,Regular,Female,55+,Bengaluru,Karnataka,Beverages,Pepsi 600ml Bottle,PepsiCo,6,30,42,226.8,46.8,UPI,Bengaluru - Whitefield,10
+ORD-1627,16-08-2023,Varsha Choudhary,Regular,Male,36-45,Pune,Maharashtra,Stationery & Misc,Classmate Notebook 200pg,ITC,2,55,75,150.0,40.0,UPI,Pune - Wakad,0
+ORD-1277,16-09-2023,Lakshmi Rao,Regular,Male,36-45,Nashik,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,4,30,42,159.6,39.6,Cash,Nashik - Cidco,5
+ORD-1683,16-09-2023,Sachin Sharma,Regular,Female,36-45,Nagpur,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,4,82,110,396.0,68.0,Debit Card,Nagpur - Sitabuldi,10
+ORD-1311,16-09-2023,Lakshmi Nair,Premium,Female,55+,Bengaluru,Karnataka,Food & Grocery,Britannia Marie Gold 250g,Britannia,7,28,38,226.1,30.1,Cash,Bengaluru - Koramangala,15
+ORD-1573,16-10-2023,Rahul Kapoor,Premium,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,7,200,260,1547.0,147.0,Credit Card,Mumbai - Thane,15
+ORD-1925,16-10-2023,Varsha Desai,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,9,250,310,2511.0,261.0,Credit Card,Mumbai - Borivali,10
+ORD-1140,16-10-2023,Smita Bhat,Premium,Male,18-25,Hyderabad,Telangana,Food & Grocery,Amul Full Cream Milk 1L,Amul,9,58,68,612.0,90.0,UPI,Hyderabad - Hitech City,0
+ORD-1646,16-11-2023,Suresh Desai,Premium,Male,18-25,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,13,105,145,1602.25,237.25,UPI,Mumbai - Andheri,15
+ORD-1799,16-11-2023,Naveen Bhat,Regular,Male,36-45,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,7,130,170,952.0,42.0,Debit Card,Pune - Wakad,20
+ORD-1033,16-11-2023,Rekha Kapoor,Wholesale,Male,36-45,Bengaluru,Karnataka,Personal Care,Dove Shampoo 180ml,Dove,19,115,155,2650.5,465.5,Cash,Bengaluru - Koramangala,10
+ORD-1092,16-11-2023,Harish Kapoor,Regular,Female,26-35,Nashik,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,3,200,260,702.0,102.0,UPI,Nashik - College Road,10
+ORD-1841,16-11-2023,Arjun Singh,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,3,28,38,102.6,18.6,Debit Card,Pune - Wakad,10
+ORD-1780,16-12-2023,Sanjay Desai,Regular,Male,55+,Mumbai,Maharashtra,Household,Surf Excel 1kg,HUL,2,180,240,456.0,96.0,Debit Card,Mumbai - Borivali,5
+ORD-1270,16-12-2023,Manoj Iyer,Regular,Male,46-55,Pune,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,1,120,160,152.0,32.0,Credit Card,Pune - Kothrud,5
+ORD-1053,17-02-2023,Rekha Saxena,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,1,15,22,22.0,7.0,Cash,Mumbai - Thane,0
+ORD-1447,17-02-2023,Rekha Saxena,Premium,Female,18-25,Bengaluru,Karnataka,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,4,28,40,136.0,24.0,Debit Card,Bengaluru - Koramangala,15
+ORD-1689,17-02-2023,Sushma Singh,Regular,Female,26-35,Mumbai,Maharashtra,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,1,28,40,36.0,8.0,Cash,Mumbai - Borivali,10
+ORD-1508,17-03-2023,Meena Sharma,Premium,Male,36-45,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,7,75,95,631.75,106.75,Cash,Mumbai - Andheri,5
+ORD-1088,17-04-2023,Kavitha Pillai,Regular,Male,26-35,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,5,58,78,351.0,61.0,UPI,Mumbai - Andheri,10
+ORD-1542,17-05-2023,Nikhil Shah,Premium,Female,36-45,Nagpur,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,9,155,210,1890.0,495.0,Debit Card,Nagpur - Dharampeth,0
+ORD-1029,17-05-2023,Amit Tiwari,Premium,Male,26-35,Bengaluru,Karnataka,Household,Tissue Paper Roll (Pack 6),Various,5,95,130,650.0,175.0,UPI,Bengaluru - Whitefield,0
+ORD-1010,17-05-2023,Shweta Joshi,Premium,Female,18-25,Hyderabad,Telangana,Beverages,Pepsi 600ml Bottle,PepsiCo,11,30,42,415.8,85.8,Debit Card,Hyderabad - Hitech City,10
+ORD-1411,17-07-2023,Vijay Iyer,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,6,115,155,930.0,240.0,Cash,Mumbai - Borivali,0
+ORD-2024,17-07-2023,Rahul Gupta,Premium,Male,55+,Delhi,Delhi,Food & Grocery,Tata Tea Gold 500g,Tata,2,250,310,558.0,58.0,Debit Card,Delhi - Connaught Place,10
+ORD-1039,17-08-2023,Lakshmi Agarwal,Premium,Female,26-35,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,10,18,25,212.5,32.5,UPI,Bengaluru - Whitefield,15
+ORD-1173,17-08-2023,Amit Shah,Regular,Male,26-35,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 420g,Nestle,1,65,90,81.0,16.0,Cash,Ahmedabad - Satellite,10
+ORD-1454,17-08-2023,Varsha Reddy,Regular,Female,26-35,Bengaluru,Karnataka,Personal Care,Lux Soap 100g,Lux,5,38,52,260.0,70.0,Credit Card,Bengaluru - Koramangala,0
+ORD-1260,17-08-2023,Rohit Rao,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,7,65,90,630.0,175.0,UPI,Mumbai - Thane,0
+ORD-1276,17-09-2023,Rajesh Patel,Regular,Male,18-25,Bengaluru,Karnataka,Household,Harpic Power Plus 500ml,Reckitt,6,120,160,912.0,192.0,UPI,Bengaluru - Whitefield,5
+ORD-1049,17-09-2023,Asha Kumar,Premium,Male,46-55,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,3,130,170,459.0,69.0,Cash,Hyderabad - Hitech City,10
+ORD-1304,17-09-2023,Lakshmi Singh,Wholesale,Female,26-35,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,6,250,310,1674.0,174.0,Cash,Pune - Hadapsar,10
+ORD-1487,17-09-2023,Rajesh Kumar,Regular,Male,26-35,Pune,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,5,280,380,1900.0,500.0,Debit Card,Pune - Wakad,0
+ORD-1213,17-10-2023,Sunita Mehta,Regular,Male,26-35,Bengaluru,Karnataka,Beverages,Frooti 250ml,Parle,1,15,22,22.0,7.0,Cash,Bengaluru - Whitefield,0
+ORD-1889,17-10-2023,Meena Kapoor,Wholesale,Female,36-45,Bengaluru,Karnataka,Household,Surf Excel 500g,HUL,15,105,138,1863.0,288.0,Credit Card,Bengaluru - Whitefield,10
+ORD-1337,17-10-2023,Sachin Rao,Regular,Male,36-45,Delhi,Delhi,Beverages,Coca-Cola 2L Bottle,Coca-Cola,2,78,98,156.8,0.8,UPI,Delhi - Rohini,20
+ORD-1175,17-11-2023,Vivek Agarwal,Wholesale,Female,18-25,Nashik,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,13,58,68,795.6,41.6,Debit Card,Nashik - Cidco,10
+ORD-1061,17-11-2023,Dinesh Mehta,Wholesale,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 10kg,ITC,39,380,490,17199.0,2379.0,Debit Card,Bengaluru - Whitefield,10
+ORD-1011,17-11-2023,Arun Pandey,Regular,Male,18-25,Ahmedabad,Gujarat,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,1,28,40,40.0,12.0,Wallet,Ahmedabad - Navrangpura,0
+ORD-1461,17-12-2023,Anita Pandey,Premium,Female,36-45,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,3,600,760,2052.0,252.0,Credit Card,Pune - Wakad,10
+ORD-1591,17-12-2023,Arjun Choudhary,Regular,Female,18-25,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 10kg,ITC,5,380,490,2327.5,427.5,Cash,Bengaluru - Whitefield,5
+ORD-1578,17-12-2023,Geeta Kapoor,Premium,Female,36-45,Ahmedabad,Gujarat,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,6,600,760,4104.0,504.0,UPI,Ahmedabad - Satellite,10
+ORD-1189,17-12-2023,Nikhil Sharma,Regular,Male,18-25,Mumbai,Maharashtra,Household,Tissue Paper Pocket Pack,Various,1,18,26,20.8,2.8,Wallet,Mumbai - Borivali,20
+ORD-1670,18-01-2023,Sneha Agarwal,Regular,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,6,250,310,1581.0,81.0,Credit Card,Bengaluru - Whitefield,15
+ORD-1635,18-01-2023,Sneha Mishra,Regular,Male,46-55,Hyderabad,Telangana,Beverages,Pepsi 600ml Bottle,PepsiCo,1,30,42,39.9,9.9,UPI,Hyderabad - Hitech City,5
+ORD-1269,18-01-2023,Kiran Joshi,Regular,Male,18-25,Ahmedabad,Gujarat,Personal Care,Dove Shampoo 180ml,Dove,6,115,155,883.5,193.5,Wallet,Ahmedabad - Satellite,5
+ORD-1298,18-02-2023,Suresh Saxena,Regular,Male,18-25,Delhi,Delhi,Personal Care,Lux Soap 3x100g Pack,Lux,1,105,145,123.25,18.25,Debit Card,Delhi - Lajpat Nagar,15
+ORD-1016,18-02-2023,Ravi Mishra,Premium,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3800.0,800.0,Credit Card,Bengaluru - Whitefield,0
+ORD-1399,18-02-2023,Manoj Rao,Premium,Female,18-25,Ahmedabad,Gujarat,Stationery & Misc,Milton Water Bottle 1L,Milton,4,280,380,1520.0,400.0,Credit Card,Ahmedabad - Navrangpura,0
+ORD-1612,18-03-2023,Bhavna Saxena,Premium,Female,18-25,Delhi,Delhi,Household,Tissue Paper Pocket Pack,Various,9,18,26,198.9,36.9,Debit Card,Delhi - Connaught Place,15
+ORD-1475,18-03-2023,Aditya Shah,Regular,Male,55+,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,4,600,760,2736.0,336.0,UPI,Pune - Wakad,10
+ORD-1070,18-03-2023,Madhuri Pandey,Premium,Female,26-35,Bengaluru,Karnataka,Household,Vim Dishwash Liquid 500ml,HUL,9,78,102,872.1,170.1,Cash,Bengaluru - Whitefield,5
+ORD-1959,18-03-2023,Bhavna Mishra,Wholesale,Female,26-35,Pune,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,7,18,25,157.5,31.5,Cash,Pune - Hadapsar,10
+ORD-1549,18-03-2023,Rekha Mishra,Regular,Male,46-55,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,1,38,48,48.0,10.0,Cash,Hyderabad - Banjara Hills,0
+ORD-1708,18-04-2023,Sneha Joshi,Regular,Male,36-45,Ahmedabad,Gujarat,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,6,65,88,448.8,58.8,Credit Card,Ahmedabad - Satellite,15
+ORD-1930,18-04-2023,Pooja Pillai,Premium,Male,55+,Nagpur,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,10,58,68,680.0,100.0,UPI,Nagpur - Sitabuldi,0
+ORD-1913,18-04-2023,Dinesh Shah,Premium,Male,55+,Bengaluru,Karnataka,Household,Surf Excel 500g,HUL,11,105,138,1442.1,287.1,Credit Card,Bengaluru - Whitefield,5
+ORD-1178,18-05-2023,Rajesh Bhat,Premium,Male,46-55,Ahmedabad,Gujarat,Food & Grocery,Britannia Good Day 200g,Britannia,2,32,42,79.8,15.8,Credit Card,Ahmedabad - Navrangpura,5
+ORD-1275,18-05-2023,Nisha Verma,Premium,Male,26-35,Mumbai,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,8,38,52,374.4,70.4,Credit Card,Mumbai - Thane,10
+ORD-1547,18-05-2023,Sunil Patel,Premium,Female,55+,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,10,38,48,384.0,4.0,Debit Card,Hyderabad - Hitech City,20
+ORD-1787,18-07-2023,Usha Agarwal,Wholesale,Male,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,12,130,170,1734.0,174.0,Debit Card,Pune - Hadapsar,15
+ORD-1170,18-08-2023,Varsha Saxena,Regular,Female,26-35,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,4,95,130,442.0,62.0,Credit Card,Pune - Kothrud,15
+ORD-1687,18-09-2023,Smita Shah,Premium,Female,36-45,Hyderabad,Telangana,Household,Vim Dishwash Liquid 500ml,HUL,7,78,102,642.6,96.6,Credit Card,Hyderabad - Hitech City,10
+ORD-1888,18-09-2023,Ajay Bhat,Premium,Female,55+,Ahmedabad,Gujarat,Food & Grocery,Aashirvaad Aata 10kg,ITC,10,380,490,4410.0,610.0,UPI,Ahmedabad - Satellite,10
+ORD-1985,18-09-2023,Arun Rao,Regular,Female,26-35,Delhi,Delhi,Food & Grocery,Amul Full Cream Milk 1L,Amul,3,58,68,183.6,9.6,Debit Card,Delhi - Rohini,10
+ORD-1330,18-10-2023,Rohit Reddy,Regular,Female,36-45,Mumbai,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,7,58,78,464.1,58.1,Debit Card,Mumbai - Borivali,15
+ORD-1254,18-10-2023,Asha Pandey,Premium,Male,46-55,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,9,75,95,769.5,94.5,UPI,Mumbai - Borivali,10
+ORD-1190,18-10-2023,Dinesh Iyer,Regular,Female,36-45,Hyderabad,Telangana,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,2,65,88,149.6,19.6,Cash,Hyderabad - Banjara Hills,15
+ORD-1560,18-11-2023,Lakshmi Kapoor,Regular,Male,18-25,Mumbai,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,2,120,160,304.0,64.0,Debit Card,Mumbai - Thane,5
+ORD-1807,18-11-2023,Harish Kumar,Regular,Male,18-25,Delhi,Delhi,Household,Surf Excel 1kg,HUL,2,180,240,480.0,120.0,UPI,Delhi - Lajpat Nagar,0
+ORD-1805,18-11-2023,Dinesh Singh,Regular,Male,18-25,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,1,65,90,81.0,16.0,Cash,Pune - Hadapsar,10
+ORD-1048,18-11-2023,Harish Kumar,Regular,Female,46-55,Ahmedabad,Gujarat,Stationery & Misc,Classmate Notebook 100pg,ITC,7,32,45,315.0,91.0,Debit Card,Ahmedabad - Navrangpura,0
+ORD-1486,18-11-2023,Rahul Pandey,Premium,Female,26-35,Ahmedabad,Gujarat,Beverages,Frooti 250ml,Parle,3,15,22,56.1,11.1,UPI,Ahmedabad - Satellite,15
+ORD-1335,19-01-2023,Kavitha Rao,Premium,Female,36-45,Delhi,Delhi,Beverages,Maaza Mango 250ml,Coca-Cola,5,18,25,112.5,22.5,Cash,Delhi - Rohini,10
+ORD-1126,19-01-2023,Amit Iyer,Premium,Male,46-55,Bengaluru,Karnataka,Household,Surf Excel 500g,HUL,9,105,138,1242.0,297.0,Wallet,Bengaluru - Koramangala,0
+ORD-1394,19-02-2023,Rajesh Desai,Wholesale,Male,36-45,Pune,Maharashtra,Household,Surf Excel 500g,HUL,21,105,138,2608.2,403.2,Debit Card,Pune - Kothrud,10
+ORD-1003,19-02-2023,Amit Mishra,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,4,250,310,1178.0,178.0,Cash,Mumbai - Andheri,5
+ORD-1851,19-02-2023,Naveen Mishra,Wholesale,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,21,58,68,1285.2,67.2,Cash,Mumbai - Andheri,10
+ORD-1179,19-04-2023,Sachin Mehta,Regular,Male,36-45,Hyderabad,Telangana,Food & Grocery,Tata Tea Gold 500g,Tata,1,250,310,248.0,-2.0,Debit Card,Hyderabad - Banjara Hills,20
+ORD-1341,19-04-2023,Meena Saxena,Regular,Male,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 420g,Nestle,3,65,90,270.0,75.0,UPI,Delhi - Lajpat Nagar,0
+ORD-1955,19-04-2023,Smita Joshi,Regular,Male,26-35,Bengaluru,Karnataka,Beverages,Coca-Cola 2L Bottle,Coca-Cola,1,78,98,93.1,15.1,Cash,Bengaluru - Koramangala,5
+ORD-1674,19-04-2023,Sunita Agarwal,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,4,28,38,144.4,32.4,Cash,Mumbai - Andheri,5
+ORD-1054,19-05-2023,Rajesh Iyer,Regular,Male,18-25,Nagpur,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,4,105,145,551.0,131.0,UPI,Nagpur - Sitabuldi,5
+ORD-1776,19-05-2023,Anita Sharma,Premium,Male,26-35,Hyderabad,Telangana,Food & Grocery,Tata Tea Gold 500g,Tata,5,250,310,1550.0,300.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1843,19-05-2023,Pooja Reddy,Wholesale,Male,26-35,Mumbai,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,31,120,160,4464.0,744.0,Cash,Mumbai - Thane,10
+ORD-1521,19-05-2023,Sushma Rao,Premium,Female,18-25,Hyderabad,Telangana,Beverages,Maaza Mango 1.2L,Coca-Cola,6,68,88,475.2,67.2,Credit Card,Hyderabad - Hitech City,10
+ORD-1294,19-05-2023,Vijay Kapoor,Regular,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Britannia Marie Gold 250g,Britannia,5,28,38,171.0,31.0,Debit Card,Bengaluru - Koramangala,10
+ORD-1382,19-06-2023,Deepa Singh,Premium,Male,18-25,Nashik,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,2,38,52,104.0,28.0,Debit Card,Nashik - Cidco,0
+ORD-1203,19-06-2023,Vijay Nair,Premium,Female,18-25,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,9,28,38,273.6,21.6,UPI,Pune - Wakad,20
+ORD-1436,19-06-2023,Amit Agarwal,Premium,Female,46-55,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,5,75,95,403.75,28.75,UPI,Mumbai - Borivali,15
+ORD-1015,19-06-2023,Asha Desai,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,1,75,95,95.0,20.0,Cash,Mumbai - Andheri,0
+ORD-1041,19-06-2023,Ravi Shah,Regular,Female,18-25,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,4,380,490,1862.0,342.0,Credit Card,Mumbai - Borivali,5
+ORD-1926,19-06-2023,Sachin Sharma,Regular,Male,18-25,Ahmedabad,Gujarat,Personal Care,Lux Soap 100g,Lux,2,38,52,83.2,7.2,UPI,Ahmedabad - Navrangpura,20
+ORD-1072,19-06-2023,Usha Sharma,Regular,Female,18-25,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1126.25,151.25,Debit Card,Bengaluru - Koramangala,15
+ORD-1739,19-07-2023,Suresh Gupta,Regular,Male,46-55,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,1020.0,240.0,UPI,Hyderabad - Hitech City,0
+ORD-1538,19-07-2023,Asha Saxena,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,969.0,189.0,Cash,Mumbai - Borivali,5
+ORD-1553,19-07-2023,Nisha Gupta,Regular,Male,55+,Delhi,Delhi,Beverages,Maaza Mango 1.2L,Coca-Cola,5,68,88,374.0,34.0,UPI,Delhi - Connaught Place,15
+ORD-1478,19-07-2023,Sunil Mishra,Regular,Female,26-35,Pune,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,6,145,200,1020.0,150.0,Debit Card,Pune - Kothrud,15
+ORD-1374,19-07-2023,Kiran Agarwal,Regular,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Amul Full Cream Milk 1L,Amul,6,58,68,387.6,39.6,UPI,Bengaluru - Koramangala,5
+ORD-2016,19-07-2023,Sunita Agarwal,Regular,Male,55+,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,6,32,42,214.2,22.2,Credit Card,Delhi - Lajpat Nagar,15
+ORD-1896,19-08-2023,Sachin Choudhary,Wholesale,Female,26-35,Pune,Maharashtra,Stationery & Misc,Cello Pens (5 pcs),Cello,25,38,52,1170.0,220.0,UPI,Pune - Wakad,10
+ORD-1424,19-08-2023,Rajesh Mishra,Regular,Female,36-45,Nagpur,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,3,120,160,480.0,120.0,UPI,Nagpur - Dharampeth,0
+ORD-1147,19-08-2023,Bhavna Saxena,Regular,Female,46-55,Hyderabad,Telangana,Personal Care,Lux Soap 100g,Lux,5,38,52,234.0,44.0,Cash,Hyderabad - Hitech City,10
+ORD-1389,19-08-2023,Usha Sharma,Regular,Female,36-45,Bengaluru,Karnataka,Household,Harpic Power Plus 500ml,Reckitt,2,120,160,320.0,80.0,Debit Card,Bengaluru - Whitefield,0
+ORD-1215,19-08-2023,Meena Mehta,Regular,Male,26-35,Ahmedabad,Gujarat,Household,Harpic Power Plus 200ml,Reckitt,1,58,78,78.0,20.0,UPI,Ahmedabad - Satellite,0
+ORD-1853,19-09-2023,Arjun Reddy,Premium,Male,26-35,Hyderabad,Telangana,Food & Grocery,Britannia Good Day 200g,Britannia,4,32,42,151.2,23.2,Credit Card,Hyderabad - Hitech City,10
+ORD-1336,19-09-2023,Aditya Mehta,Regular,Female,36-45,Delhi,Delhi,Household,Vim Dishwash Liquid 500ml,HUL,5,78,102,510.0,120.0,Credit Card,Delhi - Rohini,0
+ORD-1370,19-09-2023,Ajay Pillai,Regular,Female,46-55,Hyderabad,Telangana,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,6,65,88,501.6,111.6,UPI,Hyderabad - Hitech City,5
+ORD-1182,19-10-2023,Varsha Iyer,Regular,Female,36-45,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 10kg,ITC,5,380,490,2082.5,182.5,UPI,Hyderabad - Banjara Hills,15
+ORD-1051,19-10-2023,Asha Iyer,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3420.0,420.0,UPI,Mumbai - Andheri,10
+ORD-1059,19-10-2023,Nisha Agarwal,Wholesale,Male,55+,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,18,58,68,1101.6,57.6,Cash,Mumbai - Thane,10
+ORD-1580,19-11-2023,Shweta Singh,Wholesale,Male,26-35,Ahmedabad,Gujarat,Beverages,Coca-Cola 2L Bottle,Coca-Cola,27,78,98,2381.4,275.4,Wallet,Ahmedabad - Satellite,10
+ORD-1384,19-11-2023,Sunil Reddy,Wholesale,Male,26-35,Bengaluru,Karnataka,Personal Care,Lux Soap 100g,Lux,13,38,52,608.4,114.4,UPI,Bengaluru - Koramangala,10
+ORD-1742,19-11-2023,Deepa Patel,Regular,Male,18-25,Bengaluru,Karnataka,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,529.2,61.2,UPI,Bengaluru - Koramangala,10
+ORD-1278,19-12-2023,Arun Bhat,Regular,Male,26-35,Nashik,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,3,68,88,264.0,60.0,Debit Card,Nashik - Cidco,0
+ORD-1006,19-12-2023,Sneha Mehta,Regular,Female,46-55,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,918.0,138.0,Credit Card,Hyderabad - Hitech City,10
+ORD-1676,19-12-2023,Priya Pillai,Regular,Female,18-25,Hyderabad,Telangana,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,558.6,90.6,Credit Card,Hyderabad - Banjara Hills,5
+ORD-1915,19-12-2023,Ajay Agarwal,Regular,Female,36-45,Bengaluru,Karnataka,Food & Grocery,Tata Tea Premium 250g,Tata,6,110,145,870.0,210.0,Cash,Bengaluru - Koramangala,0
+ORD-1798,19-12-2023,Vijay Singh,Regular,Female,36-45,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,918.0,138.0,Debit Card,Pune - Wakad,10
+ORD-1160,20-01-2023,Anita Reddy,Wholesale,Male,55+,Mumbai,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,14,32,42,529.2,81.2,Cash,Mumbai - Thane,10
+ORD-1904,20-01-2023,Madhuri Saxena,Premium,Female,26-35,Mumbai,Maharashtra,Household,Surf Excel 500g,HUL,7,105,138,917.7,182.7,Credit Card,Mumbai - Borivali,5
+ORD-1159,20-01-2023,Divya Patel,Regular,Male,26-35,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,6,38,48,244.8,16.8,Wallet,Hyderabad - Hitech City,15
+ORD-1653,20-02-2023,Rajesh Iyer,Premium,Female,18-25,Mumbai,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,5,115,155,775.0,200.0,UPI,Mumbai - Borivali,0
+ORD-1018,20-02-2023,Lakshmi Joshi,Regular,Male,55+,Nashik,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,5,115,155,775.0,200.0,Cash,Nashik - Cidco,0
+ORD-1587,20-03-2023,Sachin Sharma,Regular,Female,55+,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,306.0,46.0,Credit Card,Mumbai - Thane,10
+ORD-1465,20-03-2023,Lakshmi Saxena,Wholesale,Female,36-45,Nagpur,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,24,65,90,1836.0,276.0,Cash,Nagpur - Dharampeth,15
+ORD-1332,20-03-2023,Shweta Joshi,Regular,Female,46-55,Mumbai,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,5,28,38,171.0,31.0,UPI,Mumbai - Thane,10
+ORD-1208,20-04-2023,Dinesh Joshi,Regular,Male,36-45,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,6,155,210,1260.0,330.0,UPI,Bengaluru - Koramangala,0
+ORD-1397,20-04-2023,Kiran Mishra,Premium,Female,26-35,Nashik,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,11,138,180,1881.0,363.0,Wallet,Nashik - Cidco,5
+ORD-1544,20-04-2023,Pramod Shah,Premium,Male,26-35,Mumbai,Maharashtra,Household,Surf Excel 500g,HUL,11,105,138,1518.0,363.0,Credit Card,Mumbai - Borivali,0
+ORD-1622,20-05-2023,Sunil Desai,Regular,Female,55+,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 5kg,ITC,4,200,260,936.0,136.0,Cash,Delhi - Rohini,10
+ORD-1161,20-05-2023,Usha Agarwal,Wholesale,Male,26-35,Hyderabad,Telangana,Household,Harpic Power Plus 500ml,Reckitt,21,120,160,3024.0,504.0,Cash,Hyderabad - Banjara Hills,10
+ORD-1380,20-05-2023,Priya Gupta,Premium,Female,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 420g,Nestle,10,65,90,810.0,160.0,UPI,Delhi - Connaught Place,10
+ORD-2005,20-06-2023,Priya Gupta,Regular,Female,26-35,Nashik,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,3,600,760,2280.0,480.0,UPI,Nashik - College Road,0
+ORD-1938,20-06-2023,Arun Bhat,Premium,Female,46-55,Pune,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,2,380,490,833.0,73.0,Credit Card,Pune - Wakad,15
+ORD-2044,20-06-2023,Rekha Kumar,Premium,Male,26-35,Nashik,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,3,120,160,456.0,96.0,Credit Card,Nashik - Cidco,5
+ORD-1808,20-07-2023,Asha Agarwal,Premium,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3800.0,800.0,UPI,Mumbai - Andheri,0
+ORD-1973,20-07-2023,Usha Reddy,Regular,Female,26-35,Delhi,Delhi,Household,Vim Dishwash Liquid 1L,HUL,5,138,180,900.0,210.0,Credit Card,Delhi - Rohini,0
+ORD-1632,20-07-2023,Priya Mehta,Regular,Male,46-55,Mumbai,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,1,280,380,380.0,100.0,Wallet,Mumbai - Thane,0
+ORD-2033,20-07-2023,Rajesh Mehta,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3420.0,420.0,Credit Card,Pune - Hadapsar,10
+ORD-1919,20-08-2023,Sanjay Mishra,Premium,Male,26-35,Pune,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,3,68,88,264.0,60.0,Cash,Pune - Hadapsar,0
+ORD-1307,20-08-2023,Vivek Agarwal,Premium,Male,18-25,Delhi,Delhi,Beverages,Frooti 250ml,Parle,7,15,22,154.0,49.0,Wallet,Delhi - Lajpat Nagar,0
+ORD-1561,20-08-2023,Varsha Bhat,Premium,Male,26-35,Bengaluru,Karnataka,Household,Tissue Paper Roll (Pack 6),Various,7,95,130,864.5,199.5,Credit Card,Bengaluru - Koramangala,5
+ORD-2008,20-08-2023,Rohit Joshi,Premium,Male,36-45,Mumbai,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,9,95,130,994.5,139.5,Debit Card,Mumbai - Andheri,15
+ORD-1608,20-09-2023,Usha Tiwari,Regular,Male,36-45,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,6,48,65,331.5,43.5,UPI,Pune - Kothrud,15
+ORD-1727,20-09-2023,Pramod Nair,Regular,Male,18-25,Delhi,Delhi,Personal Care,Colgate MaxFresh 200g,Colgate,6,82,110,594.0,102.0,UPI,Delhi - Lajpat Nagar,10
+ORD-2006,20-09-2023,Naveen Iyer,Premium,Female,55+,Nashik,Maharashtra,Household,Surf Excel 1kg,HUL,2,180,240,456.0,96.0,Credit Card,Nashik - Cidco,5
+ORD-1279,20-09-2023,Suresh Agarwal,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,4,38,48,192.0,40.0,UPI,Mumbai - Andheri,0
+ORD-1562,20-10-2023,Smita Pillai,Regular,Male,55+,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,5,250,310,1550.0,300.0,Cash,Bengaluru - Koramangala,0
+ORD-1886,20-10-2023,Shweta Reddy,Regular,Female,18-25,Pune,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,3,115,155,441.75,96.75,UPI,Pune - Wakad,5
+ORD-1371,20-10-2023,Anita Mehta,Regular,Male,18-25,Hyderabad,Telangana,Household,Vim Dishwash Liquid 1L,HUL,6,138,180,1026.0,198.0,UPI,Hyderabad - Hitech City,5
+ORD-1366,20-10-2023,Sunita Mehta,Regular,Male,46-55,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,2,155,210,420.0,110.0,Cash,Bengaluru - Whitefield,0
+ORD-1433,20-11-2023,Sanjay Choudhary,Premium,Male,46-55,Ahmedabad,Gujarat,Stationery & Misc,Milton Water Bottle 1L,Milton,13,280,380,4693.0,1053.0,UPI,Ahmedabad - Navrangpura,5
+ORD-1111,20-11-2023,Madhuri Saxena,Premium,Male,26-35,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,2,105,145,261.0,51.0,Cash,Mumbai - Thane,10
+ORD-1074,20-11-2023,Pooja Verma,Premium,Female,55+,Hyderabad,Telangana,Household,Surf Excel 1kg,HUL,6,180,240,1296.0,216.0,Wallet,Hyderabad - Banjara Hills,10
+ORD-1484,20-11-2023,Asha Singh,Regular,Male,18-25,Hyderabad,Telangana,Food & Grocery,Amul Full Cream Milk 1L,Amul,1,58,68,61.2,3.2,UPI,Hyderabad - Banjara Hills,10
+ORD-1592,20-12-2023,Rajesh Joshi,Premium,Female,18-25,Nashik,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,6,120,160,864.0,144.0,Debit Card,Nashik - Cidco,10
+ORD-1423,20-12-2023,Smita Mishra,Regular,Male,26-35,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,1,155,210,199.5,44.5,UPI,Bengaluru - Whitefield,5
+ORD-1228,20-12-2023,Harish Kapoor,Premium,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,6,20,28,168.0,48.0,UPI,Mumbai - Borivali,0
+ORD-1849,20-12-2023,Sushma Saxena,Premium,Male,18-25,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 420g,Nestle,9,65,90,769.5,184.5,Debit Card,Ahmedabad - Satellite,5
+ORD-2004,20-12-2023,Nikhil Rao,Premium,Male,46-55,Nashik,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,6,30,42,252.0,72.0,Credit Card,Nashik - Cidco,0
+ORD-1110,21-01-2023,Jyoti Kapoor,Regular,Female,55+,Delhi,Delhi,Stationery & Misc,Classmate Notebook 200pg,ITC,2,55,75,150.0,40.0,Cash,Delhi - Lajpat Nagar,0
+ORD-1980,21-01-2023,Meena Kumar,Regular,Female,26-35,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,4,195,265,1007.0,227.0,UPI,Bengaluru - Whitefield,5
+ORD-2002,21-02-2023,Geeta Mishra,Premium,Female,26-35,Ahmedabad,Gujarat,Food & Grocery,Amul Full Cream Milk 1L,Amul,2,58,68,136.0,20.0,Credit Card,Ahmedabad - Navrangpura,0
+ORD-1947,21-02-2023,Usha Pandey,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,6,600,760,4560.0,960.0,UPI,Hyderabad - Hitech City,0
+ORD-1745,21-02-2023,Geeta Iyer,Regular,Female,55+,Pune,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,5,110,145,688.75,138.75,UPI,Pune - Wakad,5
+ORD-1685,21-03-2023,Naveen Rao,Premium,Male,18-25,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 5kg,ITC,5,200,260,1105.0,105.0,Debit Card,Hyderabad - Banjara Hills,15
+ORD-1028,21-03-2023,Divya Verma,Wholesale,Male,46-55,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,28,155,210,4704.0,364.0,UPI,Mumbai - Andheri,20
+ORD-1145,21-04-2023,Asha Pillai,Regular,Male,18-25,Nagpur,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,2,280,380,684.0,124.0,Credit Card,Nagpur - Dharampeth,10
+ORD-1130,21-05-2023,Sunil Shah,Premium,Male,18-25,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,9,68,88,712.8,100.8,Cash,Mumbai - Andheri,10
+ORD-1139,21-05-2023,Pooja Kapoor,Regular,Female,36-45,Ahmedabad,Gujarat,Household,Vim Dishwash Liquid 500ml,HUL,5,78,102,510.0,120.0,Debit Card,Ahmedabad - Navrangpura,0
+ORD-1615,21-05-2023,Sushma Mishra,Regular,Male,46-55,Nagpur,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,1,20,28,25.2,5.2,UPI,Nagpur - Dharampeth,10
+ORD-1631,21-05-2023,Jyoti Patel,Regular,Female,26-35,Hyderabad,Telangana,Household,Vim Dishwash Liquid 1L,HUL,4,138,180,720.0,168.0,Credit Card,Hyderabad - Hitech City,0
+ORD-1764,21-06-2023,Aditya Saxena,Regular,Female,18-25,Ahmedabad,Gujarat,Household,Harpic Power Plus 500ml,Reckitt,5,120,160,720.0,120.0,UPI,Ahmedabad - Satellite,10
+ORD-1401,21-06-2023,Meena Mehta,Regular,Female,26-35,Mumbai,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,1,95,130,123.5,28.5,Debit Card,Mumbai - Borivali,5
+ORD-1426,21-06-2023,Kavitha Joshi,Regular,Male,18-25,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,2,155,210,378.0,68.0,Debit Card,Bengaluru - Koramangala,10
+ORD-1483,21-06-2023,Ravi Joshi,Premium,Female,18-25,Ahmedabad,Gujarat,Food & Grocery,Aashirvaad Aata 10kg,ITC,4,380,490,1960.0,440.0,Credit Card,Ahmedabad - Satellite,0
+ORD-1243,21-07-2023,Sunita Mehta,Regular,Female,26-35,Pune,Maharashtra,Stationery & Misc,Classmate Notebook 100pg,ITC,3,32,45,121.5,25.5,UPI,Pune - Wakad,10
+ORD-1414,21-07-2023,Jyoti Saxena,Regular,Male,36-45,Delhi,Delhi,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,3,65,88,237.6,42.6,Cash,Delhi - Connaught Place,10
+ORD-1087,21-08-2023,Harish Sharma,Regular,Male,36-45,Delhi,Delhi,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,1,155,210,210.0,55.0,UPI,Delhi - Rohini,0
+ORD-1491,21-08-2023,Rajesh Agarwal,Regular,Female,18-25,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,5,155,210,1050.0,275.0,UPI,Pune - Wakad,0
+ORD-1734,21-09-2023,Bhavna Tiwari,Wholesale,Male,55+,Pune,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,25,38,48,1020.0,70.0,UPI,Pune - Wakad,15
+ORD-1214,21-10-2023,Amit Mishra,Regular,Female,36-45,Pune,Maharashtra,Beverages,Frooti 250ml,Parle,1,15,22,22.0,7.0,Cash,Pune - Hadapsar,0
+ORD-1702,21-11-2023,Anita Mehta,Premium,Male,46-55,Mumbai,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,13,30,42,491.4,101.4,Wallet,Mumbai - Thane,10
+ORD-1962,21-11-2023,Usha Choudhary,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,2,65,90,171.0,41.0,Cash,Mumbai - Andheri,5
+ORD-1485,21-12-2023,Jyoti Mishra,Regular,Male,36-45,Pune,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,4,30,42,168.0,48.0,Cash,Pune - Kothrud,0
+ORD-1516,22-01-2023,Rekha Tiwari,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,4,130,170,578.0,58.0,Cash,Bengaluru - Koramangala,15
+ORD-1402,22-01-2023,Sanjay Gupta,Regular,Male,26-35,Delhi,Delhi,Beverages,Maaza Mango 250ml,Coca-Cola,5,18,25,118.75,28.75,UPI,Delhi - Connaught Place,5
+ORD-1855,22-01-2023,Usha Mishra,Premium,Female,55+,Mumbai,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,9,28,38,290.7,38.7,UPI,Mumbai - Borivali,15
+ORD-1929,22-02-2023,Pramod Kumar,Regular,Female,18-25,Nashik,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,2,38,48,86.4,10.4,UPI,Nashik - Cidco,10
+ORD-1001,22-02-2023,Amit Sharma,Regular,Male,36-45,Hyderabad,Telangana,Household,Harpic Power Plus 200ml,Reckitt,6,58,78,421.2,73.2,UPI,Hyderabad - Hitech City,10
+ORD-1588,22-02-2023,Asha Bhat,Regular,Female,55+,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,1,130,170,153.0,23.0,Cash,Hyderabad - Hitech City,10
+ORD-1522,22-02-2023,Madhuri Pillai,Regular,Male,46-55,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,2,600,760,1520.0,320.0,Debit Card,Pune - Wakad,0
+ORD-1225,22-02-2023,Suresh Shah,Regular,Female,46-55,Nashik,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,6,95,125,750.0,180.0,Debit Card,Nashik - College Road,0
+ORD-1355,22-03-2023,Vivek Saxena,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,1,68,88,88.0,20.0,Cash,Mumbai - Andheri,0
+ORD-1158,22-03-2023,Rajesh Reddy,Regular,Female,26-35,Bengaluru,Karnataka,Beverages,Coca-Cola 2L Bottle,Coca-Cola,5,78,98,465.5,75.5,UPI,Bengaluru - Koramangala,5
+ORD-1811,22-04-2023,Suresh Nair,Wholesale,Male,26-35,Pune,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,9,58,78,631.8,109.8,Cash,Pune - Wakad,10
+ORD-1972,22-04-2023,Geeta Agarwal,Premium,Female,26-35,Hyderabad,Telangana,Household,Tissue Paper Roll (Pack 6),Various,8,95,130,988.0,228.0,UPI,Hyderabad - Hitech City,5
+ORD-1086,22-04-2023,Vijay Saxena,Regular,Male,46-55,Delhi,Delhi,Personal Care,Lux Soap 100g,Lux,3,38,52,148.2,34.2,UPI,Delhi - Rohini,5
+ORD-1501,22-05-2023,Asha Kapoor,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Tata Tea Premium 250g,Tata,4,110,145,580.0,140.0,Cash,Bengaluru - Koramangala,0
+ORD-1196,22-05-2023,Geeta Nair,Regular,Female,46-55,Pune,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,4,200,260,988.0,188.0,Wallet,Pune - Hadapsar,5
+ORD-1172,22-05-2023,Aditya Verma,Regular,Male,18-25,Nashik,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,2,58,78,156.0,40.0,Cash,Nashik - Cidco,0
+ORD-1271,22-05-2023,Bhavna Bhat,Regular,Male,46-55,Delhi,Delhi,Food & Grocery,Parle-G Biscuits 200g,Parle,3,20,28,79.8,19.8,Cash,Delhi - Connaught Place,5
+ORD-2038,22-05-2023,Manoj Rao,Wholesale,Female,26-35,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 420g,Nestle,14,65,90,1071.0,161.0,UPI,Ahmedabad - Navrangpura,15
+ORD-1543,22-06-2023,Rekha Rao,Premium,Female,18-25,Mumbai,Maharashtra,Household,Surf Excel 500g,HUL,5,105,138,655.5,130.5,Wallet,Mumbai - Andheri,5
+ORD-1878,22-06-2023,Sushma Desai,Wholesale,Female,46-55,Nagpur,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,27,250,310,6696.0,-54.0,Credit Card,Nagpur - Sitabuldi,20
+ORD-1895,22-06-2023,Bhavna Kumar,Premium,Female,36-45,Mumbai,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,3,38,48,122.4,8.4,Wallet,Mumbai - Thane,15
+ORD-1568,22-07-2023,Madhuri Patel,Premium,Male,55+,Ahmedabad,Gujarat,Food & Grocery,Parle-G Biscuits 200g,Parle,6,20,28,151.2,31.2,Debit Card,Ahmedabad - Satellite,10
+ORD-1650,22-07-2023,Pramod Joshi,Regular,Female,46-55,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 10kg,ITC,2,380,490,980.0,220.0,Wallet,Bengaluru - Koramangala,0
+ORD-1038,22-08-2023,Madhuri Pillai,Premium,Female,36-45,Mumbai,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,3,195,265,795.0,210.0,UPI,Mumbai - Borivali,0
+ORD-1379,22-09-2023,Dinesh Nair,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,2,65,90,162.0,32.0,Cash,Mumbai - Thane,10
+ORD-1340,22-09-2023,Sachin Pillai,Wholesale,Female,26-35,Delhi,Delhi,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,12,155,210,2268.0,408.0,UPI,Delhi - Connaught Place,10
+ORD-2009,22-10-2023,Sanjay Iyer,Wholesale,Female,18-25,Mumbai,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,22,95,130,2574.0,484.0,Cash,Mumbai - Borivali,10
+ORD-2040,22-10-2023,Varsha Choudhary,Premium,Male,26-35,Delhi,Delhi,Personal Care,Dove Shampoo 180ml,Dove,3,115,155,465.0,120.0,Credit Card,Delhi - Rohini,0
+ORD-1899,22-10-2023,Arjun Joshi,Regular,Female,18-25,Ahmedabad,Gujarat,Household,Harpic Power Plus 200ml,Reckitt,3,58,78,198.9,24.9,UPI,Ahmedabad - Satellite,15
+ORD-1600,22-10-2023,Varsha Choudhary,Premium,Female,26-35,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,5,155,210,1050.0,275.0,Debit Card,Mumbai - Andheri,0
+ORD-1957,22-10-2023,Smita Saxena,Regular,Female,18-25,Pune,Maharashtra,Household,Surf Excel 1kg,HUL,2,180,240,456.0,96.0,Cash,Pune - Hadapsar,5
+ORD-1819,22-10-2023,Deepa Patel,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,7,12,18,100.8,16.8,Credit Card,Mumbai - Thane,20
+ORD-1103,22-10-2023,Ravi Reddy,Wholesale,Female,36-45,Delhi,Delhi,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,19,48,65,1111.5,199.5,UPI,Delhi - Connaught Place,10
+ORD-1174,22-10-2023,Kavitha Saxena,Regular,Female,26-35,Nagpur,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,7,110,145,964.25,194.25,Cash,Nagpur - Dharampeth,5
+ORD-1240,22-11-2023,Rahul Saxena,Regular,Male,55+,Mumbai,Maharashtra,Stationery & Misc,Classmate Notebook 200pg,ITC,3,55,75,191.25,26.25,UPI,Mumbai - Andheri,15
+ORD-1517,22-11-2023,Asha Choudhary,Regular,Female,26-35,Nashik,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,7,120,160,1064.0,224.0,Debit Card,Nashik - College Road,5
+ORD-1624,22-11-2023,Aditya Iyer,Wholesale,Female,26-35,Mumbai,Maharashtra,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,19,65,88,1504.8,269.8,Cash,Mumbai - Borivali,10
+ORD-2043,22-11-2023,Madhuri Agarwal,Regular,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,7,12,18,126.0,42.0,UPI,Mumbai - Andheri,0
+ORD-1211,22-11-2023,Asha Reddy,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,5,130,170,807.5,157.5,UPI,Mumbai - Borivali,5
+ORD-1198,22-12-2023,Deepa Iyer,Regular,Female,18-25,Mumbai,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,5,82,110,550.0,140.0,UPI,Mumbai - Thane,0
+ORD-1649,22-12-2023,Sushma Shah,Premium,Female,26-35,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,10,105,145,1377.5,327.5,Debit Card,Mumbai - Borivali,5
+ORD-1124,23-01-2023,Priya Rao,Regular,Female,26-35,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,4,75,95,342.0,42.0,Debit Card,Mumbai - Borivali,10
+ORD-1324,23-02-2023,Rohit Saxena,Wholesale,Female,36-45,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,18,38,48,777.6,93.6,UPI,Hyderabad - Hitech City,10
+ORD-1603,23-03-2023,Rekha Verma,Regular,Female,26-35,Mumbai,Maharashtra,Personal Care,Lux Soap 100g,Lux,6,38,52,312.0,84.0,Wallet,Mumbai - Andheri,0
+ORD-1165,23-04-2023,Harish Rao,Regular,Female,18-25,Delhi,Delhi,Beverages,Sprite 600ml Bottle,Coca-Cola,2,30,42,67.2,7.2,Cash,Delhi - Lajpat Nagar,20
+ORD-1911,23-04-2023,Ravi Mehta,Regular,Male,26-35,Nashik,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,6,12,18,102.6,30.6,Cash,Nashik - Cidco,5
+ORD-1253,23-04-2023,Divya Joshi,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,2,20,28,50.4,10.4,UPI,Pune - Wakad,10
+ORD-1359,23-04-2023,Ravi Rao,Regular,Male,46-55,Hyderabad,Telangana,Personal Care,Lux Soap 100g,Lux,6,38,52,280.8,52.8,Cash,Hyderabad - Hitech City,10
+ORD-1470,23-04-2023,Priya Pillai,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,8,65,90,648.0,128.0,UPI,Pune - Hadapsar,10
+ORD-1706,23-04-2023,Arjun Gupta,Regular,Female,18-25,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,3,138,180,513.0,99.0,Debit Card,Mumbai - Borivali,5
+ORD-1613,23-05-2023,Pramod Agarwal,Wholesale,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,21,12,18,340.2,88.2,Credit Card,Mumbai - Thane,10
+ORD-1219,23-05-2023,Asha Iyer,Regular,Female,26-35,Nashik,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,6,65,90,486.0,96.0,Cash,Nashik - Cidco,10
+ORD-1302,23-06-2023,Lakshmi Tiwari,Wholesale,Male,26-35,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,29,38,48,1252.8,150.8,Cash,Hyderabad - Hitech City,10
+ORD-1017,23-06-2023,Rajesh Pandey,Regular,Male,26-35,Pune,Maharashtra,Stationery & Misc,Classmate Notebook 200pg,ITC,6,55,75,382.5,52.5,Cash,Pune - Wakad,15
+ORD-1637,23-06-2023,Anita Bhat,Premium,Male,26-35,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,3,48,65,175.5,31.5,UPI,Bengaluru - Koramangala,10
+ORD-1073,23-07-2023,Dinesh Shah,Regular,Female,46-55,Nashik,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,6,110,145,783.0,123.0,Wallet,Nashik - College Road,10
+ORD-1368,23-07-2023,Manoj Tiwari,Wholesale,Male,18-25,Mumbai,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,6,20,28,151.2,31.2,Credit Card,Mumbai - Thane,10
+ORD-1595,23-08-2023,Bhavna Pillai,Premium,Male,55+,Bengaluru,Karnataka,Household,Surf Excel 500g,HUL,9,105,138,993.6,48.6,Credit Card,Bengaluru - Whitefield,20
+ORD-1837,23-09-2023,Varsha Kapoor,Regular,Female,18-25,Nagpur,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,3,105,145,391.5,76.5,Debit Card,Nagpur - Sitabuldi,10
+ORD-1224,23-09-2023,Anita Kumar,Regular,Male,18-25,Bengaluru,Karnataka,Food & Grocery,Maggi Noodles 420g,Nestle,2,65,90,162.0,32.0,Wallet,Bengaluru - Koramangala,10
+ORD-1802,23-09-2023,Pramod Verma,Regular,Female,26-35,Delhi,Delhi,Food & Grocery,Maggi Noodles 70g,Nestle,3,12,18,45.9,9.9,UPI,Delhi - Lajpat Nagar,15
+ORD-1133,23-09-2023,Manoj Choudhary,Premium,Male,26-35,Hyderabad,Telangana,Stationery & Misc,Classmate Notebook 200pg,ITC,9,55,75,641.25,146.25,Cash,Hyderabad - Hitech City,5
+ORD-2027,23-09-2023,Priya Pandey,Premium,Female,26-35,Delhi,Delhi,Personal Care,Dove Shampoo 180ml,Dove,7,115,155,1085.0,280.0,UPI,Delhi - Rohini,0
+ORD-1898,23-09-2023,Ajay Iyer,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3230.0,230.0,Debit Card,Hyderabad - Hitech City,15
+ORD-1766,23-10-2023,Nikhil Gupta,Premium,Female,18-25,Pune,Maharashtra,Beverages,Frooti 250ml,Parle,3,15,22,62.7,17.7,UPI,Pune - Hadapsar,5
+ORD-1949,23-10-2023,Arun Reddy,Regular,Male,18-25,Pune,Maharashtra,Household,Surf Excel 500g,HUL,3,105,138,393.3,78.3,Credit Card,Pune - Kothrud,5
+ORD-1828,23-10-2023,Vijay Kumar,Regular,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,3,130,170,459.0,69.0,UPI,Bengaluru - Koramangala,10
+ORD-1004,23-10-2023,Sanjay Reddy,Premium,Male,18-25,Ahmedabad,Gujarat,Food & Grocery,Tata Tea Premium 250g,Tata,9,110,145,1305.0,315.0,Wallet,Ahmedabad - Navrangpura,0
+ORD-1288,23-10-2023,Pooja Gupta,Regular,Female,46-55,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,2,600,760,1368.0,168.0,Cash,Pune - Wakad,10
+ORD-1459,23-10-2023,Sunita Verma,Regular,Male,36-45,Delhi,Delhi,Personal Care,Colgate MaxFresh 200g,Colgate,1,82,110,104.5,22.5,Credit Card,Delhi - Lajpat Nagar,5
+ORD-1638,23-11-2023,Bhavna Mishra,Wholesale,Female,26-35,Pune,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,11,38,48,475.2,57.2,UPI,Pune - Wakad,10
+ORD-2021,23-11-2023,Manoj Gupta,Regular,Female,26-35,Nashik,Maharashtra,Household,Tissue Paper Pocket Pack,Various,6,18,26,156.0,48.0,UPI,Nashik - Cidco,0
+ORD-1795,23-12-2023,Nisha Rao,Wholesale,Male,36-45,Ahmedabad,Gujarat,Food & Grocery,Britannia Good Day 200g,Britannia,18,32,42,680.4,104.4,Cash,Ahmedabad - Satellite,10
+ORD-1245,23-12-2023,Nikhil Gupta,Regular,Male,46-55,Mumbai,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,6,28,38,205.2,37.2,UPI,Mumbai - Andheri,10
+ORD-1348,23-12-2023,Sachin Mehta,Regular,Female,18-25,Mumbai,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,6,95,130,702.0,132.0,Credit Card,Mumbai - Thane,10
+ORD-1187,23-12-2023,Smita Patel,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,340.0,80.0,UPI,Mumbai - Thane,0
+ORD-1410,23-12-2023,Rahul Singh,Regular,Male,26-35,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 5kg,ITC,2,200,260,468.0,68.0,Cash,Delhi - Rohini,10
+ORD-1870,23-12-2023,Meena Mishra,Regular,Female,36-45,Mumbai,Maharashtra,Household,Tissue Paper Pocket Pack,Various,4,18,26,104.0,32.0,UPI,Mumbai - Borivali,0
+ORD-1909,23-12-2023,Sachin Tiwari,Premium,Male,36-45,Nashik,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,7,105,145,964.25,229.25,Debit Card,Nashik - College Road,5
+ORD-1647,24-01-2023,Arjun Gupta,Wholesale,Male,46-55,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,12,130,170,1836.0,276.0,Cash,Mumbai - Thane,10
+ORD-1395,24-02-2023,Aditya Verma,Premium,Female,36-45,Mumbai,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,8,280,380,2736.0,496.0,Credit Card,Mumbai - Borivali,10
+ORD-1272,24-02-2023,Dinesh Rao,Premium,Male,46-55,Nashik,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,3,58,68,183.6,9.6,Credit Card,Nashik - Cidco,10
+ORD-1186,24-02-2023,Bhavna Kapoor,Premium,Male,26-35,Mumbai,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,4,95,130,442.0,62.0,UPI,Mumbai - Borivali,15
+ORD-1357,24-02-2023,Meena Kapoor,Regular,Female,26-35,Mumbai,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,189.0,39.0,Wallet,Mumbai - Thane,10
+ORD-1854,24-02-2023,Arjun Mishra,Regular,Female,18-25,Ahmedabad,Gujarat,Personal Care,Lux Soap 100g,Lux,6,38,52,296.4,68.4,UPI,Ahmedabad - Navrangpura,5
+ORD-1026,24-03-2023,Meena Singh,Premium,Female,36-45,Nashik,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,6,250,310,1674.0,174.0,Wallet,Nashik - Cidco,10
+ORD-1507,24-03-2023,Pramod Gupta,Premium,Male,55+,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 5kg,ITC,4,200,260,1040.0,240.0,Cash,Bengaluru - Whitefield,0
+ORD-1430,24-03-2023,Sushma Rao,Regular,Male,55+,Hyderabad,Telangana,Stationery & Misc,Classmate Notebook 200pg,ITC,2,55,75,135.0,25.0,Wallet,Hyderabad - Banjara Hills,10
+ORD-1737,24-03-2023,Rajesh Kumar,Premium,Female,18-25,Nagpur,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,9,600,760,6840.0,1440.0,UPI,Nagpur - Sitabuldi,0
+ORD-1353,24-04-2023,Deepa Pillai,Regular,Male,36-45,Delhi,Delhi,Stationery & Misc,Cello Pens (5 pcs),Cello,3,38,52,148.2,34.2,Debit Card,Delhi - Lajpat Nagar,5
+ORD-1259,24-04-2023,Kavitha Iyer,Regular,Male,55+,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,306.0,16.0,Debit Card,Mumbai - Borivali,10
+ORD-2029,24-04-2023,Vivek Kapoor,Regular,Male,36-45,Ahmedabad,Gujarat,Personal Care,Colgate Strong Teeth 300g,Colgate,6,95,125,675.0,105.0,Cash,Ahmedabad - Satellite,10
+ORD-1983,24-04-2023,Rekha Choudhary,Regular,Female,36-45,Mumbai,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,1,120,160,136.0,16.0,UPI,Mumbai - Andheri,15
+ORD-1524,24-04-2023,Rekha Gupta,Regular,Male,36-45,Hyderabad,Telangana,Food & Grocery,Tata Tea Premium 250g,Tata,1,110,145,145.0,35.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1199,24-05-2023,Pramod Desai,Regular,Female,26-35,Bengaluru,Karnataka,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,4,28,40,136.0,24.0,Cash,Bengaluru - Whitefield,15
+ORD-1363,24-05-2023,Shweta Tiwari,Regular,Male,18-25,Delhi,Delhi,Household,Tissue Paper Pocket Pack,Various,5,18,26,123.5,33.5,Wallet,Delhi - Rohini,5
+ORD-1744,24-05-2023,Sneha Joshi,Regular,Female,26-35,Nagpur,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,3,30,42,100.8,10.8,UPI,Nagpur - Sitabuldi,20
+ORD-1438,24-05-2023,Sunil Pandey,Regular,Female,55+,Pune,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,2,68,88,149.6,13.6,Credit Card,Pune - Wakad,15
+ORD-1142,24-06-2023,Nikhil Rao,Regular,Female,46-55,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,306.0,46.0,Wallet,Pune - Kothrud,10
+ORD-1616,24-06-2023,Jyoti Iyer,Regular,Female,18-25,Nagpur,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,1,195,265,251.75,56.75,Cash,Nagpur - Sitabuldi,5
+ORD-1634,24-06-2023,Lakshmi Singh,Regular,Female,36-45,Hyderabad,Telangana,Household,Harpic Power Plus 200ml,Reckitt,2,58,78,132.6,16.6,Debit Card,Hyderabad - Banjara Hills,15
+ORD-1656,24-06-2023,Shweta Choudhary,Premium,Female,46-55,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,10,48,65,585.0,105.0,Cash,Mumbai - Andheri,10
+ORD-1114,24-06-2023,Suresh Gupta,Regular,Female,26-35,Bengaluru,Karnataka,Food & Grocery,Tata Tea Premium 250g,Tata,2,110,145,232.0,12.0,UPI,Bengaluru - Whitefield,20
+ORD-1988,24-07-2023,Sunita Pandey,Regular,Female,36-45,Delhi,Delhi,Household,Harpic Power Plus 200ml,Reckitt,1,58,78,70.2,12.2,Wallet,Delhi - Rohini,10
+ORD-1844,24-07-2023,Rekha Pillai,Premium,Male,46-55,Nagpur,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,8,28,38,243.2,19.2,UPI,Nagpur - Sitabuldi,20
+ORD-2041,24-08-2023,Sunil Verma,Regular,Male,55+,Nashik,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,4,75,95,342.0,42.0,Debit Card,Nashik - Cidco,10
+ORD-1469,24-09-2023,Rahul Saxena,Premium,Male,26-35,Hyderabad,Telangana,Household,Harpic Power Plus 200ml,Reckitt,5,58,78,370.5,80.5,UPI,Hyderabad - Banjara Hills,5
+ORD-1680,24-09-2023,Rohit Tiwari,Premium,Female,36-45,Delhi,Delhi,Household,Harpic Power Plus 200ml,Reckitt,8,58,78,592.8,128.8,UPI,Delhi - Connaught Place,5
+ORD-1793,24-10-2023,Nikhil Sharma,Regular,Female,36-45,Hyderabad,Telangana,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,7,38,48,302.4,36.4,UPI,Hyderabad - Hitech City,10
+ORD-1339,24-10-2023,Ajay Rao,Premium,Male,26-35,Hyderabad,Telangana,Beverages,Sprite 600ml Bottle,Coca-Cola,7,30,42,279.3,69.3,Debit Card,Hyderabad - Hitech City,5
+ORD-1151,24-10-2023,Arun Kapoor,Wholesale,Male,36-45,Bengaluru,Karnataka,Beverages,Sprite 600ml Bottle,Coca-Cola,39,30,42,1474.2,304.2,Debit Card,Bengaluru - Koramangala,10
+ORD-1494,24-10-2023,Rahul Verma,Regular,Male,46-55,Nashik,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,5,58,78,390.0,100.0,Wallet,Nashik - College Road,0
+ORD-1850,24-11-2023,Rahul Tiwari,Regular,Female,36-45,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,7,48,65,386.75,50.75,Cash,Bengaluru - Koramangala,15
+ORD-1443,24-11-2023,Arjun Nair,Regular,Female,26-35,Delhi,Delhi,Personal Care,Lux Soap 100g,Lux,3,38,52,132.6,18.6,Cash,Delhi - Connaught Place,15
+ORD-1688,24-12-2023,Usha Saxena,Premium,Male,26-35,Bengaluru,Karnataka,Personal Care,Lux Soap 3x100g Pack,Lux,2,105,145,261.0,51.0,UPI,Bengaluru - Koramangala,10
+ORD-1498,24-12-2023,Pooja Pillai,Regular,Male,46-55,Pune,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,3,12,18,43.2,7.2,Credit Card,Pune - Wakad,20
+ORD-1691,24-12-2023,Rahul Kumar,Premium,Male,46-55,Hyderabad,Telangana,Household,Vim Dishwash Liquid 500ml,HUL,8,78,102,775.2,151.2,UPI,Hyderabad - Banjara Hills,5
+ORD-1364,24-12-2023,Rahul Saxena,Regular,Female,36-45,Pune,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,1,82,110,104.5,22.5,UPI,Pune - Hadapsar,5
+ORD-1576,25-01-2023,Sneha Singh,Premium,Female,26-35,Mumbai,Maharashtra,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,5,28,40,170.0,30.0,Debit Card,Mumbai - Borivali,15
+ORD-1127,25-01-2023,Geeta Verma,Regular,Female,26-35,Nagpur,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,3,28,38,96.9,12.9,Credit Card,Nagpur - Sitabuldi,15
+ORD-1506,25-01-2023,Arun Pillai,Wholesale,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,29,250,310,8091.0,841.0,Wallet,Mumbai - Thane,10
+ORD-1534,25-02-2023,Sunil Gupta,Regular,Female,26-35,Hyderabad,Telangana,Stationery & Misc,Milton Water Bottle 1L,Milton,4,280,380,1520.0,400.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1879,25-02-2023,Dinesh Mishra,Premium,Female,46-55,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,2,155,210,378.0,68.0,Cash,Mumbai - Borivali,10
+ORD-1005,25-03-2023,Varsha Agarwal,Premium,Male,36-45,Delhi,Delhi,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,7,48,65,432.25,96.25,UPI,Delhi - Connaught Place,5
+ORD-1047,25-03-2023,Rekha Bhat,Premium,Male,36-45,Nashik,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,3,120,160,384.0,24.0,Credit Card,Nashik - Cidco,20
+ORD-1419,25-03-2023,Rahul Nair,Regular,Male,26-35,Hyderabad,Telangana,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,340.0,80.0,Wallet,Hyderabad - Banjara Hills,0
+ORD-1763,25-04-2023,Bhavna Iyer,Regular,Female,26-35,Delhi,Delhi,Beverages,Pepsi 600ml Bottle,PepsiCo,1,30,42,42.0,12.0,UPI,Delhi - Lajpat Nagar,0
+ORD-1171,25-04-2023,Usha Saxena,Regular,Male,55+,Pune,Maharashtra,Food & Grocery,Parle-G Biscuits 200g,Parle,2,20,28,47.6,7.6,Debit Card,Pune - Hadapsar,15
+ORD-1327,25-05-2023,Aditya Sharma,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,1,28,38,34.2,6.2,Cash,Pune - Wakad,10
+ORD-1360,25-06-2023,Vivek Desai,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,6,65,90,540.0,150.0,Credit Card,Pune - Hadapsar,0
+ORD-1205,25-06-2023,Vivek Tiwari,Regular,Male,36-45,Nashik,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,3,32,42,119.7,23.7,UPI,Nashik - College Road,5
+ORD-1025,25-06-2023,Manoj Patel,Regular,Female,36-45,Delhi,Delhi,Beverages,Sprite 600ml Bottle,Coca-Cola,2,30,42,84.0,24.0,UPI,Delhi - Rohini,0
+ORD-1945,25-06-2023,Nisha Nair,Premium,Female,18-25,Hyderabad,Telangana,Food & Grocery,Britannia Marie Gold 250g,Britannia,5,28,38,171.0,31.0,UPI,Hyderabad - Banjara Hills,10
+ORD-1221,25-06-2023,Sunil Mishra,Regular,Male,18-25,Mumbai,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,4,58,68,231.2,-0.8,UPI,Mumbai - Thane,15
+ORD-1751,25-07-2023,Arun Bhat,Regular,Male,26-35,Delhi,Delhi,Food & Grocery,Parle-G Biscuits 200g,Parle,4,20,28,100.8,20.8,UPI,Delhi - Connaught Place,10
+ORD-1352,25-07-2023,Sunil Sharma,Regular,Male,18-25,Hyderabad,Telangana,Personal Care,Colgate MaxFresh 200g,Colgate,5,82,110,495.0,85.0,Debit Card,Hyderabad - Hitech City,10
+ORD-1563,25-07-2023,Geeta Joshi,Wholesale,Female,18-25,Delhi,Delhi,Food & Grocery,Britannia Good Day 200g,Britannia,6,32,42,226.8,34.8,Wallet,Delhi - Lajpat Nagar,10
+ORD-1532,25-07-2023,Arun Singh,Regular,Male,36-45,Bengaluru,Karnataka,Personal Care,Dove Shampoo 180ml,Dove,4,115,155,558.0,98.0,UPI,Bengaluru - Koramangala,10
+ORD-1068,25-08-2023,Arjun Kapoor,Regular,Male,26-35,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,1,18,25,20.0,2.0,Debit Card,Bengaluru - Whitefield,20
+ORD-1824,25-09-2023,Sunita Iyer,Premium,Female,36-45,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,3,95,130,370.5,85.5,Credit Card,Pune - Hadapsar,5
+ORD-1391,25-09-2023,Suresh Joshi,Regular,Male,46-55,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,1,28,38,34.2,6.2,Credit Card,Pune - Hadapsar,10
+ORD-1944,25-09-2023,Sushma Shah,Regular,Male,18-25,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,826.5,196.5,UPI,Mumbai - Thane,5
+ORD-2037,25-09-2023,Aditya Tiwari,Premium,Female,26-35,Delhi,Delhi,Household,Tissue Paper Pocket Pack,Various,5,18,26,130.0,40.0,Credit Card,Delhi - Rohini,0
+ORD-1581,25-09-2023,Amit Kapoor,Wholesale,Male,36-45,Nagpur,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,12,145,200,2160.0,420.0,UPI,Nagpur - Dharampeth,10
+ORD-1797,25-09-2023,Divya Mishra,Premium,Female,18-25,Ahmedabad,Gujarat,Personal Care,Lux Soap 3x100g Pack,Lux,8,105,145,928.0,88.0,Cash,Ahmedabad - Navrangpura,20
+ORD-1992,25-10-2023,Kiran Agarwal,Regular,Male,36-45,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,1,15,22,20.9,5.9,UPI,Mumbai - Borivali,5
+ORD-1518,25-10-2023,Sunil Saxena,Premium,Female,46-55,Pune,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,9,115,155,1325.25,290.25,Debit Card,Pune - Hadapsar,5
+ORD-1519,25-10-2023,Suresh Rao,Premium,Female,26-35,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1325.0,350.0,UPI,Bengaluru - Koramangala,0
+ORD-1756,25-10-2023,Sanjay Verma,Regular,Female,18-25,Hyderabad,Telangana,Household,Harpic Power Plus 200ml,Reckitt,2,58,78,140.4,24.4,UPI,Hyderabad - Hitech City,10
+ORD-1686,25-11-2023,Amit Kumar,Regular,Male,26-35,Ahmedabad,Gujarat,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,3,65,88,211.2,16.2,Cash,Ahmedabad - Navrangpura,20
+ORD-1137,25-11-2023,Vivek Gupta,Regular,Female,36-45,Nagpur,Maharashtra,Household,Surf Excel 500g,HUL,3,105,138,414.0,99.0,Credit Card,Nagpur - Sitabuldi,0
+ORD-1511,25-11-2023,Sunita Desai,Regular,Male,46-55,Hyderabad,Telangana,Personal Care,Dove Shampoo 180ml,Dove,6,115,155,930.0,240.0,UPI,Hyderabad - Hitech City,0
+ORD-1326,25-11-2023,Sushma Patel,Regular,Male,36-45,Nashik,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,1,28,38,34.2,6.2,Debit Card,Nashik - Cidco,10
+ORD-1152,25-12-2023,Ravi Gupta,Regular,Male,26-35,Hyderabad,Telangana,Food & Grocery,Britannia Marie Gold 250g,Britannia,5,28,38,190.0,50.0,Cash,Hyderabad - Banjara Hills,0
+ORD-2046,25-12-2023,Dinesh Joshi,Premium,Female,36-45,Ahmedabad,Gujarat,Food & Grocery,Aashirvaad Aata 10kg,ITC,10,380,490,4410.0,610.0,Cash,Ahmedabad - Navrangpura,10
+ORD-1312,25-12-2023,Madhuri Iyer,Regular,Female,46-55,Mumbai,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,5,82,110,467.5,57.5,Debit Card,Mumbai - Thane,15
+ORD-1084,25-12-2023,Amit Patel,Premium,Female,18-25,Nagpur,Maharashtra,Stationery & Misc,Classmate Notebook 100pg,ITC,9,32,45,384.75,96.75,UPI,Nagpur - Sitabuldi,5
+ORD-1710,25-12-2023,Nikhil Bhat,Premium,Female,18-25,Mumbai,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,178.5,28.5,Credit Card,Mumbai - Borivali,15
+ORD-1884,26-01-2023,Naveen Mishra,Wholesale,Male,26-35,Nagpur,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,25,78,98,2205.0,255.0,Debit Card,Nagpur - Dharampeth,10
+ORD-2031,26-01-2023,Jyoti Verma,Wholesale,Female,26-35,Hyderabad,Telangana,Beverages,Maaza Mango 250ml,Coca-Cola,13,18,25,260.0,26.0,Credit Card,Hyderabad - Hitech City,20
+ORD-1609,26-02-2023,Kavitha Kumar,Premium,Female,18-25,Pune,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,8,115,155,1240.0,320.0,Cash,Pune - Wakad,0
+ORD-1256,26-02-2023,Geeta Choudhary,Premium,Female,55+,Delhi,Delhi,Food & Grocery,Aashirvaad Aata 5kg,ITC,4,200,260,884.0,84.0,Wallet,Delhi - Lajpat Nagar,15
+ORD-1902,26-02-2023,Shweta Tiwari,Premium,Male,26-35,Ahmedabad,Gujarat,Household,Harpic Power Plus 500ml,Reckitt,6,120,160,864.0,144.0,UPI,Ahmedabad - Navrangpura,10
+ORD-1089,26-02-2023,Vivek Mehta,Regular,Male,18-25,Delhi,Delhi,Stationery & Misc,Milton Water Bottle 1L,Milton,2,280,380,684.0,124.0,Cash,Delhi - Connaught Place,10
+ORD-1013,26-03-2023,Dinesh Choudhary,Premium,Female,55+,Delhi,Delhi,Household,Harpic Power Plus 500ml,Reckitt,10,120,160,1600.0,400.0,UPI,Delhi - Rohini,0
+ORD-1082,26-04-2023,Madhuri Rao,Wholesale,Female,55+,Mumbai,Maharashtra,Household,Tissue Paper Pocket Pack,Various,10,18,26,221.0,41.0,UPI,Mumbai - Thane,15
+ORD-1356,26-05-2023,Sunita Mehta,Wholesale,Female,26-35,Hyderabad,Telangana,Household,Surf Excel 500g,HUL,25,105,138,3105.0,480.0,Debit Card,Hyderabad - Hitech City,10
+ORD-1116,26-05-2023,Lakshmi Reddy,Wholesale,Female,26-35,Pune,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,27,38,48,1166.4,140.4,Wallet,Pune - Hadapsar,10
+ORD-1801,26-05-2023,Ravi Saxena,Premium,Female,26-35,Hyderabad,Telangana,Food & Grocery,Tata Tea Gold 500g,Tata,11,250,310,3410.0,660.0,UPI,Hyderabad - Banjara Hills,0
+ORD-1952,26-06-2023,Sachin Saxena,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,2,68,88,176.0,40.0,UPI,Mumbai - Borivali,0
+ORD-1406,26-06-2023,Arun Rao,Regular,Male,36-45,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,3,105,145,391.5,76.5,Cash,Pune - Wakad,10
+ORD-1377,26-06-2023,Asha Tiwari,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,2,12,18,36.0,12.0,UPI,Mumbai - Thane,0
+ORD-1455,26-07-2023,Madhuri Patel,Regular,Female,18-25,Ahmedabad,Gujarat,Stationery & Misc,Milton Water Bottle 1L,Milton,5,280,380,1615.0,215.0,UPI,Ahmedabad - Navrangpura,15
+ORD-1273,26-07-2023,Anita Choudhary,Regular,Female,18-25,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,3,48,65,195.0,51.0,UPI,Mumbai - Borivali,0
+ORD-1969,26-07-2023,Madhuri Rao,Premium,Male,36-45,Bengaluru,Karnataka,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,588.0,120.0,UPI,Bengaluru - Koramangala,0
+ORD-1239,26-08-2023,Rajesh Pandey,Premium,Female,55+,Nashik,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,323.0,33.0,Credit Card,Nashik - Cidco,5
+ORD-1974,26-08-2023,Smita Verma,Regular,Male,26-35,Nashik,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,3,195,265,715.5,130.5,Wallet,Nashik - College Road,10
+ORD-1668,26-08-2023,Aditya Mehta,Regular,Male,18-25,Pune,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,6,78,98,558.6,90.6,Debit Card,Pune - Kothrud,5
+ORD-1924,26-09-2023,Arjun Kumar,Regular,Female,26-35,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,969.0,189.0,Cash,Delhi - Connaught Place,5
+ORD-1732,26-09-2023,Suresh Kapoor,Wholesale,Male,18-25,Pune,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,29,145,200,4930.0,725.0,Cash,Pune - Hadapsar,15
+ORD-1791,26-09-2023,Sneha Singh,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,4,32,42,168.0,40.0,Credit Card,Pune - Hadapsar,0
+ORD-1856,26-09-2023,Kavitha Rao,Regular,Male,18-25,Ahmedabad,Gujarat,Personal Care,Colgate Strong Teeth 300g,Colgate,6,95,125,712.5,142.5,Debit Card,Ahmedabad - Navrangpura,5
+ORD-1421,26-09-2023,Kiran Mishra,Premium,Male,36-45,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,10,18,25,225.0,45.0,Credit Card,Bengaluru - Whitefield,10
+ORD-1866,26-10-2023,Amit Iyer,Regular,Female,36-45,Hyderabad,Telangana,Personal Care,Dove Shampoo 340ml,Dove,1,195,265,251.75,56.75,Cash,Hyderabad - Banjara Hills,5
+ORD-1540,26-10-2023,Shweta Rao,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,7,250,310,2170.0,420.0,Wallet,Pune - Kothrud,0
+ORD-1008,26-10-2023,Suresh Kapoor,Premium,Male,55+,Pune,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,10,30,42,399.0,99.0,Debit Card,Pune - Wakad,5
+ORD-1297,26-11-2023,Sneha Kumar,Regular,Female,26-35,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,3,32,42,126.0,30.0,Credit Card,Pune - Wakad,0
+ORD-1759,26-11-2023,Pooja Nair,Regular,Male,26-35,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,1,130,170,136.0,6.0,UPI,Delhi - Rohini,20
+ORD-1113,26-11-2023,Varsha Kapoor,Regular,Male,36-45,Mumbai,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,5,30,42,189.0,39.0,UPI,Mumbai - Borivali,10
+ORD-1753,27-01-2023,Nisha Pandey,Wholesale,Male,55+,Pune,Maharashtra,Stationery & Misc,Reynolds Pens (10 pcs),Reynolds,13,65,88,1029.6,184.6,UPI,Pune - Kothrud,10
+ORD-1991,27-01-2023,Meena Mishra,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,5,15,22,104.5,29.5,UPI,Mumbai - Andheri,5
+ORD-1552,27-02-2023,Sushma Kapoor,Premium,Male,36-45,Delhi,Delhi,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,5,145,200,900.0,175.0,UPI,Delhi - Lajpat Nagar,10
+ORD-1460,27-02-2023,Jyoti Nair,Regular,Male,18-25,Hyderabad,Telangana,Stationery & Misc,Milton Water Bottle 1L,Milton,3,280,380,1026.0,186.0,Cash,Hyderabad - Hitech City,10
+ORD-1908,27-02-2023,Kiran Iyer,Regular,Female,26-35,Nagpur,Maharashtra,Beverages,Frooti 250ml,Parle,2,15,22,35.2,5.2,UPI,Nagpur - Sitabuldi,20
+ORD-1503,27-02-2023,Nisha Kapoor,Regular,Female,18-25,Delhi,Delhi,Stationery & Misc,Classmate Notebook 200pg,ITC,3,55,75,202.5,37.5,Wallet,Delhi - Lajpat Nagar,10
+ORD-2007,27-02-2023,Usha Pillai,Premium,Male,36-45,Nagpur,Maharashtra,Beverages,Pepsi 600ml Bottle,PepsiCo,10,30,42,399.0,99.0,Credit Card,Nagpur - Sitabuldi,5
+ORD-1373,27-03-2023,Sachin Pandey,Premium,Male,18-25,Mumbai,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,5,145,200,950.0,225.0,UPI,Mumbai - Thane,5
+ORD-1268,27-04-2023,Ravi Pandey,Wholesale,Female,46-55,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,26,95,130,3042.0,572.0,Debit Card,Pune - Hadapsar,10
+ORD-1463,27-05-2023,Sunita Nair,Premium,Male,36-45,Nagpur,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,2,30,42,79.8,19.8,UPI,Nagpur - Dharampeth,5
+ORD-1315,27-05-2023,Arjun Desai,Premium,Male,46-55,Pune,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,4,110,145,522.0,82.0,Credit Card,Pune - Wakad,10
+ORD-1040,27-05-2023,Dinesh Singh,Regular,Female,26-35,Bengaluru,Karnataka,Beverages,Sprite 600ml Bottle,Coca-Cola,6,30,42,252.0,72.0,UPI,Bengaluru - Whitefield,0
+ORD-1314,27-05-2023,Jyoti Kumar,Premium,Female,46-55,Bengaluru,Karnataka,Beverages,Maaza Mango 250ml,Coca-Cola,11,18,25,233.75,35.75,UPI,Bengaluru - Whitefield,15
+ORD-1504,27-06-2023,Rohit Sharma,Wholesale,Male,26-35,Pune,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,23,280,380,7866.0,1426.0,Credit Card,Pune - Hadapsar,10
+ORD-1283,27-07-2023,Pramod Desai,Regular,Male,36-45,Bengaluru,Karnataka,Beverages,Sprite 600ml Bottle,Coca-Cola,4,30,42,159.6,39.6,UPI,Bengaluru - Koramangala,5
+ORD-1832,27-07-2023,Sunita Tiwari,Wholesale,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,27,380,490,11907.0,1647.0,Cash,Mumbai - Borivali,10
+ORD-1035,27-08-2023,Arun Saxena,Premium,Male,36-45,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,7,58,68,452.2,46.2,UPI,Pune - Hadapsar,5
+ORD-1874,27-09-2023,Naveen Kumar,Wholesale,Female,36-45,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,12,78,102,1040.4,104.4,UPI,Mumbai - Thane,15
+ORD-1817,27-09-2023,Aditya Singh,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,2,18,25,50.0,14.0,Cash,Mumbai - Andheri,0
+ORD-1839,27-09-2023,Deepa Bhat,Premium,Female,46-55,Mumbai,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,9,145,200,1800.0,495.0,Cash,Mumbai - Andheri,0
+ORD-1166,27-09-2023,Pramod Kumar,Premium,Female,18-25,Nagpur,Maharashtra,Household,Harpic Power Plus 200ml,Reckitt,3,58,78,222.3,48.3,UPI,Nagpur - Sitabuldi,5
+ORD-1064,27-10-2023,Sachin Rao,Wholesale,Female,55+,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,13,48,65,760.5,136.5,Cash,Bengaluru - Koramangala,10
+ORD-2034,27-10-2023,Kavitha Saxena,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,7,130,170,952.0,42.0,UPI,Pune - Hadapsar,20
+ORD-1350,27-10-2023,Bhavna Nair,Regular,Female,36-45,Hyderabad,Telangana,Personal Care,Dove Shampoo 180ml,Dove,7,115,155,1085.0,280.0,Wallet,Hyderabad - Banjara Hills,0
+ORD-1831,27-11-2023,Sneha Patel,Regular,Male,26-35,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,1,155,210,210.0,55.0,Cash,Mumbai - Borivali,0
+ORD-1555,27-11-2023,Aditya Patel,Premium,Male,46-55,Ahmedabad,Gujarat,Personal Care,Lux Soap 3x100g Pack,Lux,2,105,145,232.0,22.0,Credit Card,Ahmedabad - Satellite,20
+ORD-1916,27-12-2023,Dinesh Pillai,Regular,Female,18-25,Delhi,Delhi,Household,Surf Excel 500g,HUL,6,105,138,745.2,115.2,Credit Card,Delhi - Lajpat Nagar,10
+ORD-1571,28-01-2023,Arun Choudhary,Regular,Male,26-35,Ahmedabad,Gujarat,Beverages,Frooti 250ml,Parle,2,15,22,44.0,14.0,Cash,Ahmedabad - Satellite,0
+ORD-1303,28-01-2023,Sachin Tiwari,Wholesale,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Parle-G Biscuits 200g,Parle,24,20,28,604.8,124.8,Credit Card,Bengaluru - Whitefield,10
+ORD-1488,28-01-2023,Manoj Iyer,Premium,Female,26-35,Bengaluru,Karnataka,Personal Care,Colgate MaxFresh 200g,Colgate,2,82,110,198.0,34.0,Debit Card,Bengaluru - Whitefield,10
+ORD-1876,28-02-2023,Sushma Shah,Premium,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Aashirvaad Aata 10kg,ITC,9,380,490,4410.0,990.0,UPI,Bengaluru - Koramangala,0
+ORD-1206,28-02-2023,Varsha Joshi,Regular,Female,36-45,Bengaluru,Karnataka,Food & Grocery,Tata Tea Premium 250g,Tata,6,110,145,870.0,210.0,Credit Card,Bengaluru - Whitefield,0
+ORD-1452,28-02-2023,Vijay Mishra,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,9,32,42,340.2,52.2,UPI,Pune - Wakad,10
+ORD-1493,28-04-2023,Nisha Bhat,Premium,Female,46-55,Mumbai,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,11,120,160,1760.0,440.0,Debit Card,Mumbai - Andheri,0
+ORD-1065,28-05-2023,Madhuri Patel,Regular,Female,46-55,Mumbai,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,4,138,180,648.0,96.0,Cash,Mumbai - Andheri,10
+ORD-1067,28-05-2023,Sunil Pillai,Regular,Female,18-25,Bengaluru,Karnataka,Household,Harpic Power Plus 200ml,Reckitt,2,58,78,148.2,32.2,Debit Card,Bengaluru - Whitefield,5
+ORD-2020,28-06-2023,Rohit Kumar,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Coca-Cola 2L Bottle,Coca-Cola,1,78,98,83.3,5.3,Wallet,Mumbai - Borivali,15
+ORD-1794,28-07-2023,Suresh Agarwal,Regular,Male,55+,Nashik,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,870.0,240.0,Cash,Nashik - College Road,0
+ORD-1779,28-07-2023,Kavitha Sharma,Premium,Male,36-45,Mumbai,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,7,145,200,1190.0,175.0,Debit Card,Mumbai - Thane,15
+ORD-1601,28-09-2023,Kiran Agarwal,Regular,Male,36-45,Mumbai,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,3,250,310,837.0,87.0,UPI,Mumbai - Borivali,10
+ORD-1747,28-10-2023,Kiran Kumar,Premium,Male,26-35,Pune,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,2,32,42,67.2,3.2,UPI,Pune - Kothrud,20
+ORD-1946,28-10-2023,Amit Iyer,Regular,Female,36-45,Mumbai,Maharashtra,Personal Care,Colgate MaxFresh 200g,Colgate,5,82,110,522.5,112.5,Debit Card,Mumbai - Andheri,5
+ORD-1316,28-11-2023,Arjun Choudhary,Premium,Male,36-45,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,6,28,38,205.2,37.2,Credit Card,Pune - Hadapsar,10
+ORD-1986,28-11-2023,Ajay Sharma,Wholesale,Female,18-25,Hyderabad,Telangana,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,26,155,210,4914.0,884.0,Debit Card,Hyderabad - Banjara Hills,10
+ORD-1566,28-11-2023,Nikhil Choudhary,Regular,Male,26-35,Mumbai,Maharashtra,Personal Care,Colgate Strong Teeth 300g,Colgate,7,95,125,831.25,166.25,Cash,Mumbai - Borivali,5
+ORD-1477,28-11-2023,Usha Reddy,Regular,Female,18-25,Ahmedabad,Gujarat,Food & Grocery,Tata Tea Premium 250g,Tata,7,110,145,1015.0,245.0,Debit Card,Ahmedabad - Navrangpura,0
+ORD-1728,28-12-2023,Usha Kapoor,Premium,Female,55+,Bengaluru,Karnataka,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,8,38,48,364.8,60.8,UPI,Bengaluru - Whitefield,5
+ORD-1235,29-01-2023,Manoj Kumar,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Frooti 250ml,Parle,3,15,22,62.7,17.7,Credit Card,Mumbai - Borivali,5
+ORD-1429,29-01-2023,Amit Saxena,Regular,Male,18-25,Delhi,Delhi,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,2,38,48,86.4,10.4,Cash,Delhi - Lajpat Nagar,10
+ORD-1437,29-01-2023,Varsha Iyer,Regular,Female,36-45,Pune,Maharashtra,Household,Vim Dishwash Liquid 1L,HUL,4,138,180,612.0,60.0,Cash,Pune - Hadapsar,15
+ORD-1770,29-01-2023,Kavitha Shah,Regular,Male,55+,Delhi,Delhi,Stationery & Misc,Cello Pens (5 pcs),Cello,2,38,52,93.6,17.6,Debit Card,Delhi - Rohini,10
+ORD-1719,29-03-2023,Amit Kapoor,Regular,Male,26-35,Bengaluru,Karnataka,Stationery & Misc,Milton Water Bottle 1L,Milton,5,280,380,1805.0,405.0,Credit Card,Bengaluru - Koramangala,5
+ORD-1661,29-03-2023,Meena Gupta,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 70g,Nestle,1,12,18,17.1,5.1,Cash,Mumbai - Borivali,5
+ORD-1629,29-03-2023,Suresh Singh,Premium,Male,18-25,Ahmedabad,Gujarat,Food & Grocery,Tata Tea Premium 250g,Tata,9,110,145,1174.5,184.5,UPI,Ahmedabad - Navrangpura,10
+ORD-1191,29-04-2023,Bhavna Pillai,Regular,Female,36-45,Bengaluru,Karnataka,Personal Care,Lux Soap 3x100g Pack,Lux,4,105,145,493.0,73.0,Cash,Bengaluru - Koramangala,15
+ORD-1207,29-04-2023,Aditya Verma,Premium,Male,26-35,Bengaluru,Karnataka,Beverages,Maaza Mango 1.2L,Coca-Cola,10,68,88,792.0,112.0,Cash,Bengaluru - Koramangala,10
+ORD-1462,29-05-2023,Pramod Nair,Regular,Female,36-45,Nashik,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,3,68,88,264.0,60.0,UPI,Nashik - Cidco,0
+ORD-1060,29-07-2023,Sanjay Reddy,Regular,Female,26-35,Hyderabad,Telangana,Food & Grocery,Parle-G Biscuits 200g,Parle,1,20,28,26.6,6.6,Debit Card,Hyderabad - Hitech City,5
+ORD-1940,29-07-2023,Madhuri Rao,Regular,Male,26-35,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,5,58,68,340.0,50.0,UPI,Pune - Hadapsar,0
+ORD-1045,29-08-2023,Vivek Mehta,Regular,Male,55+,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,1,130,170,170.0,40.0,Debit Card,Mumbai - Thane,0
+ORD-1648,29-08-2023,Ajay Agarwal,Regular,Male,18-25,Pune,Maharashtra,Household,Tissue Paper Pocket Pack,Various,1,18,26,23.4,5.4,Debit Card,Pune - Hadapsar,10
+ORD-1887,29-08-2023,Arun Rao,Wholesale,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,16,130,170,2176.0,96.0,UPI,Mumbai - Thane,20
+ORD-1789,29-08-2023,Amit Pillai,Regular,Male,26-35,Bengaluru,Karnataka,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,2,600,760,1520.0,320.0,Debit Card,Bengaluru - Whitefield,0
+ORD-1772,29-08-2023,Anita Mishra,Regular,Female,26-35,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,2,95,130,234.0,44.0,Debit Card,Pune - Wakad,10
+ORD-1697,29-09-2023,Bhavna Saxena,Regular,Male,26-35,Delhi,Delhi,Beverages,Coca-Cola 2L Bottle,Coca-Cola,1,78,98,98.0,20.0,Debit Card,Delhi - Lajpat Nagar,0
+ORD-1081,29-09-2023,Manoj Tiwari,Premium,Female,46-55,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 5kg,ITC,7,200,260,1729.0,329.0,Wallet,Mumbai - Thane,5
+ORD-2030,29-09-2023,Arun Agarwal,Regular,Male,18-25,Pune,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,6,105,145,870.0,240.0,Debit Card,Pune - Wakad,0
+ORD-1520,29-09-2023,Sunil Joshi,Regular,Male,36-45,Mumbai,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,3,68,88,237.6,33.6,Debit Card,Mumbai - Thane,10
+ORD-1717,29-09-2023,Nisha Saxena,Regular,Male,36-45,Bengaluru,Karnataka,Personal Care,Dove Shampoo 340ml,Dove,5,195,265,1258.75,283.75,Credit Card,Bengaluru - Koramangala,5
+ORD-1467,29-09-2023,Kiran Shah,Regular,Male,26-35,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,2,155,210,357.0,47.0,Debit Card,Bengaluru - Koramangala,15
+ORD-1907,29-09-2023,Sanjay Reddy,Premium,Male,46-55,Nashik,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,9,38,48,388.8,46.8,Credit Card,Nashik - Cidco,10
+ORD-1815,29-09-2023,Nikhil Verma,Regular,Male,18-25,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,6,130,170,969.0,189.0,Debit Card,Pune - Wakad,5
+ORD-1858,29-10-2023,Deepa Singh,Regular,Female,36-45,Nagpur,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,3,30,42,100.8,10.8,UPI,Nagpur - Dharampeth,20
+ORD-1055,29-10-2023,Rajesh Reddy,Regular,Female,55+,Nagpur,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,7,32,42,235.2,11.2,UPI,Nagpur - Dharampeth,20
+ORD-1204,29-10-2023,Priya Tiwari,Regular,Male,26-35,Bengaluru,Karnataka,Personal Care,Clinic Plus Shampoo 340ml,Clinic Plus,7,155,210,1323.0,238.0,UPI,Bengaluru - Koramangala,10
+ORD-1610,29-10-2023,Nisha Joshi,Premium,Female,46-55,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 70g,Nestle,5,12,18,85.5,25.5,Credit Card,Ahmedabad - Navrangpura,5
+ORD-1481,29-11-2023,Rekha Kumar,Regular,Male,36-45,Pune,Maharashtra,Food & Grocery,Amul Full Cream Milk 1L,Amul,7,58,68,476.0,70.0,Cash,Pune - Wakad,0
+ORD-1223,29-11-2023,Sanjay Verma,Regular,Female,36-45,Delhi,Delhi,Beverages,Sprite 600ml Bottle,Coca-Cola,7,30,42,294.0,84.0,Debit Card,Delhi - Connaught Place,0
+ORD-1830,29-11-2023,Rajesh Shah,Regular,Female,26-35,Nashik,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,1,110,145,137.75,27.75,UPI,Nashik - Cidco,5
+ORD-2032,29-12-2023,Bhavna Pillai,Regular,Female,26-35,Nashik,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,3,30,42,113.4,23.4,Wallet,Nashik - College Road,10
+ORD-1786,30-01-2023,Madhuri Sharma,Regular,Male,36-45,Bengaluru,Karnataka,Food & Grocery,Britannia Marie Gold 250g,Britannia,6,28,38,205.2,37.2,UPI,Bengaluru - Whitefield,10
+ORD-1108,30-01-2023,Pooja Pillai,Regular,Female,18-25,Hyderabad,Telangana,Personal Care,Lux Soap 100g,Lux,1,38,52,49.4,11.4,Cash,Hyderabad - Banjara Hills,5
+ORD-1252,30-01-2023,Sushma Mehta,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Aashirvaad Aata 10kg,ITC,3,380,490,1249.5,109.5,Wallet,Mumbai - Andheri,15
+ORD-1714,30-03-2023,Aditya Saxena,Regular,Female,36-45,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,5,600,760,3420.0,420.0,UPI,Mumbai - Andheri,10
+ORD-2042,30-05-2023,Manoj Rao,Wholesale,Male,36-45,Pune,Maharashtra,Food & Grocery,Britannia Marie Gold 250g,Britannia,9,28,38,273.6,21.6,Credit Card,Pune - Wakad,20
+ORD-1123,30-06-2023,Aditya Singh,Regular,Female,26-35,Hyderabad,Telangana,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,210.0,60.0,Cash,Hyderabad - Hitech City,0
+ORD-1183,30-06-2023,Dinesh Agarwal,Regular,Female,26-35,Delhi,Delhi,Beverages,Frooti 250ml,Parle,6,15,22,132.0,42.0,Wallet,Delhi - Rohini,0
+ORD-1651,30-06-2023,Bhavna Iyer,Regular,Male,26-35,Mumbai,Maharashtra,Food & Grocery,Maggi Noodles 420g,Nestle,5,65,90,450.0,125.0,Cash,Mumbai - Borivali,0
+ORD-1829,30-06-2023,Nisha Gupta,Premium,Male,26-35,Delhi,Delhi,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,10,600,760,7600.0,1600.0,Cash,Delhi - Connaught Place,0
+ORD-1720,30-06-2023,Aditya Patel,Premium,Male,36-45,Mumbai,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,11,48,65,643.5,115.5,UPI,Mumbai - Borivali,10
+ORD-1527,30-06-2023,Rohit Kumar,Wholesale,Male,36-45,Pune,Maharashtra,Household,Vim Dishwash Liquid 500ml,HUL,18,78,102,1652.4,248.4,Credit Card,Pune - Kothrud,10
+ORD-1378,30-07-2023,Arun Choudhary,Regular,Female,26-35,Bengaluru,Karnataka,Beverages,Pepsi 2L Bottle,PepsiCo,2,75,95,161.5,11.5,Debit Card,Bengaluru - Whitefield,15
+ORD-1071,30-07-2023,Ajay Shah,Premium,Female,36-45,Ahmedabad,Gujarat,Stationery & Misc,Classmate Notebook 100pg,ITC,5,32,45,225.0,65.0,Wallet,Ahmedabad - Satellite,0
+ORD-1655,30-08-2023,Sanjay Mehta,Premium,Male,46-55,Bengaluru,Karnataka,Stationery & Misc,Fevi Stick Glue 35g,Fevicol,2,28,40,72.0,16.0,Credit Card,Bengaluru - Whitefield,10
+ORD-1936,30-08-2023,Sachin Agarwal,Wholesale,Female,26-35,Ahmedabad,Gujarat,Food & Grocery,Maggi Noodles 70g,Nestle,5,12,18,72.0,12.0,Credit Card,Ahmedabad - Navrangpura,20
+ORD-1266,30-08-2023,Dinesh Shah,Regular,Female,18-25,Mumbai,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,4,115,155,589.0,129.0,UPI,Mumbai - Andheri,5
+ORD-1342,30-10-2023,Amit Gupta,Regular,Female,18-25,Delhi,Delhi,Food & Grocery,Britannia Marie Gold 250g,Britannia,2,28,38,76.0,20.0,Cash,Delhi - Rohini,0
+ORD-1345,30-10-2023,Vijay Sharma,Wholesale,Female,26-35,Nagpur,Maharashtra,Beverages,Maaza Mango 1.2L,Coca-Cola,31,68,88,2455.2,347.2,Cash,Nagpur - Dharampeth,10
+ORD-1451,30-10-2023,Anita Pandey,Regular,Female,36-45,Nagpur,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,7,105,145,964.25,229.25,Debit Card,Nagpur - Sitabuldi,5
+ORD-1639,30-11-2023,Dinesh Gupta,Premium,Female,36-45,Pune,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,13,110,145,1696.5,266.5,UPI,Pune - Kothrud,10
+ORD-1109,30-11-2023,Sneha Mishra,Regular,Female,36-45,Mumbai,Maharashtra,Beverages,Pepsi 2L Bottle,PepsiCo,6,75,95,570.0,120.0,UPI,Mumbai - Borivali,0
+ORD-1050,30-11-2023,Sushma Nair,Regular,Female,26-35,Mumbai,Maharashtra,Beverages,Maaza Mango 250ml,Coca-Cola,6,18,25,150.0,42.0,UPI,Mumbai - Thane,0
+ORD-1093,30-11-2023,Sanjay Verma,Regular,Male,26-35,Nagpur,Maharashtra,Food & Grocery,Britannia Good Day 200g,Britannia,7,32,42,249.9,25.9,UPI,Nagpur - Sitabuldi,15
+ORD-1323,30-11-2023,Arun Pandey,Regular,Male,55+,Nagpur,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,3,48,65,195.0,51.0,Cash,Nagpur - Sitabuldi,0
+ORD-1349,30-12-2023,Meena Kapoor,Regular,Male,36-45,Pune,Maharashtra,Household,Tissue Paper Roll (Pack 6),Various,1,95,130,117.0,22.0,UPI,Pune - Wakad,10
+ORD-1169,31-01-2023,Sachin Patel,Premium,Male,55+,Bengaluru,Karnataka,Food & Grocery,Tata Tea Gold 500g,Tata,10,250,310,2480.0,-20.0,UPI,Bengaluru - Koramangala,20
+ORD-1567,31-01-2023,Vivek Pillai,Regular,Male,26-35,Mumbai,Maharashtra,Beverages,Sprite 600ml Bottle,Coca-Cola,5,30,42,210.0,60.0,Wallet,Mumbai - Thane,0
+ORD-1300,31-01-2023,Sushma Tiwari,Regular,Male,18-25,Mumbai,Maharashtra,Household,Harpic Power Plus 500ml,Reckitt,6,120,160,768.0,48.0,Debit Card,Mumbai - Thane,20
+ORD-1769,31-01-2023,Suresh Reddy,Wholesale,Female,46-55,Ahmedabad,Gujarat,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,8,48,65,442.0,58.0,Cash,Ahmedabad - Satellite,15
+ORD-1162,31-03-2023,Naveen Iyer,Premium,Female,46-55,Mumbai,Maharashtra,Food & Grocery,Tata Tea Premium 250g,Tata,5,110,145,652.5,102.5,UPI,Mumbai - Borivali,10
+ORD-1246,31-03-2023,Madhuri Pandey,Premium,Female,46-55,Mumbai,Maharashtra,Personal Care,Dove Shampoo 340ml,Dove,6,195,265,1590.0,420.0,UPI,Mumbai - Thane,0
+ORD-1440,31-03-2023,Pooja Mishra,Regular,Male,36-45,Delhi,Delhi,Personal Care,Lux Soap 100g,Lux,3,38,52,156.0,42.0,Cash,Delhi - Lajpat Nagar,0
+ORD-1725,31-03-2023,Asha Kumar,Premium,Female,36-45,Pune,Maharashtra,Personal Care,Dove Shampoo 180ml,Dove,3,115,155,441.75,96.75,Debit Card,Pune - Kothrud,5
+ORD-1262,31-05-2023,Rohit Iyer,Premium,Female,55+,Bengaluru,Karnataka,Food & Grocery,Maggi Noodles 420g,Nestle,2,65,90,180.0,50.0,UPI,Bengaluru - Koramangala,0
+ORD-1636,31-05-2023,Ravi Mehta,Regular,Female,18-25,Hyderabad,Telangana,Food & Grocery,Britannia Marie Gold 250g,Britannia,1,28,38,32.3,4.3,Credit Card,Hyderabad - Banjara Hills,15
+ORD-1265,31-05-2023,Priya Desai,Regular,Female,26-35,Nagpur,Maharashtra,Food & Grocery,Tata Tea Gold 500g,Tata,1,250,310,263.5,13.5,UPI,Nagpur - Sitabuldi,15
+ORD-1318,31-05-2023,Divya Kapoor,Premium,Male,26-35,Bengaluru,Karnataka,Household,Harpic Power Plus 200ml,Reckitt,5,58,78,370.5,80.5,UPI,Bengaluru - Whitefield,5
+ORD-1981,31-07-2023,Sachin Desai,Premium,Male,46-55,Mumbai,Maharashtra,Household,Surf Excel 500g,HUL,7,105,138,869.4,134.4,UPI,Mumbai - Borivali,10
+ORD-1184,31-07-2023,Kavitha Sharma,Regular,Male,18-25,Nagpur,Maharashtra,Stationery & Misc,Nayasa Water Bottle 1L,Nayasa,1,145,200,200.0,55.0,UPI,Nagpur - Dharampeth,0
+ORD-1261,31-07-2023,Ajay Kumar,Premium,Female,26-35,Pune,Maharashtra,Food & Grocery,Fortune Sunflower Oil 5L,Fortune,4,600,760,2888.0,488.0,Credit Card,Pune - Kothrud,5
+ORD-1618,31-07-2023,Meena Patel,Regular,Female,26-35,Mumbai,Maharashtra,Food & Grocery,Fortune Sunflower Oil 1L,Fortune,2,130,170,289.0,29.0,UPI,Mumbai - Borivali,15
+ORD-1417,31-07-2023,Sunil Nair,Premium,Female,26-35,Hyderabad,Telangana,Food & Grocery,Aashirvaad Aata 5kg,ITC,7,200,260,1456.0,56.0,UPI,Hyderabad - Hitech City,20
+ORD-2003,31-07-2023,Pramod Desai,Regular,Male,36-45,Pune,Maharashtra,Household,Surf Excel 500g,HUL,6,105,138,703.8,73.8,Cash,Pune - Kothrud,15
+ORD-2050,31-07-2023,Ajay Nair,Premium,Female,36-45,Delhi,Delhi,Household,Tissue Paper Roll (Pack 6),Various,5,95,130,650.0,175.0,Credit Card,Delhi - Lajpat Nagar,0
+ORD-1681,31-10-2023,Pooja Verma,Regular,Male,26-35,Mumbai,Maharashtra,Stationery & Misc,Classmate Notebook 100pg,ITC,2,32,45,85.5,21.5,Debit Card,Mumbai - Borivali,5
+ORD-1897,31-10-2023,Kiran Joshi,Regular,Female,26-35,Mumbai,Maharashtra,Stationery & Misc,Milton Water Bottle 1L,Milton,1,280,380,342.0,62.0,Cash,Mumbai - Borivali,10
+ORD-1541,31-10-2023,Meena Iyer,Regular,Male,46-55,Nashik,Maharashtra,Beverages,Coca-Cola 750ml Bottle,Coca-Cola,3,38,48,144.0,30.0,UPI,Nashik - College Road,0
+ORD-1118,31-12-2023,Arun Nair,Premium,Male,26-35,Mumbai,Maharashtra,Personal Care,Lux Soap 3x100g Pack,Lux,3,105,145,369.75,54.75,Cash,Mumbai - Borivali,15
+ORD-1675,31-12-2023,Vijay Pillai,Wholesale,Male,26-35,Pune,Maharashtra,Personal Care,Clinic Plus Shampoo 80ml,Clinic Plus,8,48,65,468.0,84.0,Cash,Pune - Kothrud,10
+ORD-1412,31-12-2023,Rekha Iyer,Wholesale,Male,55+,Hyderabad,Telangana,Food & Grocery,Parle-G Biscuits 200g,Parle,22,20,28,554.4,114.4,Cash,Hyderabad - Hitech City,10
